@@ -202,7 +202,24 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
-    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    // The site's own /api routes (report metering, pay plan, contact, events)
+    // are answered by backend/site-api.mjs and go through the same header
+    // treatment as the pages below.
+    let apiResponse = null;
+    if (new URL(request.url).pathname.startsWith("/api/")) {
+      const { handleApi } = await import("./backend/site-api.mjs");
+      apiResponse = await handleApi(request, env, ctx);
+      // Response.redirect (and any Response built outside here) hands back
+      // immutable headers; copy into a fresh Response so the preview noindex
+      // and the security headers below can be set.
+      apiResponse = new Response(apiResponse.body, {
+        status: apiResponse.status,
+        statusText: apiResponse.statusText,
+        headers: new Headers(apiResponse.headers),
+      });
+      if (env.SHIPSITE_ENVIRONMENT === "preview") apiResponse.headers.set("X-Robots-Tag", "noindex, nofollow");
+    }
+    const response = apiResponse ?? await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);

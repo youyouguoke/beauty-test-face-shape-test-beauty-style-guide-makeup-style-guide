@@ -1,30 +1,25 @@
 {
-  "title": "Cookie Notice — Face Shape Test",
-  "description": "This site sets only the cookies sign-in and checkout need. No advertising or tracking cookies, and how to clear them.",
-  "h1": "Cookie Notice",
-  "heroText": "",
-  "ctas": [
-    {
-      "label": "Contact us",
-      "href": "/contact/",
-      "primary": false
-    }
-  ],
+  "title": "Cookie Policy — Face Shape Test",
+  "description": "Cookie Policy for Face Shape Test: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Face Shape Test. Practices change only after this page is updated.",
+  "ctas": [],
   "sections": [
     {
-      "id": "set",
-      "title": "What this site sets",
-      "body": "Only the cookies sign-in and checkout need. There are no advertising or tracking cookies on this site."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "withdrawal",
-      "title": "Consent and withdrawal",
-      "body": "Clearing this site's cookies in your browser withdraws consent; sign-in and checkout will then need to set them again."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Cookie Notice"
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-24"
   }
 }

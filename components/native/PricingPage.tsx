@@ -1,0 +1,55 @@
+import { Faq, Inline, JsonLd, Sections, type Section } from "./PageBits";
+import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import type { NativeRouteProps } from "./registry";
+
+export default function PricingPage({ content, config }: NativeRouteProps) {
+  const plans = content.sections.find((s) => s.id === "plans");
+  return (
+    <>
+      <SiteHeader config={config} path="/pricing/" />
+      <main id="main" className="fst-page">
+        <div className="fst-narrow">
+          <header className="fst-section">
+            <h1 className="fst-h1">{content.h1}</h1>
+            <p className="fst-page-lead">
+              The quiz is free. The plans are for personalized style reports.
+            </p>
+          </header>
+          {plans ? (
+            <section id="plans" className="fst-section">
+              <h2>{plans.title}</h2>
+              <p className="fst-section__lead">
+                <Inline text={plans.body} />
+              </p>
+              <div className="fst-plan-grid">
+                {plans.items?.map((p) => (
+                  <div key={p.title} className="fst-plan">
+                    <h3>{p.title}</h3>
+                    <p>
+                      <Inline text={p.body} />
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          ) : null}
+          <Sections
+            sections={
+              content.sections.filter((s) => s.id !== "plans") as unknown as Section[]
+            }
+          />
+          <section className="fst-section fst-closing">
+            <h2>Start free</h2>
+            <p>Take the quiz now — no account needed.</p>
+            <a className="fst-btn" href="/">
+              Use the free quiz
+            </a>
+          </section>
+          <Faq faq={content.faq as never} />
+        </div>
+      </main>
+      <SiteFooter config={config} />
+      <JsonLd data={content.schema} />
+    </>
+  );
+}
