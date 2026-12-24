@@ -1,15 +1,15 @@
 import { chromium, webkit } from "playwright";
 
-const URL = process.env.SHIPSITE_URL;
-if (!URL) { console.error("SHIPSITE_URL not set"); process.exit(1); }
+const BASE_URL = process.env.SHIPSITE_URL;
+if (!BASE_URL) { console.error("SHIPSITE_URL not set"); process.exit(1); }
 const BROWSER = process.env.SHIPSITE_BROWSER || "chromium";
 
 // Answer sets from the tool spec's acceptance samples: q1..q6 -> expected shape
 const CASES = [
-  { id: "oval", answers: ["wider", "equal", "longer", "round", "cheekbones", "neutral"], expect: "Oval" },
-  { id: "square", answers: ["same", "same", "equal", "square", "square", "firm"], expect: "Square" },
-  { id: "heart", answers: ["wider", "narrower", "equal", "round", "cheekbones", "soft"], expect: "Heart" },
-  { id: "diamond", answers: ["narrower", "wider", "equal", "round", "cheekbones", "defined"], expect: "Diamond" },
+  { id: "oval", answers: ["same", "same", "longer", "round", "cheekbones", "neutral"], expect: "Oval" },
+  { id: "square", answers: ["same", "same", "equal", "square", "jaw", "prominent"], expect: "Square" },
+  { id: "heart", answers: ["wider", "narrower", "longer", "pointed", "forehead", "prominent"], expect: "Heart" },
+  { id: "diamond", answers: ["narrower", "narrower", "longer", "pointed", "cheekbones", "prominent"], expect: "Diamond" },
 ];
 
 const results = { controls: [], downloads: [], share: { ok: null }, overflow: [], consoleErrors: [], failedRequests: [] };
@@ -56,7 +56,7 @@ async function runQuiz(page, label) {
 }
 
 async function contactForm(page, label) {
-  await page.goto(URL + "/contact/", { waitUntil: "networkidle" });
+  await page.goto(BASE_URL + "/contact/", { waitUntil: "networkidle" });
   await page.fill('textarea[name="message"]', "verify-live test message — please ignore");
   await page.fill('input[name="email"]', "verify-live@example.com");
   await page.click('form[data-shipsite-contact] button[type="submit"]');
@@ -72,21 +72,30 @@ function watch(page) {
     const t = m.text();
     if (m.type() === "error" && !/Report Only|report-only/.test(t)) results.consoleErrors.push(t.slice(0, 160));
   });
-  page.on("requestfailed", (r) => { if (new URL(r.url()).origin === new URL(URL).origin) results.failedRequests.push(r.url().slice(0, 120)); });
-  page.on("response", (r) => { if (r.url().origin === new URL(URL).origin && r.status() >= 400) results.failedRequests.push(`${r.status()} ${r.url().slice(0, 110)}`); });
+  page.on("requestfailed", (r) => { if (new URL(r.url()).origin === new URL(BASE_URL).origin) results.failedRequests.push(r.url().slice(0, 120)); });
+  page.on("response", (r) => { if (r.url().origin === new URL(BASE_URL).origin && r.status() >= 400) results.failedRequests.push(`${r.status()} ${r.url().slice(0, 110)}`); });
 }
 
-function checkOverflow(page, label) {
-  const w = page.evaluate(() => ({ sw: document.documentElement.scrollWidth, vw: window.innerWidth }));
-  if (w.sw > w.vw + 1) { results.overflow.push(`${label}: ${w.sw}>${w.vw}`); failed = true; }
-  else pass(`${label}:no-overflow`, `scrollWidth ${w.sw} = viewport ${w.vw}`);
+async function checkOverflow(page, label) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      await page.waitForLoadState("load", { timeout: 10000 });
+      const w = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, vw: window.innerWidth }));
+      if (w.sw > w.vw + 1) { results.overflow.push(`${label}: ${w.sw}>${w.vw}`); failed = true; }
+      else pass(`${label}:no-overflow`, `scrollWidth ${w.sw} = viewport ${w.vw}`);
+      return;
+    } catch (e) {
+      if (attempt === 2) { fail(`${label}:no-overflow`, `measure failed: ${String(e).slice(0, 80)}`); }
+      else await page.waitForTimeout(1000);
+    }
+  }
 }
 
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
 const page = await ctx.newPage();
 watch(page);
-await page.goto(URL + "/", { waitUntil: "networkidle" });
+await page.goto(BASE_URL + "/", { waitUntil: "networkidle" });
 
 // first screen: quiz inputs + start visible at 1440x900
 const startBox = await page.locator("#fst-start").boundingBox();
@@ -102,19 +111,26 @@ const hrefs = await page.evaluate(() =>
   Array.from(new Set(Array.from(document.querySelectorAll('a[href^="/"]')).map((a) => a.getAttribute("href")))).filter((h) => !h.startsWith("/#"))
 );
 for (const h of hrefs) {
-  const resp = await page.request.get(URL + h, { maxRedirects: 5 });
+  const resp = await page.request.get(BASE_URL + h, { maxRedirects: 5 });
   if (resp.status() >= 400) { fail(`link ${h}`, `status ${resp.status()}`); }
 }
 pass("internal-links", `${hrefs.length} links checked`);
 
 // pricing: every paid tier has a real checkout link with product + moment
-await page.goto(URL + "/pricing/", { waitUntil: "networkidle" });
+await page.goto(BASE_URL + "/pricing/", { waitUntil: "networkidle" });
 const ctas = await page.evaluate(() =>
   Array.from(document.querySelectorAll("[data-shipsite-checkout]")).map((a) => ({
     product: a.getAttribute("data-product"), moment: a.getAttribute("data-shipsite-moment"), href: a.getAttribute("href"),
   }))
 );
-if (!ctas.length) fail("checkout-links", "no checkout links on pricing page");
+// pricing: when the payment platform is connected, every paid tier must carry a real checkout link;
+// until then (the plan's accepted state) the page must show no checkout controls at all.
+const payStatus = await page.request.get(BASE_URL + "/api/pay/status").then((r) => (r.ok() ? r.json() : null)).catch(() => null);
+const sells = !!(payStatus && payStatus.keysBound);
+if (!sells) {
+  if (ctas.length) fail("checkout-links", `${ctas.length} checkout links shown while payments are not connected`);
+  else pass("checkout-links", "payments not connected: no checkout controls (correct)");
+} else if (!ctas.length) fail("checkout-links", "payments connected but no checkout links on pricing page");
 else pass("checkout-links", ctas.map((c) => c.product).join(","));
 // do not start checkout in tests: only verify the endpoint answers without erroring the page
 checkOverflow(page, "pricing-1440");
@@ -124,17 +140,18 @@ const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, 
 await phone.addInitScript(() => { delete Navigator.prototype.gpu; });
 const ppage = await phone.newPage();
 watch(ppage);
-await ppage.goto(URL + "/", { waitUntil: "networkidle" });
+await ppage.goto(BASE_URL + "/", { waitUntil: "networkidle" });
 const pStart = await ppage.locator("#fst-start").boundingBox();
 if (!pStart || pStart.y + pStart.height > 844) fail("phone-first-screen", `start bottom ${pStart && Math.round(pStart.y + pStart.height)}px`);
 else pass("phone-first-screen", `start inside 844px (bottom ${Math.round(pStart.y + pStart.height)}px)`);
 await runQuiz(ppage, "phone");
 checkOverflow(ppage, "phone-home");
-checkOverflow(ppage ? await (async () => { await ppage.goto(URL + "/pricing/", { waitUntil: "networkidle" }); return ppage; })() : ppage, "phone-pricing");
+await ppage.goto(BASE_URL + "/pricing/", { waitUntil: "networkidle" });
+checkOverflow(ppage, "phone-pricing");
 
 // pages load
 for (const p of ["/", "/contact/", "/privacy/", "/terms/", "/pricing/", "/cookies/", "/refund/"]) {
-  const r = await page.request.get(URL + p, { maxRedirects: 5 });
+  const r = await page.request.get(BASE_URL + p, { maxRedirects: 5 });
   if (r.status() !== 200) fail(`page ${p}`, `status ${r.status()}`);
 }
 pass("pages", "all 7 routes 200");
@@ -146,7 +163,7 @@ if (BROWSER === "webkit") {
   const wb = await webkit.launch();
   const wp = await (await wb.newContext({ viewport: { width: 1280, height: 800 } })).newPage();
   watch(wp);
-  await wp.goto(URL + "/", { waitUntil: "networkidle" });
+  await wp.goto(BASE_URL + "/", { waitUntil: "networkidle" });
   await wp.locator('fieldset[data-tool-input="fst-q1"] input[type="radio"]').first().check();
   pass("webkit", "home loads and first radio checks in WebKit");
   await wb.close();

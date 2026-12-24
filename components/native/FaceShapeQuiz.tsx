@@ -172,6 +172,7 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
         )}
 
         <button
+          id="fst-start"
           type="submit"
           data-jtbd-action="score"
           className="fst-quiz__go"

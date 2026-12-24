@@ -5,27 +5,38 @@ import { useState } from "react";
 export default function ContactForm() {
   const [status, setStatus] = useState("");
   const [busy, setBusy] = useState(false);
-  const state = busy ? "working" : status.includes("stored") ? "done" : status ? "error" : "idle";
+  const state = busy ? "working" : status.startsWith("Message sent") ? "done" : status ? "error" : "idle";
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
+    const data = new FormData(form);
+    const email = String(data.get("email") ?? "").trim();
+    const message = String(data.get("message") ?? "").trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setStatus("Please enter a valid email address so we can reply.");
+      return;
+    }
+    if (!message) {
+      setStatus("Please add your message.");
+      return;
+    }
     setBusy(true);
     setStatus("Sending…");
     try {
-      const data = new FormData(form);
       const res = await fetch("/api/_site/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          email: String(data.get("email") ?? ""),
-          message: String(data.get("message") ?? ""),
+          name: String(data.get("name") ?? ""),
+          email,
+          message,
         }),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = (await res.json()) as { ok?: boolean };
       if (json.ok) {
-        setStatus("Message stored. We reply by email within two business days.");
+        setStatus("Message sent. We reply by email within two business days.");
         form.reset();
       } else {
         setStatus("The message could not be stored. Please try again.");
@@ -38,7 +49,18 @@ export default function ContactForm() {
   }
 
   return (
-    <form data-shipsite-contact data-capability="contact-message" data-operation="contact-send" data-state={state} className="fst-form" onSubmit={onSubmit}>
+    <form noValidate data-shipsite-contact data-capability="contact-message" data-operation="contact-send" data-state={state} className="fst-form" onSubmit={onSubmit}>
+      <div className="fst-field">
+        <label htmlFor="contact-name">Your name</label>
+        <input
+          id="contact-name"
+          type="text"
+          name="name"
+          required
+          autoComplete="name"
+          placeholder="Your name"
+        />
+      </div>
       <div className="fst-field">
         <label htmlFor="contact-email">Your email</label>
         <input

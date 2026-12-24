@@ -178,7 +178,7 @@ async function contact(request, env) {
   const ip = clientIp(request);
   await db.prepare("INSERT INTO shipsite_contact_messages (id, email, message, meta_json, created_at) VALUES (?,?,?,?,?)")
     .bind(`c_${globalThis.crypto?.randomUUID?.().slice(0, 12) ?? Date.now().toString(36)}`, email, message.slice(0, 5000),
-      JSON.stringify({ ip, path: String(body?.path ?? "").slice(0, 200) }), new Date().toISOString())
+      JSON.stringify({ ip, name: typeof body?.name === "string" ? body.name.slice(0, 200) : "", path: String(body?.path ?? "").slice(0, 200) }), new Date().toISOString())
     .run();
   return json({ ok: true, detail: "Your message was stored. The site's owner reads it from their inbox." }, 200);
 }
