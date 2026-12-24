@@ -30,6 +30,7 @@ export default function ContactForm() {
         body: JSON.stringify({
           name: String(data.get("name") ?? ""),
           email,
+          path: window.location.pathname,
           message,
         }),
       });
