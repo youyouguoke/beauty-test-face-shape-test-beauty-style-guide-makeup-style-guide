@@ -23,15 +23,15 @@
       "steps": [
         {
           "title": "Answer the questions",
-          "body": "Each question compares two proportions: your forehead against your cheekbones, your jawline against the width of your face, face length against width. Pick the description that fits closer."
+          "body": "Six questions, each a set of three options on the card: forehead against cheekbones, jawline against cheekbones, face length against width, your chin's shape, the widest part of your face, and your cheekbones. Pick the description that fits closer."
         },
         {
           "title": "Get one shape",
-          "body": "A weighted rule set turns your answers into a single result. You will not be told you are between two shapes; the scoring commits to one."
+          "body": "Press \"See my face shape\" and a weighted rule set scores every answer in your browser and commits to exactly one of the six shapes. The same answers always give the same result — the scoring runs locally, so nothing is sent anywhere."
         },
         {
           "title": "Use what comes with it",
-          "body": "Every result carries contouring tips, an eyebrow shape that balances your proportions, and hairstyle direction for your shape — free for everyone."
+          "body": "The result draws your shape's contour line, names the shape, and carries contouring tips, an eyebrow shape that balances your proportions and hairstyle direction — free, with no sign-up to see it."
         }
       ]
     },
@@ -107,7 +107,7 @@
     {
       "id": "start",
       "title": "Find your shape",
-      "body": "The quiz is at the top of this page."
+      "body": "The quiz card at the top of this page takes about two minutes: pick the closer description on each of the six questions and press \"See my face shape\". Your contour line and the tips for your shape appear in the same card, and nothing you answer leaves your browser."
     }
   ],
   "faq": [
@@ -121,7 +121,7 @@
     },
     {
       "question": "What happens to my answers?",
-      "answer": "They are used to score your result. What is stored and what is not is set out in the [privacy policy](/privacy/) and the [cookie notice](/cookies/)."
+      "answer": "They are used to score your result. What is stored and what is not is set out in the [privacy policy](/privacy/) and the [cookie policy](/cookies/)."
     },
     {
       "question": "A result does not look right — can I ask about it?",

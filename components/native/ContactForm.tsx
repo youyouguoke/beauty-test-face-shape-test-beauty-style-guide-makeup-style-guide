@@ -5,6 +5,7 @@ import { useState } from "react";
 export default function ContactForm() {
   const [status, setStatus] = useState("");
   const [busy, setBusy] = useState(false);
+  const state = busy ? "working" : status.includes("stored") ? "done" : status ? "error" : "idle";
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -37,7 +38,7 @@ export default function ContactForm() {
   }
 
   return (
-    <form data-shipsite-contact className="fst-form" onSubmit={onSubmit}>
+    <form data-shipsite-contact data-capability="contact-message" data-operation="contact-send" data-state={state} className="fst-form" onSubmit={onSubmit}>
       <div className="fst-field">
         <label htmlFor="contact-email">Your email</label>
         <input

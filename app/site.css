@@ -284,6 +284,11 @@ main.fst-page {
 }
 .fst-closing p { max-width: 60ch; margin: 10px auto 20px; }
 
+.fst-feedback {
+  margin: 56px 0 0;
+}
+.fst-feedback .fst-form { margin-top: 18px; max-width: 620px; }
+
 .fst-stage {
   max-width: 820px;
   margin: 0 auto;
