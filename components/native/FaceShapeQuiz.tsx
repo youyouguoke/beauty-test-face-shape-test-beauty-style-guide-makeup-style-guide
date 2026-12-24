@@ -173,7 +173,7 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
 
         <button
           id="fst-start"
-          type="submit"
+          type="button"
           data-jtbd-action="score"
           className="fst-quiz__go"
           aria-disabled={notReady}
@@ -188,6 +188,8 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
                 document.getElementById(`${firstEmpty.id}-${firstOpt}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
                 document.getElementById(`${firstEmpty.id}-${firstOpt}`)?.focus({ preventScroll: true });
               }
+            } else {
+              run();
             }
           }}
         >
