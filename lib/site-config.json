@@ -6,533 +6,303 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Face Shape Test — Find Your Face Shape in 2 Minutes",
-    "description": "Free face shape test: answer a few questions about your forehead, jawline and face length and get one of six shapes, with makeup and hairstyle tips for it.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Face Shape Test",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "bddade6dfb5f2c478d7730044a9adc2590056ecd21b919d2ca8ea118793e8ceb",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:d0fb17b5dcbca4d1c15497641655fb79d567de1d4125ec37cbd61c755b12f94c",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Us — Face Shape Test",
-    "description": "Write to the site's owner through the message form: a wrong-looking result, a missing feature, a billing question or a privacy request.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "10af36dceb9ca2da6f79226e29795e69c32090ffe2eab13a4a1a96c6130e4929",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:a386d2540d936ed2e5e9a4d56e789072f78331d44b4a3510430942c982c44f1f",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy — Face Shape Test",
-    "description": "What this site collects, who processes it, how long it is kept, and how to reach us about it.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "8df2ef09282accd06803c1026acc23660eca2c62f19b232215c983dd8fc469bb",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:ffb12ae4e524975365bc59ba728b7c0df55aae1566fb097c044d9269769e0d3d",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use — Face Shape Test",
-    "description": "The rules for using this site: acceptable use, what the results are, liability limits, and account termination.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "7bde0c533c3e8e44dc7b98914928506a708aecd9d4549e9a3628dfb0a5cc045b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:c00197817ea34f7aa2518081834d8278948cd7ce330d501cb6f35b84fe19b705",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Pricing · Face Shape Test",
-    "description": "The quiz is free. Personalized style reports: 30 a month free when you sign in, 100 for $4.99 a month, 400 for $9.99, or a 50-report pack for $4.99.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing · Face Shape Test",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "9edd6fd49594156d71598f81e641e45a7152fa3b999561a67162e65c64d570e1",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:329d8c8d4689596cae8b202c4baa669f3bd49c9fdabe0425c0c9c1da8e1d97ac",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Notice — Face Shape Test",
-    "description": "This site sets only the cookies sign-in and checkout need. No advertising or tracking cookies, and how to clear them.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Notice — Face Shape Test",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "bea4e16f6c1e6c1a1dbd0ec68cc4c9236a67be94ebb6b509ea83be7682a2646a",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:83156f939e74598e4cd5ae3d9caa97d3d3955a2318120c7ee91019f41d8f7973",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Face Shape Test — Refunds & Cancellations",
-    "description": "How to cancel your Face Shape Test plan and when to ask for a refund. One page, plain answers, a form to reach us.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "Face Shape Test — Refunds & Cancellations",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "f5971755b66391a5e539cc5abebd2f307c48453117266feb7dfd4d64e4656341",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:3b1e04a7707854aeaa562e0c5d0c7fdc7bed2530b5e870286f823d910de38d40",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-24"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Face Shape Test — Find Your Face Shape in 2 Minutes",
+      "description": "Free face shape test: answer a few questions about your forehead, jawline and face length and get one of six shapes, with makeup and hairstyle tips for it.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Face Shape Test",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "bddade6dfb5f2c478d7730044a9adc2590056ecd21b919d2ca8ea118793e8ceb",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:d0fb17b5dcbca4d1c15497641655fb79d567de1d4125ec37cbd61c755b12f94c",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Us — Face Shape Test",
+      "description": "Write to the site's owner through the message form: a wrong-looking result, a missing feature, a billing question or a privacy request.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "10af36dceb9ca2da6f79226e29795e69c32090ffe2eab13a4a1a96c6130e4929",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:a386d2540d936ed2e5e9a4d56e789072f78331d44b4a3510430942c982c44f1f",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy — Face Shape Test",
+      "description": "What this site collects, who processes it, how long it is kept, and how to reach us about it.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8df2ef09282accd06803c1026acc23660eca2c62f19b232215c983dd8fc469bb",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ffb12ae4e524975365bc59ba728b7c0df55aae1566fb097c044d9269769e0d3d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use — Face Shape Test",
+      "description": "The rules for using this site: acceptable use, what the results are, liability limits, and account termination.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7bde0c533c3e8e44dc7b98914928506a708aecd9d4549e9a3628dfb0a5cc045b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c00197817ea34f7aa2518081834d8278948cd7ce330d501cb6f35b84fe19b705",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Pricing · Face Shape Test",
+      "description": "The quiz is free. Personalized style reports: 30 a month free when you sign in, 100 for $4.99 a month, 400 for $9.99, or a 50-report pack for $4.99.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing · Face Shape Test",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "9edd6fd49594156d71598f81e641e45a7152fa3b999561a67162e65c64d570e1",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:329d8c8d4689596cae8b202c4baa669f3bd49c9fdabe0425c0c9c1da8e1d97ac",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Notice — Face Shape Test",
+      "description": "This site sets only the cookies sign-in and checkout need. No advertising or tracking cookies, and how to clear them.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Notice — Face Shape Test",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "bea4e16f6c1e6c1a1dbd0ec68cc4c9236a67be94ebb6b509ea83be7682a2646a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:83156f939e74598e4cd5ae3d9caa97d3d3955a2318120c7ee91019f41d8f7973",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Face Shape Test — Refunds & Cancellations",
+      "description": "How to cancel your Face Shape Test plan and when to ask for a refund. One page, plain answers, a form to reach us.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Face Shape Test — Refunds & Cancellations",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f5971755b66391a5e539cc5abebd2f307c48453117266feb7dfd4d64e4656341",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:3b1e04a7707854aeaa562e0c5d0c7fdc7bed2530b5e870286f823d910de38d40",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    }
+  ],
   "nav": [
-  {
-    "label": "Face Shape Test",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Face Shape Test",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#f9efea",
-  "surface": "#ffffff",
-  "text": "#33131f",
-  "accent": "#b01e4b",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "A single centred stage: every page's primary object (quiz ca",
-  "navigationModel": "Header with the contour-gauge mark and wordmark left, three",
-  "heroComposition": "One compact centred headline that reads as the tool's title,",
-  "radiusFamily": "14px on the quiz card and plan cards, 10px on buttons, field",
-  "buttonGeometry": "Flat solid fills, minimum height 48px, raspberry primary wit",
-  "surfaceTreatment": "Panels are white cards one clear step above the blush ground",
-  "backgroundTexture": "None: the blush ground stays clean so the raspberry button a",
-  "dataDisplay": "Real tables with tabular figures for plan comparison; the si",
-  "iconLanguage": "No decorative icon set: the only marks are the contour-gauge",
-  "sectionSequence": [
-    "tool",
-    "short-answer-how-it-works",
-    "the-six-shapes",
-    "closing-action-back-to-the-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "The result's contour line draws itself in (stroke-dashoffset",
-    "The primary button's states change fill only, 200ms ease",
-    "prefers-reduced-motion shows the contour at once with no ani"
-  ],
-  "typeScale": 1.3,
-  "headingWeight": 400,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#f9efea",
     "surface": "#ffffff",
     "text": "#33131f",
     "accent": "#b01e4b",
-    "secondary": "#7a4a5c",
-    "gradient": {
-      "angle": 150,
-      "from": "#f0d6d7",
-      "to": "#e3b0ba"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A single centred stage: every page's primary object (quiz ca",
+    "navigationModel": "Header with the contour-gauge mark and wordmark left, three",
+    "heroComposition": "One compact centred headline that reads as the tool's title,",
+    "radiusFamily": "14px on the quiz card and plan cards, 10px on buttons, field",
+    "buttonGeometry": "Flat solid fills, minimum height 48px, raspberry primary wit",
+    "surfaceTreatment": "Panels are white cards one clear step above the blush ground",
+    "backgroundTexture": "None: the blush ground stays clean so the raspberry button a",
+    "dataDisplay": "Real tables with tabular figures for plan comparison; the si",
+    "iconLanguage": "No decorative icon set: the only marks are the contour-gauge",
+    "sectionSequence": [
+      "tool",
+      "short-answer-how-it-works",
+      "the-six-shapes",
+      "closing-action-back-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "The result's contour line draws itself in (stroke-dashoffset",
+      "The primary button's states change fill only, 200ms ease",
+      "prefers-reduced-motion shows the contour at once with no ani"
+    ],
+    "typeScale": 1.3,
+    "headingWeight": 400,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#f9efea",
+      "surface": "#ffffff",
+      "text": "#33131f",
+      "accent": "#b01e4b",
+      "secondary": "#7a4a5c",
+      "gradient": {
+        "angle": 150,
+        "from": "#f0d6d7",
+        "to": "#e3b0ba"
+      },
+      "font": "'Karla', 'Segoe UI', Arial, sans-serif",
+      "headingFont": "'Marcellus', Georgia, serif"
     },
-    "font": "'Karla', 'Segoe UI', Arial, sans-serif",
-    "headingFont": "'Marcellus', Georgia, serif"
-  },
-  "variantDefaults": {
-    "hero": "one compact centred line that reads as the page's title, not",
-    "tool": "the mirror card: white, centred, six selects in two columns,",
-    "actions": "one quiet band whose single action returns to this page's to",
-    "cards": "titled tiles with a drawn mark or one-line description, no i"
-  },
-  "aestheticDirection": "contour studio",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.2
+    "variantDefaults": {
+      "hero": "one compact centred line that reads as the page's title, not",
+      "tool": "the mirror card: white, centred, six selects in two columns,",
+      "actions": "one quiet band whose single action returns to this page's to",
+      "cards": "titled tiles with a drawn mark or one-line description, no i"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 1,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Your face, six shapes, one answer.",
-    "lede": "Answer six quick questions and get your face shape, plus the makeup, hair and brow tips that flatter it."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "contour studio",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.2
       },
-      {
-        "type": "hero",
-        "variant": "one compact centred line that reads as the tool's title",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "the mirror card: a white quiz card centred and large, six se",
-        "capability": "face-shape-quiz"
-      },
-      {
-        "type": "prose",
-        "variant": "short answer under the tool: one lede paragraph and three pl",
-        "source": "how-it-works"
-      },
-      {
-        "type": "cards",
-        "variant": "six shape tiles, each headed by a code-drawn contour outline",
-        "source": "shapes"
-      },
-      {
-        "type": "actions",
-        "variant": "one quiet closing band whose single action, worded as the to",
-        "source": "start"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 1,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one compact headline with the monthly/annual billing toggle",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "plan cards side by side at 1440px, every big price figure vi",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "variant": "one feature comparison table with grouped rows, tabular figu",
-          "source": "compare"
-        },
-        {
-          "type": "prose",
-          "variant": "one short verified trust paragraph below the table, plus a c",
-          "source": "trust"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Your face, six shapes, one answer.",
+      "lede": "Answer six quick questions and get your face shape, plus the makeup, hair and brow tips that flatter it."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one compact headline naming the page",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-to-write"
-        },
-        {
-          "type": "prose",
-          "source": "limits"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "compact page title",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "collected"
-        },
-        {
-          "type": "prose",
-          "source": "retention"
-        },
-        {
-          "type": "prose",
-          "source": "rights"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "compact page title",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "use"
-        },
-        {
-          "type": "prose",
-          "source": "warranty"
-        },
-        {
-          "type": "prose",
-          "source": "liability"
-        },
-        {
-          "type": "prose",
-          "source": "independence"
-        },
-        {
-          "type": "prose",
-          "source": "termination"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "compact page title",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "set"
-        },
-        {
-          "type": "prose",
-          "source": "withdrawal"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "compact page title",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "intro"
-        },
-        {
-          "type": "prose",
-          "source": "cancellation"
-        },
-        {
-          "type": "prose",
-          "source": "refund-cases"
-        },
-        {
-          "type": "prose",
-          "source": "results"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -569,537 +339,788 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact headline with the monthly/annual billing toggle",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "plan cards side by side at 1440px, every big price figure vi",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "one feature comparison table with grouped rows, tabular figu",
+            "source": "compare"
+          },
+          {
+            "type": "prose",
+            "variant": "one short verified trust paragraph below the table, plus a c",
+            "source": "trust"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact headline naming the page",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-to-write"
+          },
+          {
+            "type": "prose",
+            "source": "limits"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "compact page title",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "collected"
+          },
+          {
+            "type": "prose",
+            "source": "retention"
+          },
+          {
+            "type": "prose",
+            "source": "rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "compact page title",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "use"
+          },
+          {
+            "type": "prose",
+            "source": "warranty"
+          },
+          {
+            "type": "prose",
+            "source": "liability"
+          },
+          {
+            "type": "prose",
+            "source": "independence"
+          },
+          {
+            "type": "prose",
+            "source": "termination"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "compact page title",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "set"
+          },
+          {
+            "type": "prose",
+            "source": "withdrawal"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "compact page title",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "intro"
+          },
+          {
+            "type": "prose",
+            "source": "cancellation"
+          },
+          {
+            "type": "prose",
+            "source": "refund-cases"
+          },
+          {
+            "type": "prose",
+            "source": "results"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact centred line that reads as the tool's title",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "the mirror card: a white quiz card centred and large, six se",
+            "capability": "face-shape-quiz"
+          },
+          {
+            "type": "prose",
+            "variant": "short answer under the tool: one lede paragraph and three pl",
+            "source": "how-it-works"
+          },
+          {
+            "type": "cards",
+            "variant": "six shape tiles, each headed by a code-drawn contour outline",
+            "source": "shapes"
+          },
+          {
+            "type": "actions",
+            "variant": "one quiet closing band whose single action, worded as the to",
+            "source": "start"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "face-shape-quiz",
-    "title": "Face Shape Test",
-    "jtbd": "Score the visitor's answers to forehead-width, jaw and face-length questions with a weighted in-browser rule set and return exactly one of six face shapes (oval, round, square, heart, oblong, diamond) as the result.",
-    "inputs": [
-      {
-        "id": "fst-q1",
-        "kind": "select",
-        "label": "Compared with your cheekbones, your forehead is…",
-        "required": true,
-        "options": [
-          {
-            "value": "wider",
-            "label": "Noticeably wider"
-          },
-          {
-            "value": "same",
-            "label": "About the same"
-          },
-          {
-            "value": "narrower",
-            "label": "Noticeably narrower"
-          }
-        ]
+    {
+      "id": "face-shape-quiz",
+      "title": "Face Shape Test",
+      "jtbd": "Score the visitor's answers to forehead-width, jaw and face-length questions with a weighted in-browser rule set and return exactly one of six face shapes (oval, round, square, heart, oblong, diamond) as the result.",
+      "inputs": [
+        {
+          "id": "fst-q1",
+          "kind": "select",
+          "label": "Compared with your cheekbones, your forehead is…",
+          "required": true,
+          "options": [
+            {
+              "value": "wider",
+              "label": "Noticeably wider"
+            },
+            {
+              "value": "same",
+              "label": "About the same"
+            },
+            {
+              "value": "narrower",
+              "label": "Noticeably narrower"
+            }
+          ]
+        },
+        {
+          "id": "fst-q2",
+          "kind": "select",
+          "label": "Compared with your cheekbones, your jawline is…",
+          "required": true,
+          "options": [
+            {
+              "value": "wider",
+              "label": "Wider"
+            },
+            {
+              "value": "same",
+              "label": "About the same"
+            },
+            {
+              "value": "narrower",
+              "label": "Narrower / tapered"
+            }
+          ]
+        },
+        {
+          "id": "fst-q3",
+          "kind": "select",
+          "label": "Your face's length compared with its width is…",
+          "required": true,
+          "options": [
+            {
+              "value": "longer",
+              "label": "Clearly longer"
+            },
+            {
+              "value": "equal",
+              "label": "About as long as wide"
+            },
+            {
+              "value": "shorter",
+              "label": "Wider than long"
+            }
+          ]
+        },
+        {
+          "id": "fst-q4",
+          "kind": "select",
+          "label": "Your chin is…",
+          "required": true,
+          "options": [
+            {
+              "value": "square",
+              "label": "Angular with a strong, square chin"
+            },
+            {
+              "value": "round",
+              "label": "Soft and rounded"
+            },
+            {
+              "value": "pointed",
+              "label": "Pointed / narrow chin"
+            }
+          ]
+        },
+        {
+          "id": "fst-q5",
+          "kind": "select",
+          "label": "The widest part of your face is your…",
+          "required": true,
+          "options": [
+            {
+              "value": "forehead",
+              "label": "Forehead"
+            },
+            {
+              "value": "cheekbones",
+              "label": "Cheekbones"
+            },
+            {
+              "value": "jaw",
+              "label": "Jaw"
+            }
+          ]
+        },
+        {
+          "id": "fst-q6",
+          "kind": "select",
+          "label": "Your cheekbones are…",
+          "required": true,
+          "options": [
+            {
+              "value": "prominent",
+              "label": "Prominent, the most striking feature"
+            },
+            {
+              "value": "neutral",
+              "label": "Neither prominent nor flat"
+            },
+            {
+              "value": "flat",
+              "label": "Fairly flat"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Your face shape",
+        "description": "One of six shapes (oval, round, square, heart, oblong, diamond), shown as its name beside a contour line redrawn into that shape, with a one-line takeaway."
       },
-      {
-        "id": "fst-q2",
-        "kind": "select",
-        "label": "Compared with your cheekbones, your jawline is…",
-        "required": true,
-        "options": [
-          {
-            "value": "wider",
-            "label": "Wider"
+      "acceptance": [
+        {
+          "id": "oval-case",
+          "given": {
+            "fst-q1": "same",
+            "fst-q2": "same",
+            "fst-q3": "longer",
+            "fst-q4": "round",
+            "fst-q5": "cheekbones",
+            "fst-q6": "neutral"
           },
-          {
-            "value": "same",
-            "label": "About the same"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Oval"
+            }
+          ]
+        },
+        {
+          "id": "square-case",
+          "given": {
+            "fst-q1": "same",
+            "fst-q2": "same",
+            "fst-q3": "equal",
+            "fst-q4": "square",
+            "fst-q5": "jaw",
+            "fst-q6": "prominent"
           },
-          {
-            "value": "narrower",
-            "label": "Narrower / tapered"
-          }
-        ]
-      },
-      {
-        "id": "fst-q3",
-        "kind": "select",
-        "label": "Your face's length compared with its width is…",
-        "required": true,
-        "options": [
-          {
-            "value": "longer",
-            "label": "Clearly longer"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Square"
+            }
+          ]
+        },
+        {
+          "id": "heart-case",
+          "given": {
+            "fst-q1": "wider",
+            "fst-q2": "narrower",
+            "fst-q3": "longer",
+            "fst-q4": "pointed",
+            "fst-q5": "forehead",
+            "fst-q6": "prominent"
           },
-          {
-            "value": "equal",
-            "label": "About as long as wide"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Heart"
+            }
+          ]
+        },
+        {
+          "id": "diamond-case",
+          "given": {
+            "fst-q1": "narrower",
+            "fst-q2": "narrower",
+            "fst-q3": "longer",
+            "fst-q4": "pointed",
+            "fst-q5": "cheekbones",
+            "fst-q6": "prominent"
           },
-          {
-            "value": "shorter",
-            "label": "Wider than long"
-          }
-        ]
-      },
-      {
-        "id": "fst-q4",
-        "kind": "select",
-        "label": "Your chin is…",
-        "required": true,
-        "options": [
-          {
-            "value": "square",
-            "label": "Angular with a strong, square chin"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Diamond"
+            }
+          ]
+        },
+        {
+          "id": "incomplete-case",
+          "given": {
+            "fst-q1": "same",
+            "fst-q2": "same",
+            "fst-q3": "longer",
+            "fst-q4": "round",
+            "fst-q5": "cheekbones",
+            "fst-q6": ""
           },
-          {
-            "value": "round",
-            "label": "Soft and rounded"
-          },
-          {
-            "value": "pointed",
-            "label": "Pointed / narrow chin"
-          }
-        ]
-      },
-      {
-        "id": "fst-q5",
-        "kind": "select",
-        "label": "The widest part of your face is your…",
-        "required": true,
-        "options": [
-          {
-            "value": "forehead",
-            "label": "Forehead"
-          },
-          {
-            "value": "cheekbones",
-            "label": "Cheekbones"
-          },
-          {
-            "value": "jaw",
-            "label": "Jaw"
-          }
-        ]
-      },
-      {
-        "id": "fst-q6",
-        "kind": "select",
-        "label": "Your cheekbones are…",
-        "required": true,
-        "options": [
-          {
-            "value": "prominent",
-            "label": "Prominent, the most striking feature"
-          },
-          {
-            "value": "neutral",
-            "label": "Neither prominent nor flat"
-          },
-          {
-            "value": "flat",
-            "label": "Fairly flat"
-          }
-        ]
-      }
-    ],
-    "output": {
-      "label": "Your face shape",
-      "description": "One of six shapes (oval, round, square, heart, oblong, diamond), shown as its name beside a contour line redrawn into that shape, with a one-line takeaway."
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "answer all six"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The quiz takes no photo and sends nothing anywhere; the answers are scored in the visitor's browser and never leave the page."
     },
-    "acceptance": [
-      {
-        "id": "oval-case",
-        "given": {
-          "fst-q1": "same",
-          "fst-q2": "same",
-          "fst-q3": "longer",
-          "fst-q4": "round",
-          "fst-q5": "cheekbones",
-          "fst-q6": "neutral"
+    {
+      "id": "contact-message",
+      "title": "Contact form",
+      "jtbd": "Send the visitor's name, email and message to the site owner and confirm on the page that it was sent.",
+      "inputs": [
+        {
+          "id": "name",
+          "kind": "text",
+          "label": "Your name",
+          "required": true
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Oval"
-          }
-        ]
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Your email",
+          "required": true
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "required": true,
+          "multiline": true
+        }
+      ],
+      "output": {
+        "label": "Send status",
+        "description": "A status line on the page confirming the message was sent, or naming what to fix."
       },
-      {
-        "id": "square-case",
-        "given": {
-          "fst-q1": "same",
-          "fst-q2": "same",
-          "fst-q3": "equal",
-          "fst-q4": "square",
-          "fst-q5": "jaw",
-          "fst-q6": "prominent"
+      "acceptance": [
+        {
+          "id": "send-ok",
+          "given": {
+            "name": "Ada",
+            "email": "ada@example.com",
+            "message": "The heart result looked right for me, thank you."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "sent"
+            }
+          ]
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Square"
-          }
-        ]
-      },
-      {
-        "id": "heart-case",
-        "given": {
-          "fst-q1": "wider",
-          "fst-q2": "narrower",
-          "fst-q3": "longer",
-          "fst-q4": "pointed",
-          "fst-q5": "forehead",
-          "fst-q6": "prominent"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Heart"
-          }
-        ]
-      },
-      {
-        "id": "diamond-case",
-        "given": {
-          "fst-q1": "narrower",
-          "fst-q2": "narrower",
-          "fst-q3": "longer",
-          "fst-q4": "pointed",
-          "fst-q5": "cheekbones",
-          "fst-q6": "prominent"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Diamond"
-          }
-        ]
-      },
-      {
-        "id": "incomplete-case",
-        "given": {
-          "fst-q1": "same",
-          "fst-q2": "same",
-          "fst-q3": "longer",
-          "fst-q4": "round",
-          "fst-q5": "cheekbones",
-          "fst-q6": ""
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "answer all six"
-          }
-        ],
-        "expectedState": "error"
-      }
+        {
+          "id": "send-invalid",
+          "given": {
+            "name": "Ada",
+            "email": "ada-example",
+            "message": "Hello there"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "valid email"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "server",
+      "privacy": "upload-ephemeral",
+      "privacyNote": "Only the typed name, email and message are delivered to the owner, solely to reply."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Score the visitor's answers to forehead-width, jaw and face-length questions with a weighted in-browser rule set and return exactly one of six face shapes (oval, round, square, heart, oblong, diamond) as the result."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The quiz takes no photo and sends nothing anywhere; the answers are scored in the visitor's browser and never leave the page."
+    "requiresAuth": true,
+    "requiresBilling": false
   },
-  {
-    "id": "contact-message",
-    "title": "Contact form",
-    "jtbd": "Send the visitor's name, email and message to the site owner and confirm on the page that it was sent.",
-    "inputs": [
-      {
-        "id": "name",
-        "kind": "text",
-        "label": "Your name",
-        "required": true
-      },
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "Your email",
-        "required": true
-      },
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "Your message",
-        "required": true,
-        "multiline": true
-      }
-    ],
-    "output": {
-      "label": "Send status",
-      "description": "A status line on the page confirming the message was sent, or naming what to fix."
-    },
-    "acceptance": [
-      {
-        "id": "send-ok",
-        "given": {
-          "name": "Ada",
-          "email": "ada@example.com",
-          "message": "The heart result looked right for me, thank you."
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "sent"
-          }
-        ]
-      },
-      {
-        "id": "send-invalid",
-        "given": {
-          "name": "Ada",
-          "email": "ada-example",
-          "message": "Hello there"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "valid email"
-          }
-        ],
-        "expectedState": "error"
-      }
-    ],
-    "execution": "server",
-    "privacy": "upload-ephemeral",
-    "privacyNote": "Only the typed name, email and message are delivered to the owner, solely to reply."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Score the visitor's answers to forehead-width, jaw and face-length questions with a weighted in-browser rule set and return exactly one of six face shapes (oval, round, square, heart, oblong, diamond) as the result."],"requiresAuth":true,"requiresBilling":false},
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "0d47b869699dcba1b6f13937544821de827ec7ebb4a689fb582a6878c35e0d0f",
   "assetPlan": [
-  {
-    "path": "/images/entities/shape-oval.svg",
-    "subject": "Oval face shape",
-    "purpose": "",
-    "alt": "Oval face shape",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "shape-oval",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/shape-round.svg",
-    "subject": "Round face shape",
-    "purpose": "",
-    "alt": "Round face shape",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "shape-round",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/shape-square.svg",
-    "subject": "Square face shape",
-    "purpose": "",
-    "alt": "Square face shape",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "shape-square",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/shape-heart.svg",
-    "subject": "Heart face shape",
-    "purpose": "",
-    "alt": "Heart face shape",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "shape-heart",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/shape-oblong.svg",
-    "subject": "Oblong face shape",
-    "purpose": "",
-    "alt": "Oblong face shape",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "shape-oblong",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/shape-diamond.svg",
-    "subject": "Diamond face shape",
-    "purpose": "",
-    "alt": "Diamond face shape",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "shape-diamond",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plan-color-tool.svg",
-    "subject": "Seasonal color analysis tool",
-    "purpose": "",
-    "alt": "Seasonal color analysis tool",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plan-color-tool",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plan-intro-price.svg",
-    "subject": "First-month intro price",
-    "purpose": "",
-    "alt": "First-month intro price",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plan-intro-price",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plan-pack-expiry.svg",
-    "subject": "Reports never expire",
-    "purpose": "",
-    "alt": "Reports never expire",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plan-pack-expiry",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plan-fit.svg",
-    "subject": "Suits",
-    "purpose": "",
-    "alt": "Suits",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plan-fit",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/shape-oval.svg",
+      "subject": "Oval face shape",
+      "purpose": "",
+      "alt": "Oval face shape",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "shape-oval",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/shape-round.svg",
+      "subject": "Round face shape",
+      "purpose": "",
+      "alt": "Round face shape",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "shape-round",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/shape-square.svg",
+      "subject": "Square face shape",
+      "purpose": "",
+      "alt": "Square face shape",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "shape-square",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/shape-heart.svg",
+      "subject": "Heart face shape",
+      "purpose": "",
+      "alt": "Heart face shape",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "shape-heart",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/shape-oblong.svg",
+      "subject": "Oblong face shape",
+      "purpose": "",
+      "alt": "Oblong face shape",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "shape-oblong",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/shape-diamond.svg",
+      "subject": "Diamond face shape",
+      "purpose": "",
+      "alt": "Diamond face shape",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "shape-diamond",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-color-tool.svg",
+      "subject": "Seasonal color analysis tool",
+      "purpose": "",
+      "alt": "Seasonal color analysis tool",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-color-tool",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-intro-price.svg",
+      "subject": "First-month intro price",
+      "purpose": "",
+      "alt": "First-month intro price",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-intro-price",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-pack-expiry.svg",
+      "subject": "Reports never expire",
+      "purpose": "",
+      "alt": "Reports never expire",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-pack-expiry",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-fit.svg",
+      "subject": "Suits",
+      "purpose": "",
+      "alt": "Suits",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-fit",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#F9EFEA;--surface:#FFFFFF;--text:#33131F;--accent:#B01E4B;--accent-hover:#98163F;--secondary:#7A4A5C;--line:#D8BDB4;--radius:14px;--radius-btn:10px;--primary-button-fill:#B01E4B;--primary-button-ink:#FFFFFF}body{background:var(--background);color:var(--text);font-family:'Karla','Segoe UI',Arial,sans-serif}h1,h2,h3{font-family:'Marcellus',Georgia,serif;font-weight:400;letter-spacing:-0.01em}.ss-primary{background:var(--primary-button-fill);color:var(--primary-button-ink);border-radius:var(--radius-btn);min-height:48px;transition:background .2s cubic-bezier(.3,0,.2,1)}.ss-primary:hover{background:var(--accent-hover)}.ss-primary:active{background:#7E1136}.ss-primary:focus-visible{outline:2px solid var(--text);outline-offset:2px}.ss-primary[aria-disabled=\"true\"]{background:var(--primary-button-fill);opacity:.55;cursor:not-allowed}.ss-secondary{color:var(--text);text-decoration:underline;text-underline-offset:3px;min-height:24px;display:inline-block}.ss-secondary:hover{color:var(--accent-hover)}.ss-secondary:focus-visible{outline:2px solid var(--text);outline-offset:2px}.ss-field input,.ss-field select,.ss-field textarea{background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:var(--radius-btn);min-height:48px;font-family:inherit;font-size:16px}.ss-field input:focus-visible,.ss-field select:focus-visible,.ss-field textarea:focus-visible{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:-1px}.ss-field select{appearance:none}.ss-field .ss-field-error{color:var(--accent);font-size:14px;margin-top:4px}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-shape-outline,.ss-contour{stroke:var(--text)}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "face-shape-quiz",
-    "contact-message"
+    "executableCapabilityIds": [
+      "face-shape-quiz",
+      "contact-message"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Marcellus&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Marcellus&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Face Shape Test",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy Policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of Use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie Notice",
-        "href": "/cookies/"
-      },
-      {
-        "label": "Refunds & Cancellations",
-        "href": "/refund/"
-      }
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Face Shape Test",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Notice",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refunds & Cancellations",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Face Shape Test is an independent site and is not affiliated with any app or brand. Results are for style guidance and fun — they are not a scientific or medical assessment of your face.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
     ]
   }
-],
-  "footerNote": "Face Shape Test is an independent site and is not affiliated with any app or brand. Results are for style guidance and fun — they are not a scientific or medical assessment of your face."
 }

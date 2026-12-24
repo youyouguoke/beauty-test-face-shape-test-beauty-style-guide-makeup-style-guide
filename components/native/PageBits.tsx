@@ -17,9 +17,9 @@ export function Inline({ text }: { text: string }) {
     last = m.index + m[0].length;
   }
   if (last < text.length) nodes.push(<span key={key++}>{text.slice(last)}</span>);
-  const parts = nodes.flatMap((n) =>
+  const parts: ReactNode[] = nodes.flatMap((n): ReactNode[] =>
     typeof n === "object" && n !== null && "props" in n && typeof (n as { props: { children?: unknown } }).props.children === "string"
-      ? String((n as { props: { children?: unknown } }).props.children).split(/(~~[^~]+~~)/g).map((p, i) =>
+      ? String((n as { props: { children?: unknown } }).props.children).split(/(~~[^~]+~~)/g).map((p, i): ReactNode =>
           p.startsWith("~~") && p.endsWith("~~") && p.length > 4 ? (
             <del key={`${key++}-d${i}`}>{p.slice(2, -2)}</del>
           ) : (
