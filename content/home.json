@@ -1,0 +1,185 @@
+{
+  "title": "Face Shape Test — Find Your Face Shape in 2 Minutes",
+  "description": "Free face shape test: answer a few questions about your forehead, jawline and face length and get one of six shapes, with makeup and hairstyle tips for it.",
+  "h1": "Face Shape Test",
+  "heroText": "Answer a short set of questions about your forehead width, cheekbones, jawline and face length. This face shape test scores your answers and returns one of six shapes — oval, round, square, heart, oblong or diamond — with styling tips to match. No photo upload, no sign-up to start, and how your answers are handled is [plainly stated](/privacy/).",
+  "ctas": [
+    {
+      "label": "Start the free test",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what reports add",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the test works",
+      "body": "Three short steps, right on this page.",
+      "steps": [
+        {
+          "title": "Answer the questions",
+          "body": "Each question compares two proportions: your forehead against your cheekbones, your jawline against the width of your face, face length against width. Pick the description that fits closer."
+        },
+        {
+          "title": "Get one shape",
+          "body": "A weighted rule set turns your answers into a single result. You will not be told you are between two shapes; the scoring commits to one."
+        },
+        {
+          "title": "Use what comes with it",
+          "body": "Every result carries contouring tips, an eyebrow shape that balances your proportions, and hairstyle direction for your shape — free for everyone."
+        }
+      ]
+    },
+    {
+      "id": "shapes",
+      "title": "The six shapes",
+      "body": "Every result is one of six shapes, each with its own styling logic.",
+      "table": {
+        "caption": "What each shape looks like",
+        "columns": [
+          "Shape",
+          "What to look for"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Oval face shape",
+              "Longer than wide, no sharp angles, jawline a little narrower than the cheekbones"
+            ],
+            "status": "working",
+            "recordKey": "shape-oval",
+            "observedAt": "2026-12-24"
+          },
+          {
+            "cells": [
+              "Round face shape",
+              "About as long as wide, soft jawline, fullest at the cheeks"
+            ],
+            "status": "working",
+            "recordKey": "shape-round",
+            "observedAt": "2026-12-24"
+          },
+          {
+            "cells": [
+              "Square face shape",
+              "Forehead, cheekbones and jawline close to the same width, strong angles"
+            ],
+            "status": "working",
+            "recordKey": "shape-square",
+            "observedAt": "2026-12-24"
+          },
+          {
+            "cells": [
+              "Heart face shape",
+              "Wide forehead and cheekbones tapering to a pointed chin"
+            ],
+            "status": "working",
+            "recordKey": "shape-heart",
+            "observedAt": "2026-12-24"
+          },
+          {
+            "cells": [
+              "Oblong face shape",
+              "Noticeably longer than wide, high forehead, few angles"
+            ],
+            "status": "working",
+            "recordKey": "shape-oblong",
+            "observedAt": "2026-12-24"
+          },
+          {
+            "cells": [
+              "Diamond face shape",
+              "Narrow forehead and chin, cheekbones the widest point"
+            ],
+            "status": "working",
+            "recordKey": "shape-diamond",
+            "observedAt": "2026-12-24"
+          }
+        ],
+        "lastCheckedAt": "2026-12-24"
+      }
+    },
+    {
+      "id": "start",
+      "title": "Find your shape",
+      "body": "The quiz is at the top of this page."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the face shape test free?",
+      "answer": "The quiz is free for everyone, with no sign-up. Personalized style reports are metered: 1 a day without signing in, 30 a month when you do. The paid plans add more — see [pricing](/pricing/)."
+    },
+    {
+      "question": "How accurate is the result?",
+      "answer": "The scoring follows a fixed weighted rule set, so the same answers always give the same shape. Treat the result as a guide for styling choices, not a measurement."
+    },
+    {
+      "question": "What happens to my answers?",
+      "answer": "They are used to score your result. What is stored and what is not is set out in the [privacy policy](/privacy/) and the [cookie notice](/cookies/)."
+    },
+    {
+      "question": "A result does not look right — can I ask about it?",
+      "answer": "Yes. [Write to us](/contact/) with the questions you answered and what you expected. The result is only as good as the answers, so rechecking them first helps."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Face Shape Test",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Web",
+        "description": "Answer questions about your forehead width, jawline and face length and get one of six face shapes with styling tips.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the face shape test free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The quiz is free for everyone, with no sign-up. Personalized style reports are metered: 1 a day without signing in, 30 a month when you do. The paid plans add more."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate is the result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The scoring follows a fixed weighted rule set, so the same answers always give the same shape. Treat the result as a guide for styling choices, not a measurement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my answers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They are used to score your result. What is stored and what is not is set out in the privacy policy and the cookie notice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A result does not look right — can I ask about it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Write to us with the questions you answered and what you expected. The result is only as good as the answers, so rechecking them first helps."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

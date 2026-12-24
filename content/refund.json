@@ -1,0 +1,73 @@
+{
+  "title": "Face Shape Test — Refunds & Cancellations",
+  "description": "How to cancel your Face Shape Test plan and when to ask for a refund. One page, plain answers, a form to reach us.",
+  "h1": "Refunds and Cancellations",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Request a refund",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "See plans and prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Where refunds start",
+      "body": "This page explains how to cancel a paid plan on Face Shape Test and when a refund makes sense. If your question is about what the face shape quiz reports or how it works, the tool page answers that; this page is about money already paid."
+    },
+    {
+      "id": "cancellation",
+      "title": "Cancel any time",
+      "body": "You can cancel a Pro or Studio subscription whenever you want, from your account settings. Cancelling stops the next charge immediately. You keep your monthly reports until the period you already paid for ends, then the plan simply does not renew."
+    },
+    {
+      "id": "refund-cases",
+      "title": "When to ask for a refund",
+      "body": "Ask through the form on our contact page. A refund request works best when it includes the email you paid with, roughly when you bought, and one line about what went wrong. We handle each request individually and return money to the same payment method that paid. The one-time 50-Report Pack is not a subscription: its 50 reports never expire, so a refund question there is usually about a double charge or a purchase you did not mean to make."
+    },
+    {
+      "id": "results",
+      "title": "If the result does not look right",
+      "body": "A face shape you disagree with is not by itself a defect, but it is worth telling us about. The quiz scores your answers on forehead width, cheekbones, and face length, and shapes that share features sit close together: a round face shape and a square one differ mainly in jaw angles, while a heart face shape and an oblong face shape differ in where the face is widest. If your result keeps landing between two shapes, retake it and answer the borderline questions the way you measure them, not by eye. Your hairstyle recommendations and eyebrow or contouring guidance follow from the shape, so a wrong shape is worth a correction before you act on the advice."
+    },
+    {
+      "id": "faq",
+      "title": "Refund questions",
+      "body": "",
+      "items": [
+        {
+          "title": "How long does a refund take to arrive?",
+          "body": "It goes back to the original payment method. Your bank or card provider sets how long that takes; we do not quote a fixed number of days."
+        },
+        {
+          "title": "What happens to reports I have not used?",
+          "body": "On a subscription, unused monthly reports end with the paid period. Pack reports never expire, so you can keep them and use them later."
+        },
+        {
+          "title": "Can I get a refund for a result I did not like?",
+          "body": "Tell us what happened through the contact form. We look at each case on its own; we would rather fix a wrong answer than refund a tool you can still use."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refunds and Cancellations",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Face Shape Test"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Face Shape Test",
+      "url": "https://site.example/"
+    }
+  }
+}

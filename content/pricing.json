@@ -1,0 +1,178 @@
+{
+  "title": "Pricing · Face Shape Test",
+  "description": "The quiz is free. Personalized style reports: 30 a month free when you sign in, 100 for $4.99 a month, 400 for $9.99, or a 50-report pack for $4.99.",
+  "h1": "Face Shape Test pricing",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Use the free quiz",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Everyone uses the quiz free. The plans are for visitors who want the personalized style report — written from your quiz result plus a few details you choose to share — in bigger monthly amounts.",
+      "items": [
+        {
+          "title": "Free — for trying the quiz",
+          "body": "$0. The full quiz, your shape and general tips for it, with no sign-up. Includes 30 personalized reports a month — 1 a day before you sign in."
+        },
+        {
+          "title": "Pro — recommended",
+          "body": "~~$4.99~~ $0.99 for your first month, new customers only, then $4.99 a month. 100 personalized reports a month, saved to your account."
+        },
+        {
+          "title": "Pro yearly",
+          "body": "About $4.17 a month, save about 17%. Billed $49.99 a year. The same 100 reports a month, paid once."
+        },
+        {
+          "title": "Studio — the full style system",
+          "body": "$9.99 a month for 400 personalized reports, plus the seasonal color analysis tool."
+        },
+        {
+          "title": "Studio yearly",
+          "body": "About $8.33 a month, save about 17%. Billed $99.99 a year. 400 reports a month plus the seasonal color tool."
+        },
+        {
+          "title": "50-Report Pack — no subscription",
+          "body": "$4.99 once for 50 reports that never expire. No renewal, no monthly plan."
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "What differs between plans",
+      "body": "One look at the rows that separate them.",
+      "table": {
+        "caption": "Plan differences",
+        "columns": [
+          "Free",
+          "Pro",
+          "Studio",
+          "50-Report Pack"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Seasonal color analysis tool",
+              "No",
+              "No",
+              "Yes"
+            ],
+            "status": "working",
+            "recordKey": "plan-color-tool",
+            "observedAt": "2026-12-24"
+          },
+          {
+            "cells": [
+              "First-month intro price",
+              "No",
+              "Yes",
+              "No"
+            ],
+            "status": "working",
+            "recordKey": "plan-intro-price",
+            "observedAt": "2026-12-24"
+          },
+          {
+            "cells": [
+              "Reports never expire",
+              "No",
+              "No",
+              "No"
+            ],
+            "status": "working",
+            "recordKey": "plan-pack-expiry",
+            "observedAt": "2026-12-24"
+          },
+          {
+            "cells": [
+              "Suits",
+              "trying the quiz",
+              "a monthly habit",
+              "heavy use, the full system"
+            ],
+            "status": "working",
+            "recordKey": "plan-fit",
+            "observedAt": "2026-12-24"
+          }
+        ],
+        "lastCheckedAt": "2026-12-24"
+      }
+    },
+    {
+      "id": "trust",
+      "title": "Payments",
+      "body": "Checkout is hosted, and card, Apple Pay and Google Pay are accepted. Any tax is shown at checkout before you confirm."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I cancel a subscription?",
+      "answer": "Yes, any time from your account. Cancelling stops the next renewal and keeps your reports until the end of the period you already paid for."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Refunds follow the [refund policy](/refund/). If a charge went through by mistake, send us the date and amount through the [contact page](/contact/)."
+    },
+    {
+      "question": "What happens after I pay?",
+      "answer": "You go back to the quiz result you were on, and your new monthly amount is ready on the same answers. A badge shows your plan and the reports left this month."
+    },
+    {
+      "question": "What do the personalized reports actually give me?",
+      "answer": "A written guide for your shape that also takes in details the quiz does not ask — skin type, hair volume, the looks you prefer — section by section, saved to your account to read again."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Face Shape Test",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Web",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro",
+        "price": "4.99",
+        "priceCurrency": "USD",
+        "description": "100 personalized style reports a month; $0.99 first month for new customers"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro yearly",
+        "price": "49.99",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "Studio",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "description": "400 personalized style reports a month plus seasonal color analysis"
+      },
+      {
+        "@type": "Offer",
+        "name": "Studio yearly",
+        "price": "99.99",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "50-Report Pack",
+        "price": "4.99",
+        "priceCurrency": "USD",
+        "description": "50 reports, one-time, never expire"
+      }
+    ]
+  }
+}

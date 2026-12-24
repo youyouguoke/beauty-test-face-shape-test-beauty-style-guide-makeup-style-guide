@@ -1,0 +1,52 @@
+{
+  "title": "Contact Us — Face Shape Test",
+  "description": "Write to the site's owner through the message form: a wrong-looking result, a missing feature, a billing question or a privacy request.",
+  "h1": "Contact",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "See plans and prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write in about",
+      "body": "Use the message form on this page — it reaches the site's owner directly. Pick the subject that fits and include what is listed, so the message can be acted on.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the answers you gave and the shape you expected. A result is only as good as its answers, so this is the first thing to check."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say what you were trying to do and where you got stuck."
+        },
+        {
+          "title": "A billing question",
+          "body": "Include the date and the amount of the charge, and the email on the account."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Include the email you signed in with, and what you want done."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this site cannot help with",
+      "body": "Face Shape Test is an independent site run by its owner. Messages cannot replace the tools: personal styling advice by email is not offered, and questions about another site's tool or account belong with that site."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": [
+      "Organization",
+      "WebSite"
+    ],
+    "name": "Face Shape Test",
+    "url": "https://site.example/"
+  }
+}

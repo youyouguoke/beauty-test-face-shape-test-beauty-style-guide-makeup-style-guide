@@ -1,0 +1,15 @@
+{
+  "available": [
+    "/images/entities/shape-oval.svg",
+    "/images/entities/shape-round.svg",
+    "/images/entities/shape-square.svg",
+    "/images/entities/shape-heart.svg",
+    "/images/entities/shape-oblong.svg",
+    "/images/entities/shape-diamond.svg",
+    "/images/entities/plan-color-tool.svg",
+    "/images/entities/plan-intro-price.svg",
+    "/images/entities/plan-pack-expiry.svg",
+    "/images/entities/plan-fit.svg"
+  ],
+  "missing": []
+}

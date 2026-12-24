@@ -1,0 +1,30 @@
+{
+  "title": "Cookie Notice — Face Shape Test",
+  "description": "This site sets only the cookies sign-in and checkout need. No advertising or tracking cookies, and how to clear them.",
+  "h1": "Cookie Notice",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Contact us",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "set",
+      "title": "What this site sets",
+      "body": "Only the cookies sign-in and checkout need. There are no advertising or tracking cookies on this site."
+    },
+    {
+      "id": "withdrawal",
+      "title": "Consent and withdrawal",
+      "body": "Clearing this site's cookies in your browser withdraws consent; sign-in and checkout will then need to set them again."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Notice"
+  }
+}

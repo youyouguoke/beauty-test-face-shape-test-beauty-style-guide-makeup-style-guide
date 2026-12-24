@@ -1,0 +1,49 @@
+{
+  "title": "Terms of Use — Face Shape Test",
+  "description": "The rules for using this site: acceptable use, what the results are, liability limits, and account termination.",
+  "h1": "Terms",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Contact us",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "use",
+      "title": "Acceptable use",
+      "body": "Use the site for your own styling decisions. Do not attempt to disrupt the service, circumvent its allowances, or resell its output."
+    },
+    {
+      "id": "warranty",
+      "title": "What the results are",
+      "body": "Results come from a fixed scoring rule set and are guidance for styling choices, not a guarantee of any outcome. The service is provided as it is."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "To the extent the law allows, the site's owner is not liable for losses that follow from decisions made on the basis of a quiz result or a style report."
+    },
+    {
+      "id": "independence",
+      "title": "Independence",
+      "body": "Face Shape Test is an independent site run by its owner and is not affiliated with, endorsed by, or sponsored by any brand it names."
+    },
+    {
+      "id": "termination",
+      "title": "Termination",
+      "body": "An account may be suspended or ended for misuse of the service. Paid reports already granted stay yours to the end of the period paid for."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": [
+      "Organization",
+      "WebSite"
+    ],
+    "name": "Face Shape Test",
+    "url": "https://site.example/"
+  }
+}

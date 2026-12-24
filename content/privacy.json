@@ -1,0 +1,53 @@
+{
+  "title": "Privacy Policy — Face Shape Test",
+  "description": "What this site collects, who processes it, how long it is kept, and how to reach us about it.",
+  "h1": "Privacy",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Contact us",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "collected",
+      "title": "What is collected",
+      "body": "Three kinds of data, and nothing else.",
+      "items": [
+        {
+          "title": "What you give the tool",
+          "body": "Your quiz answers and any details you add for a personalized report. They are used to produce your result and are not kept after the request unless you save it to your account."
+        },
+        {
+          "title": "Account email",
+          "body": "Taken at sign-in, used for sign-in, purchases and the receipts and notices that go with them. It is handled by the sign-in provider."
+        },
+        {
+          "title": "Payment details",
+          "body": "Held by the payment provider at checkout, never by this site."
+        }
+      ]
+    },
+    {
+      "id": "retention",
+      "title": "Retention",
+      "body": "Tool input is kept only for the request. Your account email stays while the account is open and is deleted on request."
+    },
+    {
+      "id": "rights",
+      "title": "Your rights and contact",
+      "body": "To ask what is held about you, or to have it deleted, write through the form on the [contact page](/contact/) with the email on your account."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": [
+      "Organization",
+      "WebSite"
+    ],
+    "name": "Face Shape Test",
+    "url": "https://site.example/"
+  }
+}
