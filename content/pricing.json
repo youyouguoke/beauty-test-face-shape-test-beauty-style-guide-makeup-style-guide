@@ -1,6 +1,6 @@
 {
   "title": "Pricing · Face Shape Test",
-  "description": "The quiz is free. Personalized style reports: 30 a month free when you sign in, 100 for $4.99 a month, 400 for $9.99, or a 50-report pack for $4.99.",
+  "description": "The quiz is free. Personalized style reports: 30 a month free, 100 for $4.99 a month ($0.99 first month), 400 for $9.99, or a 50-report pack at the same price, paid once.",
   "h1": "Face Shape Test pricing",
   "heroText": "",
   "ctas": [
@@ -34,11 +34,11 @@
         },
         {
           "title": "Studio yearly",
-          "body": "About $8.33 a month, save about 17%. Billed $99.99 a year. Example: a colour palette for each season's wardrobe refresh — spring, summer, autumn and winter — uses well under half the year's reports, leaving the rest for everyday outfit checks."
+          "body": "About $8.33 a month. Billed $99.99 a year — the same saving as Pro yearly. Example: a colour palette for each season's wardrobe refresh — spring, summer, autumn and winter — uses well under half the year's reports, leaving the rest for everyday outfit checks."
         },
         {
           "title": "50-Report Pack — no subscription",
-          "body": "$4.99 once for 50 reports that never expire. No renewal, no monthly plan."
+          "body": "One payment — the same as a month of Pro — for 50 reports that never expire. No renewal, no monthly plan."
         }
       ]
     },

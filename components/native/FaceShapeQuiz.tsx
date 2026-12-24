@@ -8,7 +8,6 @@ const QUESTIONS: {
   id: keyof QuizAnswers;
   labelKey: keyof UiStrings;
   options: { value: string; labelKey: keyof UiStrings }[];
-  control?: "select";
 }[] = [
   {
     id: "fst-q1",
@@ -58,7 +57,6 @@ const QUESTIONS: {
   {
     id: "fst-q6",
     labelKey: "quizQuestion6",
-    control: "select" as const,
     options: [
       { value: "prominent", labelKey: "optQ6Prominent" },
       { value: "neutral", labelKey: "optQ6Neutral" },
@@ -137,8 +135,7 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
         aria-label={t.quizTitle}
       >
         <div className="fst-quiz__grid">
-          {QUESTIONS.map((q, i) =>
-            q.control === "select" ? (
+          {QUESTIONS.map((q, i) => (
               <div key={q.id} className="fst-question">
                 <label htmlFor={q.id} className="fst-question__label">
                   <span className="fst-question__num" aria-hidden="true">
@@ -162,35 +159,7 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
                   ))}
                 </select>
               </div>
-            ) : (
-            <fieldset key={q.id} className="fst-question" data-tool-input={q.id}>
-              <legend>
-                <span className="fst-question__num" aria-hidden="true">
-                  {i + 1}
-                </span>
-                {t[q.labelKey]}
-              </legend>
-              <div className="fst-question__options" role="radiogroup" aria-label={t[q.labelKey]}>
-                {q.options.map((opt) => {
-                  const checked = answers[q.id] === opt.value;
-                  return (
-                    <label key={opt.value} className={`fst-chip${checked ? " is-checked" : ""}`}>
-                      <input
-                        type="radio"
-                        id={`${q.id}-${opt.value}`}
-                        name={q.id}
-                        value={opt.value}
-                        checked={checked}
-                        onChange={() => setAnswer(q.id, opt.value)}
-                      />
-                      <span>{t[opt.labelKey]}</span>
-                    </label>
-                  );
-                })}
-              </div>
-            </fieldset>
-            )
-          )}
+          ))}
         </div>
 
         {status === "error" && (
@@ -211,8 +180,7 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
               setStatus("error");
               const firstEmpty = QUESTIONS.find((q) => !answers[q.id]);
               if (firstEmpty) {
-                const firstOpt = firstEmpty.options[0].value;
-                const targetId = firstEmpty.control === "select" ? firstEmpty.id : `${firstEmpty.id}-${firstOpt}`;
+                const targetId = firstEmpty.id;
                 document.getElementById(targetId)?.scrollIntoView({ behavior: "smooth", block: "center" });
                 document.getElementById(targetId)?.focus({ preventScroll: true });
               }

@@ -274,7 +274,7 @@ main.fst-page {
 
 .fst-plan-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
   gap: 18px;
   margin-top: 18px;
 }
@@ -345,7 +345,7 @@ main.fst-page {
   font-size: 0.95rem;
   color: inherit;
   background: var(--fst-surface, #fff);
-  border: 1.5px solid #d8c3d4;
+  border: 1.5px solid #b5739f;
   border-radius: 12px;
 }
 
