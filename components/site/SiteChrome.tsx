@@ -1,3 +1,6 @@
+"use client";
+
+import { usePathname } from "next/navigation";
 import { uiStringsFor } from "@/lib/ui-strings";
 import MobileNav from "./MobileNav";
 import { SiteEvents } from "@/components/SiteEvents";
@@ -13,7 +16,15 @@ type ChromeConfig = {
   footerNote?: string | null;
 };
 
-export function SiteHeader({ config, path }: { config: ChromeConfig; path: string }) {
+export function SiteHeader({
+  config,
+  currentPath,
+}: {
+  config: ChromeConfig;
+  currentPath?: string;
+}) {
+  const pathname = usePathname();
+  const path = currentPath ?? pathname ?? "/";
   const t = uiStringsFor(config.language);
   const links: NavLink[] = [
     ...config.nav,

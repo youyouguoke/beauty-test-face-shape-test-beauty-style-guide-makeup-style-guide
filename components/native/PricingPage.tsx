@@ -1,4 +1,4 @@
-import { Faq, Inline, JsonLd, Sections, type Section } from "./PageBits";
+import { Faq, Inline, Sections, type Section } from "./PageBits";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 
@@ -6,7 +6,7 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
   const plans = content.sections.find((s) => s.id === "plans");
   return (
     <>
-      <SiteHeader config={config} path="/pricing/" />
+      <SiteHeader config={config} />
       <main id="main" className="fst-page">
         <div className="fst-narrow">
           <header className="fst-section">
@@ -49,7 +49,6 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
         </div>
       </main>
       <SiteFooter config={config} />
-      <JsonLd data={content.schema} />
     </>
   );
 }

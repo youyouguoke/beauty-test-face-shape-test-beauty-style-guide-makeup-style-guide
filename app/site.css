@@ -57,8 +57,9 @@ a { color: var(--fst-accent); }
 
 .fst-skip {
   position: absolute;
-  left: -999px;
+  left: 8px;
   top: 8px;
+  transform: translateY(-200%);
   background: var(--fst-surface);
   color: var(--fst-text);
   padding: 10px 16px;
@@ -66,7 +67,7 @@ a { color: var(--fst-accent); }
   z-index: 40;
 }
 .fst-skip:focus {
-  left: 8px;
+  transform: none;
 }
 
 .fst-header {
@@ -159,6 +160,16 @@ a { color: var(--fst-accent); }
 
 .fst-main {
   flex: 1;
+}
+
+.fst-hero {
+  padding-top: 32px;
+}
+
+.fst-narrow {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
 }
 
 .fst-stage {

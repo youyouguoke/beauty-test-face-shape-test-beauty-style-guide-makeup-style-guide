@@ -1,6 +1,6 @@
 import { uiStringsFor } from "@/lib/ui-strings";
 import FaceShapeQuiz from "./FaceShapeQuiz";
-import { Faq, JsonLd, Sections, type Section } from "./PageBits";
+import { Faq, Sections, type Section } from "./PageBits";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 
@@ -9,7 +9,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
   const quizHref = "#quiz";
   return (
     <>
-      <SiteHeader config={config} path="/" />
+      <SiteHeader config={config} />
       <main id="main" className="fst-page">
         <section id="quiz" className="fst-hero">
           <h1 className="fst-h1">{content.h1}</h1>
@@ -28,7 +28,6 @@ export default function HomePage({ content, config }: NativeRouteProps) {
         </div>
       </main>
       <SiteFooter config={config} />
-      <JsonLd data={content.schema} />
     </>
   );
 }

@@ -1,4 +1,4 @@
-import { Faq, JsonLd, Sections, type Section } from "./PageBits";
+import { Faq, Sections, type Section } from "./PageBits";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 
@@ -10,13 +10,13 @@ export default function LegalPage({
   const path = route?.path ?? "/";
   return (
     <>
-      <SiteHeader config={config} path={path} />
+      <SiteHeader config={config} />
       <main id="main" className="fst-page">
         <div className="fst-narrow">
           <header className="fst-section">
             <h1 className="fst-h1">{content.h1}</h1>
             {content.heroText ? (
-              <p className="fst-page-lead">{content.heroText}</p>
+              <p className="fst-page-lead">{renderCopy(content.heroText)}</p>
             ) : null}
           </header>
           <Sections sections={content.sections as unknown as Section[]} />
@@ -24,7 +24,24 @@ export default function LegalPage({
         </div>
       </main>
       <SiteFooter config={config} />
-      <JsonLd data={content.schema} />
     </>
   );
+}
+
+
+function renderCopy(value: string) {
+  const text = String(value ?? "");
+  const chunks = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  return chunks.map((chunk, index) => {
+    const bold = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(chunk);
+    if (!link) return chunk;
+    const label = link[1];
+    const href = link[2];
+    if (href.startsWith("https://")) {
+      return <a key={index} href={href} data-prose-link="" rel="nofollow noopener" target="_blank">{label}</a>;
+    }
+    return <a key={index} href={href} data-prose-link="">{label}</a>;
+  });
 }
