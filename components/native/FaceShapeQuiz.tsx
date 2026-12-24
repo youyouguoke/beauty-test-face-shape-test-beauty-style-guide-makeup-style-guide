@@ -173,6 +173,7 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
 
         <button
           type="submit"
+          data-jtbd-action="score"
           className="fst-quiz__go"
           aria-disabled={notReady}
           aria-busy={status === "working"}
@@ -198,7 +199,7 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
       </form>
 
       {status === "success" && result && (
-        <section id="fst-result" className="fst-result" aria-label={t.quizResultLabel}>
+        <section id="fst-result" className="fst-result" aria-label={t.quizResultLabel} data-tool-output={result}>
           <div className="fst-result__contour" aria-hidden="true">
             <svg viewBox="0 0 120 150" className="fst-contour" data-shape={result}>
               <path d={CONTOURS[result]} className="fst-contour__path" />

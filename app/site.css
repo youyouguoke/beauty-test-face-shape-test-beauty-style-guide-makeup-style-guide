@@ -169,6 +169,8 @@ a { color: var(--fst-accent); }
 }
 
 .fst-hero {
+  grid-column: full;
+  width: 100%;
   max-width: 1200px;
   margin: 0 auto;
   padding: 32px 24px 0;
@@ -179,10 +181,11 @@ main.fst-page {
 }
 
 .fst-narrow {
+  grid-column: full;
+  width: 100%;
   max-width: 1200px;
   min-width: 0;
-  overflow-wrap: break-word;
-  min-width: 0; /* grid child: let the wide plans table clip in its own scroller */
+  overflow-wrap: break-word; /* let the wide plans table clip in its own scroller */
   margin: 0 auto;
   padding: 40px 24px;
 }
