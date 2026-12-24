@@ -19,6 +19,14 @@ export default function HomePage({ content, config }: NativeRouteProps) {
         <div className="fst-narrow">
           <Sections sections={(content.sections as unknown as Section[]).slice(0, -1)} />
           <Faq faq={content.faq as never} />
+          <section className="fst-section" id="next-step">
+            <h2>Know your shape? Get the makeup for it</h2>
+            <p>
+              Once the test gives you your result, our guide{" "}
+              <a href="/makeup-for-your-face-shape/">Makeup for Your Face Shape</a>{" "}
+              shows the contour, blush and brow placement for it.
+            </p>
+          </section>
           <section className="fst-feedback" id="feedback">
             <h2>Questions or feedback?</h2>
             <p>Tell us what worked, what broke, or what you would like the test to cover next.</p>

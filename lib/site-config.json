@@ -209,6 +209,17 @@
       "copyContractRef": "copy:3b1e04a7707854aeaa562e0c5d0c7fdc7bed2530b5e870286f823d910de38d40",
       "verdict": "not_applicable",
       "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/makeup-for-your-face-shape/",
+      "contentKey": "makeup-for-your-face-shape",
+      "role": "guide",
+      "title": "Makeup for Your Face Shape: Tips by Shape",
+      "description": "Contour, blush and base tips for every face shape — plus eyebrow guidance. Take the free face shape test first to learn your shape in 2 minutes.",
+      "index": true,
+      "navLabel": "Makeup Tips",
+      "lastModified": "2026-12-24",
+      "canonical": "/makeup-for-your-face-shape/"
     }
   ],
   "nav": [
@@ -219,6 +230,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Makeup Tips",
+      "href": "/makeup-for-your-face-shape/"
     }
   ],
   "navGroups": [],

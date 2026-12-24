@@ -1,0 +1,83 @@
+{
+  "title": "Makeup for Your Face Shape: Tips by Shape",
+  "description": "Contour, blush and base tips for every face shape — plus eyebrow guidance. Take the free face shape test first to learn your shape in 2 minutes.",
+  "h1": "Makeup for Your Face Shape",
+  "heroText": "Every tip on this page depends on one thing: knowing your face shape. Take the free face shape test on our homepage first — no photo upload, no sign-up, done in about 2 minutes — then come back and read the section for your result.",
+  "ctas": [
+    {
+      "label": "Take the free face shape test",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "first-step",
+      "title": "Step one: know your shape",
+      "body": "Makeup for your face shape is a placement game. The same blush color, the same bronzer, the same brow pencil can soften, widen, lengthen or balance a face — entirely depending on where you put them. That only works if you know your starting point.\n\nGuessing is where most advice falls apart. People mislabel themselves, then follow tips for a shape they do not have and see no difference. Our quiz replaces the guess: it asks about proportions — forehead, cheekbones and jaw — entirely with questions, and returns one result with advice attached.\n\n**A worked example.** Suppose you answer that your cheekbones are the widest point of your face, your jaw is narrower than your forehead, and your face is longer than it is wide. The quiz weighs those answers and returns **heart** — forehead widest, tapering to a pointed chin. On your result page you would see heart-specific guidance right away: keep blush slightly lower and more horizontal on the cheeks, and avoid pulling contour up toward the temples, which emphasizes the width you are balancing. That is the loop this page extends: quiz first, shape-specific technique second.\n\nIf you would rather measure by hand, our guide to determining your face shape with a tape walks through the same proportions step by step."
+    },
+    {
+      "id": "proportions",
+      "title": "What face shape actually means for makeup",
+      "body": "Three proportions decide everything you read below:\n\n- **Forehead width** — how broad your forehead is against the rest of your face. It sets whether bronzer near the temples helps or hurts.\n- **Cheekbones** — whether they are the widest point or share the stage with your jaw. It sets where blush sits and how high you sweep it.\n- **Jawline** — its width relative to the forehead, and whether the chin comes to a point or sits squared off. It sets where contour and highlight belong.\n\nFace shape makeup tips are not rules about what faces are good. Every shape has features worth emphasizing — high cheekbones, a soft jaw, an elegant length. The tips are styling choices: if you want your face to read a little more balanced, here is where product goes. If you love a feature the tips would soften, skip that tip. You are the stylist; the shape is just the map.\n\nOne note before the by-shape section: our quiz returns **six** face shapes — round, oval, square, heart, diamond and oblong. Some beauty lists name a seventh, \"triangle\" (a jaw wider than the forehead). Our quiz distinguishes the proportions that define it within its square and diamond results instead, so we match the tool and cover those six here."
+    },
+    {
+      "id": "by-shape",
+      "title": "Blush, contour and brows by shape",
+      "body": "This is the core of the page. Find your quiz result and read the whole block — blush, contour and brows work together, and the brow note at the end of each section is part of the same plan.",
+      "items": [
+        {
+          "title": "Round: add vertical lines and lift",
+          "body": "With a round face, width and length are close to equal and the cheeks are soft and full. Blush placement is your main lever: start it slightly higher on the cheekbone and sweep it up toward the temples rather than blending it in circles on the apples — the diagonal line reads as lift and length. Contour along the outer sides of the forehead and under the cheekbones, and a touch of highlight down the center of the face adds vertical emphasis. Skip heavy blush on the apples alone, which circles the face back to round. **Brows:** a defined arch is your friend — a soft angled brow with a visible peak adds the vertical structure the rest of your look is building. Avoid flat, straight brows, which echo the roundness."
+        },
+        {
+          "title": "Oval: keep the balance, play with placement",
+          "body": "Oval is the proportional baseline — forehead slightly wider than the chin, cheekbones the widest point, gentle length. Nothing needs correcting, which is why oval face makeup tips are mostly about placement freedom. Blush on the apples of the cheeks, blended softly out, flatters. Contour is optional and works best as subtle definition under the cheekbones rather than reshaping. Experiment: horizontal blush, draping, stronger contour for evening — an oval carries all of it. **Brows:** a natural, gently arched brow suits you; the arch should follow your own brow's shape rather than be built from scratch. If your oval leans long, a flatter, straighter brow shortens the read slightly."
+        },
+        {
+          "title": "Square: soften the corners",
+          "body": "A square face has a strong, squared jaw roughly as wide as the forehead — the goal of most square face makeup is softening those corners without hiding them. Contour the outer jaw on both sides and blend generously toward the chin so no hard edge shows, and add a light sweep along the temples if your forehead reads especially broad. Blush in rounded, well-blended circles on the apples counteracts angularity with curves. Highlight the center of the forehead and chin to draw the eye inward. **Brows:** a rounded or softly curved brow balances the straight lines below — a defined but curved arch, not a sharp peaked one and not a hard straight brow. Heavy, boxy brows would double the angularity."
+        },
+        {
+          "title": "Heart: balance forehead and chin",
+          "body": "Heart faces are widest at the forehead or cheekbones and taper to a pointed chin. Blush placement sits slightly lower and more horizontal on the cheek — sweeping it up toward the temples adds width at the top, the area you are balancing down. Contour the temples and the sides of the forehead lightly, and keep contour away from the chin, which is already narrow. A small amount of highlight on the chin and under the eyes brings light to the lower face. **Brows:** a soft, medium arch works; a very high, dramatic peak widens the upper face further, and a flat straight brow can make the taper below feel more extreme. Think gentle curve that follows your natural line."
+        },
+        {
+          "title": "Diamond: flatter the forehead and chin",
+          "body": "Diamond faces have striking, prominent cheekbones as the widest point, with both forehead and chin narrower. Your cheekbones are the feature to celebrate — blush right on the highest point of the cheekbone, blended slightly out and back, reads beautifully. To balance, bring gentle width to the forehead and chin: highlight the center of the forehead and the chin, and skip contour on those areas entirely. Contour, if you use it, belongs below the cheekbone only, lightly, to keep the cheek from reading narrower than it is. **Brows:** your natural brow often sits high with a natural arch — keep it. Slightly extending the tail of the brow outward adds a little width at the top, which balances the narrow forehead. Avoid over-thinning, which exaggerates the diamond."
+        },
+        {
+          "title": "Oblong: shorten and widen the read",
+          "body": "Oblong (sometimes called rectangular or long) faces are noticeably longer than they are wide, with a fairly even forehead and jaw. Blush placement should be more horizontal — apply it on the apples and blend outward toward the ears rather than up, so the line reads wide instead of long. Contour along the hairline at the top of the forehead and under the chin, a small amount at both ends, which visually shortens the face. Skip vertical highlight down the center — it lengthens. **Brows:** a flatter, straighter, slightly extended brow is the single most effective oblong adjustment — horizontal brows cut the vertical read. Avoid high arched brows, which add length."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "title": "Base and foundation choices by shape",
+      "body": "Base makeup shapes perception just as much as contour does — it decides which planes of the face catch light. The same principle applies: emphasize what you want seen, soften what you want balanced.\n\n- **Round:** matte the sides of the face and keep the center of the forehead and chin luminous; the light-down-the-middle read adds the length your blush is already building.\n- **Oval:** an even, natural finish anywhere — your proportions need no light direction.\n- **Square:** keep the jaw and temples matte and unhighlighted; place glow on the high points of the cheeks and the center of the face so corners recede.\n- **Heart:** luminizer or brightening concealer on the chin and under-eye area brings balance to the narrow lower half; keep the forehead's finish flat.\n- **Diamond:** glow on forehead center and chin, matte at the outer cheek edges.\n- **Oblong:** matte at the hairline and chin, with any glow placed horizontally on the cheekbones.\n\nFoundation shade and coverage stay the same whatever your shape — coverage is about skin, not geometry. Shape matters only in where you place highlight, contour and brightening within the same base."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to know my face shape before using these tips?",
+      "answer": "Yes — every tip here is placement, and placement only makes sense against your proportions. The free quiz on the homepage gives you your shape in about 2 minutes, with no photo upload."
+    },
+    {
+      "question": "My face does not fit neatly into one shape. Which tips do I use?",
+      "answer": "Most faces lean toward one shape rather than matching it exactly. Take the quiz, read your result's section first, then borrow from the neighboring shape for the one feature that differs — for example, a heart face with a wider jaw can take the chin-softening note from the square section."
+    },
+    {
+      "question": "Why does the quiz return six shapes when some lists name seven?",
+      "answer": "Our quiz returns round, oval, square, heart, diamond and oblong. Lists that add a seventh \"triangle\" shape (jaw wider than the forehead) describe proportions our quiz distinguishes within its square and diamond results, so we write tips for the shapes the tool actually returns."
+    },
+    {
+      "question": "Can I use these tips if I love my face exactly as it is?",
+      "answer": "Absolutely — these are styling choices, not corrections. Every shape has features worth playing up, and the tips work in both directions: the diamond section's cheekbone blush, for instance, is about celebrating a feature, not fixing one."
+    },
+    {
+      "question": "Should foundation or blush go on first?",
+      "answer": "Base first, then cream blush and contour, then powder, then powder products. The by-shape placement advice above applies whichever formula you use — only the layering order changes."
+    }
+  ]
+}

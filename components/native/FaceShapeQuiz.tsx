@@ -253,6 +253,10 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
                 <dd>{t[`hair${result.charAt(0).toUpperCase()}${result.slice(1)}` as keyof UiStrings]}</dd>
               </div>
             </dl>
+            <p className="fst-result__more">
+              Want the full contour, blush and brow map for your shape? Read{" "}
+              <a href="/makeup-for-your-face-shape/">Makeup for Your Face Shape</a>.
+            </p>
             <div className="fst-result__actions">
               <p className="fst-result__hint">{t.quizRetake}</p>
               <button type="button" className="fst-quiz__again" onClick={restart}>
