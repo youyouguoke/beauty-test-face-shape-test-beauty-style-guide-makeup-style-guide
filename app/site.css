@@ -24,6 +24,12 @@ html {
   font-family: var(--fst-font);
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-size: 17px;
@@ -163,14 +169,117 @@ a { color: var(--fst-accent); }
 }
 
 .fst-hero {
-  padding-top: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px 0;
+}
+
+main.fst-page {
+  min-width: 0;
 }
 
 .fst-narrow {
   max-width: 1200px;
+  min-width: 0;
+  overflow-wrap: break-word;
+  min-width: 0; /* grid child: let the wide plans table clip in its own scroller */
   margin: 0 auto;
   padding: 40px 24px;
 }
+
+/* Sections live inside .fst-narrow: no second container, no double padding. */
+.fst-narrow .fst-section {
+  max-width: none;
+  padding: 0;
+  margin: 56px 0 0;
+}
+.fst-narrow .fst-section:first-child {
+  margin-top: 0;
+}
+
+.fst-h1 {
+  font-size: 2.2rem;
+  text-wrap: balance;
+}
+
+.fst-page-lead {
+  font-size: 1.05rem;
+  color: var(--fst-secondary);
+  max-width: 60ch;
+  margin: 10px 0 0;
+}
+
+.fst-section__lead {
+  font-size: 1.05rem;
+  color: var(--fst-secondary);
+  max-width: 62ch;
+  margin: 0 0 18px;
+}
+
+.fst-small {
+  font-size: 0.85rem;
+  color: var(--fst-secondary);
+  margin: 12px 0 0;
+}
+
+.fst-steps {
+  list-style: none;
+  counter-reset: fst-step;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+  max-width: 72ch;
+}
+.fst-steps li {
+  counter-increment: fst-step;
+  padding-left: 40px;
+  position: relative;
+}
+.fst-steps li::before {
+  content: counter(fst-step);
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  border-radius: 50%;
+  background: var(--fst-bg);
+  color: var(--fst-accent);
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+.fst-steps p { margin: 2px 0 0; }
+
+.fst-items {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+  max-width: 72ch;
+}
+.fst-items li {
+  background: var(--fst-surface);
+  border: 1px solid var(--fst-line);
+  border-radius: var(--fst-radius-card);
+  padding: 14px 18px;
+}
+.fst-items p { margin: 2px 0 0; color: var(--fst-text); }
+
+.fst-plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.fst-closing {
+  text-align: center;
+}
+.fst-closing p { max-width: 60ch; margin: 10px auto 20px; }
 
 .fst-stage {
   max-width: 820px;

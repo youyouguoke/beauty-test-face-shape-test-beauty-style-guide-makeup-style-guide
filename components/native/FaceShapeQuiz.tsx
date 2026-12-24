@@ -136,7 +136,7 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
       >
         <div className="fst-quiz__grid">
           {QUESTIONS.map((q, i) => (
-            <fieldset key={q.id} className="fst-question">
+            <fieldset key={q.id} className="fst-question" data-tool-input={q.id}>
               <legend>
                 <span className="fst-question__num" aria-hidden="true">
                   {i + 1}

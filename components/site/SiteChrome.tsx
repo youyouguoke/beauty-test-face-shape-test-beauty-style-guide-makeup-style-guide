@@ -26,10 +26,13 @@ export function SiteHeader({
   const pathname = usePathname();
   const path = currentPath ?? pathname ?? "/";
   const t = uiStringsFor(config.language);
-  const links: NavLink[] = [
+  const allLinks: NavLink[] = [
     ...config.nav,
     { label: "Contact", href: "/contact/" },
   ];
+  // The brand link already points at "/" with this label: one entry on the
+  // desktop row, the full list stays in the phone menu.
+  const links = allLinks.filter((l) => l.href !== "/");
   return (
     <>
       <a className="fst-skip" href="#main">

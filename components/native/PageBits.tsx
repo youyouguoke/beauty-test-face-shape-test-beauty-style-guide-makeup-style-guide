@@ -1,18 +1,34 @@
 import type { ReactNode } from "react";
 
 export function Inline({ text }: { text: string }) {
-  const parts = text.split(/(~~[^~]+~~)/g);
-  return (
-    <>
-      {parts.map((p, i) =>
-        p.startsWith("~~") && p.endsWith("~~") && p.length > 4 ? (
-          <del key={i}>{p.slice(2, -2)}</del>
-        ) : (
-          <span key={i}>{p}</span>
-        ),
-      )}
-    </>
+  // Render inline [label](href) markdown links as real anchors; ~~strike~~ as <del>.
+  const nodes: ReactNode[] = [];
+  const re = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  let key = 0;
+  while ((m = re.exec(text))) {
+    if (m.index > last) nodes.push(<span key={key++}>{text.slice(last, m.index)}</span>);
+    nodes.push(
+      <a key={key++} href={m[2]}>
+        {m[1]}
+      </a>,
+    );
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) nodes.push(<span key={key++}>{text.slice(last)}</span>);
+  const parts = nodes.flatMap((n) =>
+    typeof n === "object" && n !== null && "props" in n && typeof (n as { props: { children?: unknown } }).props.children === "string"
+      ? String((n as { props: { children?: unknown } }).props.children).split(/(~~[^~]+~~)/g).map((p, i) =>
+          p.startsWith("~~") && p.endsWith("~~") && p.length > 4 ? (
+            <del key={`${key++}-d${i}`}>{p.slice(2, -2)}</del>
+          ) : (
+            <span key={`${key++}-s${i}`}>{p}</span>
+          ),
+        )
+      : [n],
   );
+  return <>{parts}</>;
 }
 
 export type Section = {

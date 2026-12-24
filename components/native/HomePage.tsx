@@ -18,7 +18,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
         <div className="fst-narrow">
           <Sections sections={(content.sections as unknown as Section[]).slice(0, -1)} />
           <Faq faq={content.faq as never} />
-          <section className="fst-closing" id="closing">
+          <section className="fst-closing" id={content.sections.at(-1)?.id ?? "closing"}>
             <h2>{content.sections.at(-1)?.title ?? ""}</h2>
             <p>{content.sections.at(-1)?.body ?? ""}</p>
             <a className="fst-btn" href={quizHref}>
