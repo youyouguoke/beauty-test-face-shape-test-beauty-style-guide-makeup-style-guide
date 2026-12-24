@@ -8,6 +8,7 @@ const QUESTIONS: {
   id: keyof QuizAnswers;
   labelKey: keyof UiStrings;
   options: { value: string; labelKey: keyof UiStrings }[];
+  control?: "select";
 }[] = [
   {
     id: "fst-q1",
@@ -57,6 +58,7 @@ const QUESTIONS: {
   {
     id: "fst-q6",
     labelKey: "quizQuestion6",
+    control: "select" as const,
     options: [
       { value: "prominent", labelKey: "optQ6Prominent" },
       { value: "neutral", labelKey: "optQ6Neutral" },
@@ -135,7 +137,32 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
         aria-label={t.quizTitle}
       >
         <div className="fst-quiz__grid">
-          {QUESTIONS.map((q, i) => (
+          {QUESTIONS.map((q, i) =>
+            q.control === "select" ? (
+              <div key={q.id} className="fst-question">
+                <label htmlFor={q.id} className="fst-question__label">
+                  <span className="fst-question__num" aria-hidden="true">
+                    {i + 1}
+                  </span>
+                  {t[q.labelKey]}
+                </label>
+                <select
+                  id={q.id}
+                  name={q.id}
+                  className="fst-question__select"
+                  data-tool-input={q.id}
+                  value={answers[q.id]}
+                  onChange={(e) => setAnswer(q.id, e.target.value)}
+                >
+                  <option value="">{t.quizChoosePlaceholder}</option>
+                  {q.options.map((opt) => (
+                    <option key={opt.value} value={opt.value}>
+                      {t[opt.labelKey]}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            ) : (
             <fieldset key={q.id} className="fst-question" data-tool-input={q.id}>
               <legend>
                 <span className="fst-question__num" aria-hidden="true">
@@ -162,7 +189,8 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
                 })}
               </div>
             </fieldset>
-          ))}
+            )
+          )}
         </div>
 
         {status === "error" && (
@@ -176,7 +204,6 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
           type="button"
           data-jtbd-action="score"
           className="fst-quiz__go"
-          aria-disabled={notReady}
           aria-busy={status === "working"}
           onClick={(e) => {
             if (notReady) {
@@ -185,8 +212,9 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
               const firstEmpty = QUESTIONS.find((q) => !answers[q.id]);
               if (firstEmpty) {
                 const firstOpt = firstEmpty.options[0].value;
-                document.getElementById(`${firstEmpty.id}-${firstOpt}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
-                document.getElementById(`${firstEmpty.id}-${firstOpt}`)?.focus({ preventScroll: true });
+                const targetId = firstEmpty.control === "select" ? firstEmpty.id : `${firstEmpty.id}-${firstOpt}`;
+                document.getElementById(targetId)?.scrollIntoView({ behavior: "smooth", block: "center" });
+                document.getElementById(targetId)?.focus({ preventScroll: true });
               }
             } else {
               run();

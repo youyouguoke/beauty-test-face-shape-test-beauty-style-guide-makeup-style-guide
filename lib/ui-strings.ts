@@ -46,6 +46,7 @@ const primary = {
   optQ6Prominent: "Prominent, the most striking feature",
   optQ6Neutral: "Neither prominent nor flat",
   optQ6Flat: "Fairly flat",
+  quizChoosePlaceholder: "Choose an answer",
 
   // Quiz states
   quizNotReady: "Answer all six questions to see your shape",

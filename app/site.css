@@ -328,12 +328,30 @@ main.fst-page {
   min-width: 0;
 }
 
-.fst-question legend {
+.fst-question legend,
+.fst-question__label {
   font-weight: 700;
   font-size: 0.98rem;
   margin-bottom: 10px;
   padding: 0;
   line-height: 1.35;
+}
+
+.fst-question__select {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 0.95rem;
+  color: inherit;
+  background: var(--fst-surface, #fff);
+  border: 1.5px solid #d8c3d4;
+  border-radius: 12px;
+}
+
+.fst-question__select:focus-visible {
+  outline: 2px solid var(--fst-accent, #d6336c);
+  outline-offset: 2px;
 }
 
 .fst-question__num {
@@ -383,8 +401,7 @@ main.fst-page {
   outline-offset: 2px;
   border-radius: 999px;
 }
-.fst-chip:hover { border-color: var(--fst-accent); }
-.fst-chip.is-checked {
+.fst-chip:hover { border-color: var(--fst-accent); }.fst-chip.is-checked {
   border-color: var(--fst-accent);
   background: #fbeef3;
   color: var(--fst-accent);
