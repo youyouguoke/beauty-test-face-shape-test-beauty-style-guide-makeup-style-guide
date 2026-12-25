@@ -1,5 +1,31 @@
 import type { ReactNode } from "react";
 
+// Bare internal paths written in the copy ("see /makeup-for-your-face-shape/")
+// become real links at render time, so a reader is never shown a raw path.
+const BARE_PATH_RE = /(^|[\s(])(\/[a-z0-9][a-z0-9-]*\/)(?=[\s.,;:)]|$)/g;
+
+function linkifyBarePaths(text: string, keyBase: string): ReactNode[] {
+  const parts: ReactNode[] = [];
+  let last = 0;
+  let m: RegExpExecArray | null;
+  let k = 0;
+  BARE_PATH_RE.lastIndex = 0;
+  while ((m = BARE_PATH_RE.exec(text))) {
+    const lead = m[1];
+    const path = m[2];
+    const start = m.index + lead.length;
+    if (start > last) parts.push(<span key={`${keyBase}-p${k++}`}>{text.slice(last, start)}</span>);
+    parts.push(
+      <a key={`${keyBase}-a${k++}`} href={path}>
+        {path}
+      </a>,
+    );
+    last = start + path.length;
+  }
+  if (last < text.length) parts.push(<span key={`${keyBase}-p${k++}`}>{text.slice(last)}</span>);
+  return parts.length ? parts : [<span key={keyBase}>{text}</span>];
+}
+
 export function Inline({ text }: { text: string }) {
   // Render inline [label](href) markdown links as real anchors; ~~strike~~ as <del>.
   const nodes: ReactNode[] = [];
@@ -8,7 +34,7 @@ export function Inline({ text }: { text: string }) {
   let m: RegExpExecArray | null;
   let key = 0;
   while ((m = re.exec(text))) {
-    if (m.index > last) nodes.push(<span key={key++}>{text.slice(last, m.index)}</span>);
+    if (m.index > last) nodes.push(...linkifyBarePaths(text.slice(last, m.index), `k${key++}`));
     nodes.push(
       <a key={key++} href={m[2]}>
         {m[1]}
@@ -16,7 +42,7 @@ export function Inline({ text }: { text: string }) {
     );
     last = m.index + m[0].length;
   }
-  if (last < text.length) nodes.push(<span key={key++}>{text.slice(last)}</span>);
+  if (last < text.length) nodes.push(...linkifyBarePaths(text.slice(last), `k${key++}`));
   const parts: ReactNode[] = nodes.flatMap((n): ReactNode[] =>
     typeof n === "object" && n !== null && "props" in n && typeof (n as { props: { children?: unknown } }).props.children === "string"
       ? String((n as { props: { children?: unknown } }).props.children).split(/(~~[^~]+~~)/g).map((p, i): ReactNode =>

@@ -220,6 +220,17 @@
       "navLabel": "Makeup Tips",
       "lastModified": "2026-12-24",
       "canonical": "/makeup-for-your-face-shape/"
+    },
+    {
+      "path": "/face-shapes-explained/",
+      "contentKey": "face-shapes-explained",
+      "role": "guide",
+      "title": "Face Shapes Explained: The 7 Shapes and Their Features",
+      "description": "A plain-English guide to face shapes: oval, round, square, heart, diamond, oblong and triangle, with the features that define each and how to tell yours apart.",
+      "index": true,
+      "navLabel": "Face Shapes Explained",
+      "lastModified": "2026-12-25",
+      "canonical": "/face-shapes-explained/"
     }
   ],
   "nav": [
@@ -234,6 +245,10 @@
     {
       "label": "Makeup Tips",
       "href": "/makeup-for-your-face-shape/"
+    },
+    {
+      "label": "Face Shapes Explained",
+      "href": "/face-shapes-explained/"
     }
   ],
   "navGroups": [],

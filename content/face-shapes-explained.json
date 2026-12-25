@@ -1,0 +1,93 @@
+{
+  "title": "Face Shapes Explained: The 7 Shapes and Their Features",
+  "description": "A plain-English guide to face shapes: oval, round, square, heart, diamond, oblong and triangle, with the features that define each and how to tell yours apart.",
+  "h1": "Face Shapes Explained",
+  "heroText": "Your face shape is simply the proportions of three widths — forehead, cheekbones and jawline — plus how long your face is against how wide. Those proportions decide which blush placement, hairstyle lines and brow shapes flatter you, and which ones work against you. This guide explains the shapes in plain English so you can recognize features on your own face without judgment — every shape has features worth celebrating.",
+  "ctas": [
+    {
+      "label": "Take the free face shape test",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Browse makeup tips by shape",
+      "href": "/makeup-for-your-face-shape/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-it-matters",
+      "title": "Why face shape matters",
+      "body": "Face shape is not a grade and it is not a compliment or an insult — it is a map. Makeup, hairstyles and eyebrows are placement decisions, and your proportions tell you where placement works.\n\nA blush swept up toward the temples adds visual lift; the same blush blended flat on the apples reads as width. A strong, squared jaw can be softened with contour or celebrated as definition — both are choices, and the shape just tells you which lever you are pulling. Brow shape changes how long or short a face reads more than almost any other feature.\n\nNone of this says any shape is better. Oval faces get praised as a \"baseline,\" but high cheekbones, an elegant strong jaw or a soft roundness are features plenty of people deliberately emphasize. Knowing your shape means you choose on purpose instead of following generic advice that was written for someone else's face."
+    },
+    {
+      "id": "the-measurements",
+      "title": "The measurements that separate the shapes",
+      "body": "Every face shape is a combination of the same few proportions. If you understand these, the seven shapes below stop being a list to memorize and become a pattern you can see.\n\n- **Forehead width** — how broad your forehead is compared with the rest of your face. The quiz asks this the same way: is your forehead the widest part, or do your cheekbones outdo it?\n- **Cheekbone width** — whether your cheekbones are the widest point of your face or share the stage with your jaw. Prominent cheekbones are the defining feature of two shapes on their own.\n- **Jawline width and shape** — how your jaw compares with your forehead, and whether your chin comes to a point, rounds off or sits squared and angular. This is often the fastest way to tell near-identical shapes apart.\n- **Face length against width** — whether your face is roughly as long as it is wide, slightly longer, or noticeably longer. This single proportion is what separates round from oblong.\n\nYou do not need a tape to follow this guide — the questions on our homepage test use exactly this vocabulary, which is why understanding the terms here makes your quiz answers more confident."
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: reading the proportions",
+      "body": "Here is how the proportions turn into a shape, using the same logic the quiz applies.\n\nSuppose you look in the mirror and note: your forehead is the widest point of your face, your cheekbones are close behind, your jaw is clearly narrower and tapers down to a pointed chin, and your face is slightly longer than it is wide. Forehead widest plus a taper to a pointed chin is the signature of **heart**. Had the chin instead been rounded and soft with cheeks carrying the width, the same broad forehead would point toward **round**. Had the forehead and jaw matched width with squared corners, it would read **square**.\n\nOne set of measurements, three different conclusions — the deciding facts were the jaw width and the chin's shape. That is the whole skill: check the widths in order, then check the chin. If you want a checked answer rather than a self-assessment, our test on the homepage asks these questions one at a time and applies its documented weighted rule set to return a single shape."
+    },
+    {
+      "id": "the-shapes",
+      "title": "The seven shapes, one by one",
+      "body": "Our quiz returns six shapes: oval, round, square, heart, diamond and oblong. Some beauty lists add a seventh, **triangle** — a jaw wider than the forehead — so we explain all seven here, noting where the triangle's proportions live inside our quiz's other results. Each shape below links to the styling advice that fits it.",
+      "items": [
+        {
+          "title": "Oval: the gentle baseline",
+          "body": "Forehead slightly wider than the chin, cheekbones the widest point, face gently longer than it is wide, with soft, rounded contours — nothing extreme. The cue: no single feature dominates and the face tapers smoothly from top to bottom. Because oval is balanced, styling is about placement freedom rather than correction, which makes it the easiest shape to experiment with. See the oval guidance on /makeup-for-your-face-shape/."
+        },
+        {
+          "title": "Round: soft, full and even",
+          "body": "Width and length are close to equal, cheeks are full, and the jaw and chin are soft with no sharp corners. The cue: your face does not read noticeably longer than it is wide, and angles are hard to find anywhere. Styling usually plays with vertical lines and lift for contrast — though emphasizing roundness's softness is equally valid. Round-specific placement is on /makeup-for-your-face-shape/."
+        },
+        {
+          "title": "Square: strong lines, matched widths",
+          "body": "Forehead, cheekbones and jaw are all close in width, and the jawline is squared with a defined, angular chin. The cue: a strong jaw roughly as wide as the forehead, with visible corners. Styling choices tend to either soften those corners or lean into the structure — both directions are covered in the square section of /makeup-for-your-face-shape/."
+        },
+        {
+          "title": "Heart: wide at the top, pointed at the chin",
+          "body": "Forehead or cheekbones are the widest point and the face tapers to a distinctly pointed chin. The cue: the upper face is clearly broader than the lower face. Styling usually balances the width above against the narrowness below. The heart-specific tips live on /makeup-for-your-face-shape/."
+        },
+        {
+          "title": "Diamond: cheekbones rule",
+          "body": "Cheekbones are dramatically the widest point, with both forehead and chin narrower than them. The cue: prominent cheekbones that outshine everything above and below. Styling typically celebrates the cheekbones while gently widening the forehead and chin. Diamond guidance is on /makeup-for-your-face-shape/."
+        },
+        {
+          "title": "Oblong: clearly longer than wide",
+          "body": "The face is noticeably longer than it is wide, with a fairly even forehead and jaw — sometimes called rectangular or long. The cue: length is the dominant impression, and forehead and jaw widths match. Styling tends toward horizontal emphasis to shorten the read, though a long, elegant face is a feature in itself. The oblong section of /makeup-for-your-face-shape/ has the placement details."
+        },
+        {
+          "title": "Triangle: jaw wider than forehead",
+          "body": "The seventh shape in many beauty lists: the jawline is the widest part of the face, broader than the forehead, often with a strong lower face. The cue: your jaw measures wider than your forehead, the reverse of the heart. Our quiz does not return triangle as a separate result — it distinguishes the proportions that define it within its square and diamond results — so if your widest point is your jaw, read the square and diamond styling advice on /makeup-for-your-face-shape/ as your closest match."
+        }
+      ]
+    },
+    {
+      "id": "quiz-vs-guide",
+      "title": "This guide explains; the test assigns",
+      "body": "Reading about shapes helps you understand the vocabulary and see the patterns, but self-assessment has a known weakness: we are bad judges of our own proportions, and mirror bias makes near-identical shapes easy to confuse — round versus square and heart versus oval are the classic mix-ups.\n\nThat is why the fastest way to a conclusion is to take the face shape test on our homepage. It asks about the proportions in this guide with plain questions — no photo upload, no sign-up, done in about 2 minutes — and applies its documented weighted rule set to return one shape with advice attached. The division of labor is simple: this guide explains what the shapes are and why they matter; the test assigns yours. If you want to see exactly how the scoring works, our methodology page publishes the rules openly."
+    },
+    {
+      "id": "common-mistakes",
+      "title": "Common mix-ups and how to fix them",
+      "body": "A few confusions account for most wrong self-labels:\n\n- **Round vs. square.** Both have width and length close to equal. The deciding fact is the chin and jaw: soft and rounded means round; squared corners mean square. Check the chin first, not the cheeks.\n- **Heart vs. oval.** Both taper from a wider top. The deciding fact is how far the taper goes: a distinctly pointed chin means heart; a gently rounded chin means oval.\n- **Oblong vs. everything else.** People underestimate length. If your face is clearly longer than it is wide, that proportion outranks the width comparison in most cases.\n- **Focusing on one feature.** A single strong feature — full cheeks, a sharp chin — can make you claim a shape that one measurement supports and the others do not. Always check all three widths plus length before deciding.\n\nIf two shapes still seem to fit, that is a good moment to let the quiz weigh the answers for you on the homepage."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How many face shapes are there?",
+      "answer": "Most beauty sources recognize seven: oval, round, square, heart, diamond, oblong and triangle. Our quiz returns six of them — oval, round, square, heart, diamond and oblong — and distinguishes the proportions that define triangle within its square and diamond results instead."
+    },
+    {
+      "question": "Can my features mix between shapes?",
+      "answer": "Yes, and it is common. Real faces rarely match a shape description exactly — you might have a heart's taper with a square's strong jaw, or cheekbones that read diamond against an oval baseline. The shapes are a map of tendencies, not rigid boxes; the test resolves a mixed picture into the one shape its weighted rule set fits best."
+    },
+    {
+      "question": "How does the test decide on one shape?",
+      "answer": "Each answer you give maps to proportions — forehead width, cheekbone width, jawline width and length against width — and the test applies a documented weighted rule set to those answers, returning a single result. The full scoring rules are published on our methodology page, so you can check exactly how your answers lead to your result."
+    }
+  ]
+}

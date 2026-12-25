@@ -4,8 +4,13 @@ import type { NativeRouteProps } from "./registry";
 
 // Guide archetype: same family as PricingPage — same header, footer,
 // fst-narrow container, Section/Faq components, no new look.
-export default function GuidePage({ content, config }: NativeRouteProps) {
+export default function GuidePage({ content, config, route }: NativeRouteProps) {
   const primaryCta = content.ctas.find((c) => c.primary) ?? content.ctas[0];
+  // The sibling guide: each guide links back to the other where the reader needs it.
+  const isShapeGuide = route?.path === "/face-shapes-explained/";
+  const sibling = isShapeGuide
+    ? { label: "Makeup for Your Face Shape", href: "/makeup-for-your-face-shape/", blurb: "What to wear once you know your shape — product-by-product looks." }
+    : { label: "Face Shapes Explained", href: "/face-shapes-explained/", blurb: "The full guide to every face shape, its proportions and mix-ups." };
   return (
     <>
       <SiteHeader config={config} />
@@ -28,6 +33,12 @@ export default function GuidePage({ content, config }: NativeRouteProps) {
           <section className="fst-section fst-closing">
             <h2>Related pages</h2>
             <ul className="fst-items">
+              <li>
+                <strong>
+                  <a href={sibling.href}>{sibling.label}</a>
+                </strong>
+                <p>{sibling.blurb}</p>
+              </li>
               <li>
                 <strong>
                   <a href="/">Face Shape Test</a>
