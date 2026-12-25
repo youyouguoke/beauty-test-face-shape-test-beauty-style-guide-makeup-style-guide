@@ -231,6 +231,17 @@
       "navLabel": "Face Shapes Explained",
       "lastModified": "2026-12-25",
       "canonical": "/face-shapes-explained/"
+    },
+    {
+      "path": "/how-to-determine-your-face-shape/",
+      "contentKey": "how-to-determine-your-face-shape",
+      "role": "guide",
+      "title": "How to Determine Your Face Shape: Measure It at Home",
+      "description": "Learn how to determine your face shape at home: measure your forehead width, cheekbones, jawline and face length, then match the numbers to your face shape.",
+      "index": true,
+      "navLabel": "How to Determine Your Face Shape",
+      "lastModified": "2026-12-25",
+      "canonical": "/how-to-determine-your-face-shape/"
     }
   ],
   "nav": [
@@ -249,6 +260,10 @@
     {
       "label": "Face Shapes Explained",
       "href": "/face-shapes-explained/"
+    },
+    {
+      "label": "How to Determine Your Face Shape",
+      "href": "/how-to-determine-your-face-shape/"
     }
   ],
   "navGroups": [],
@@ -1119,6 +1134,10 @@
         {
           "label": "Contact",
           "href": "/contact/"
+        },
+        {
+          "label": "How to Determine Your Face Shape",
+          "href": "/how-to-determine-your-face-shape/"
         }
       ]
     },
@@ -1146,11 +1165,19 @@
   ],
   "footerNote": "Face Shape Test is an independent site and is not affiliated with any app or brand. Results are for style guidance and fun — they are not a scientific or medical assessment of your face.",
   "freeFirstLaunch": {
-    "reason": "no_domain",
+    "reason": "accounts_missing",
     "deferred": [
-      "own_domain",
       "google_sign_in",
       "payment_platform"
     ]
+  },
+  "analyticsTags": {
+    "ga4": "G-Y8PNYQ9B4C",
+    "clarity": "zycftm8zm7",
+    "gtm": "GTM-5QQ4J5LP",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "glowmuse.link"
+    }
   }
 }
