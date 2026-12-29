@@ -229,7 +229,7 @@
       "description": "A plain-English guide to face shapes: oval, round, square, heart, diamond, oblong and triangle, with the features that define each and how to tell yours apart.",
       "index": true,
       "navLabel": "Face Shapes Explained",
-      "lastModified": "2026-12-25",
+      "lastModified": "2026-12-29",
       "canonical": "/face-shapes-explained/"
     },
     {
@@ -1171,6 +1171,7 @@
       "payment_platform"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-Y8PNYQ9B4C",
     "clarity": "zycftm8zm7",

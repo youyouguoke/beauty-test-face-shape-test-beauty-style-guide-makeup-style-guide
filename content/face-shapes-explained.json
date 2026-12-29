@@ -2,7 +2,7 @@
   "title": "Face Shapes Explained: The 7 Shapes and Their Features",
   "description": "A plain-English guide to face shapes: oval, round, square, heart, diamond, oblong and triangle, with the features that define each and how to tell yours apart.",
   "h1": "Face Shapes Explained",
-  "heroText": "Your face shape is simply the proportions of three widths — forehead, cheekbones and jawline — plus how long your face is against how wide. Those proportions decide which blush placement, hairstyle lines and brow shapes flatter you. This guide explains the seven shapes in plain English — every shape has features worth celebrating — and [makeup for your face shape](/makeup-for-your-face-shape/) maps each one to the looks that fit it.",
+  "heroText": "Your face shape is the proportions of three widths — forehead, cheekbones and jawline — plus how long your face is against how wide. Start with the free quiz on the homepage: it returns one of six shapes, then use the hairstyle section below for a cut direction and [makeup for your face shape](/makeup-for-your-face-shape/) for the matching look. No shape is a grade.",
   "ctas": [
     {
       "label": "Take the free face shape test",
@@ -18,7 +18,7 @@
     {
       "id": "why-it-matters",
       "title": "Why face shape matters",
-      "body": "Face shape is a map, not a grade. Makeup, hair and brows are placement decisions, and proportions tell you where placement works.\n\nBlush swept toward the temples reads as lift; the same blush flat on the apples reads as width. A squared jaw can be softened or celebrated. Brow shape changes how long a face reads more than almost any other feature.\n\nNo shape is better. High cheekbones, a strong jaw or soft roundness are features people deliberately emphasize. Knowing yours means you choose on purpose. Product-by-product looks are in [makeup for your face shape](/makeup-for-your-face-shape/)."
+      "body": "Face shape is a map, not a grade. Makeup, hair and brows are placement decisions, and proportions tell you where placement works.\n\nBlush swept toward the temples reads as lift; the same blush flat on the apples reads as width. A squared jaw can be softened or celebrated. Brow shape changes how long a face reads more than almost any other feature. Hair length and parting do the same job for the outline: a cut either repeats the widest point or moves the eye away from it.\n\nNo shape is better. High cheekbones, a strong jaw or soft roundness are features people deliberately emphasize. Knowing yours means you choose on purpose. Product-by-product looks are in [makeup for your face shape](/makeup-for-your-face-shape/)."
     },
     {
       "id": "the-measurements",
@@ -74,20 +74,80 @@
       "id": "common-mistakes",
       "title": "Common mix-ups and how to fix them",
       "body": "- **Round vs. square.** Width and length are both close to equal. Soft chin: round. Squared corners: square. Check the chin, not the cheeks.\n- **Heart vs. oval.** Both taper from a wider top. Pointed chin: heart. Gently rounded chin: oval.\n- **Oblong.** People underestimate length. Clearly longer than wide outranks the width comparison.\n- **One feature.** Full cheeks or a sharp chin can override the other measurements. Check all three widths plus length.\n\nStill two shapes? Let the [homepage quiz](/) weigh them."
+    },
+    {
+      "id": "hairstyles-by-face-shape",
+      "title": "Hairstyles by face shape",
+      "body": "Take the [face shape test](/) first. It returns one of six shapes — oval, round, square, heart, diamond or oblong — from your answers about forehead, cheekbones, jaw and length. This section turns that result into a haircut direction. It does not measure your hair or replace a stylist. Makeup placement for the same result is on [makeup for your face shape](/makeup-for-your-face-shape/).\n\nA useful brief names three things: where the hair should add width, where it should stay close, and whether length should break the outline or follow it. The quiz does not return a named cut. Use the shape only as the starting constraint.",
+      "items": [
+        {
+          "title": "Oval",
+          "body": "Cheekbones are already the widest point and the chin tapers. Most lengths work. Ask for a cut that keeps the sides soft rather than a heavy block at the jaw, so the taper stays visible."
+        },
+        {
+          "title": "Round",
+          "body": "Width and length are close, and the chin is soft. Length past the chin plus a little height at the crown moves the eye vertically. A blunt chin-length bob repeats the round outline; skip it unless that is the look you want."
+        },
+        {
+          "title": "Square",
+          "body": "Forehead and jaw are close in width, with corners. Layers that start around the jaw, or a side-swept fringe, soften the corners. A sharp one-length cut at the jaw will echo them."
+        },
+        {
+          "title": "Heart",
+          "body": "The forehead or cheekbones lead and the chin is pointed. Width belongs lower: a collarbone length or a soft wave through the jaw balances the top. Heavy volume only at the crown makes the forehead look wider."
+        },
+        {
+          "title": "Diamond",
+          "body": "Cheekbones are the widest point. A fringe or a side part adds a little width at the forehead; length that fills in below the cheekbones keeps the chin from looking narrow. Avoid a cut that is skinniest exactly at the cheekbones."
+        },
+        {
+          "title": "Oblong",
+          "body": "Length is the dominant read and forehead and jaw match. Horizontal weight — a side part, a fringe, or ends that turn outward — shortens the impression. Very long, flat, center-parted hair makes the face read longer."
+        },
+        {
+          "title": "If the quiz is not triangle",
+          "body": "Triangle is not a quiz result. If your jaw is clearly wider than your forehead, use the square brief when the corners are sharp, or the diamond brief when the cheekbones still lead, and say that split to your stylist."
+        }
+      ]
+    },
+    {
+      "id": "read-proportions-before-a-cut",
+      "title": "Read your proportions before picking a cut",
+      "body": "A cut brief fails when it starts from a photo of someone else's shape. Read your own four proportions in the same order the quiz uses, then name the one point the hair has to answer.\n\n1. Forehead against cheekbones. If the forehead wins, do not add more width there unless you are balancing a narrow chin on purpose.\n2. Cheekbones against jaw. If the cheekbones win by a lot, the cut should not pinch in at that line.\n3. Chin. Pointed, rounded or squared decides fringe weight and whether ends should be blunt.\n4. Length against width. Only oblong and, to a lesser degree, oval are longer than wide. Round and square are not a length problem.\n\nWrite those four notes before you book. The [how to determine your face shape](/how-to-determine-your-face-shape/) page is the tape version of the same checks. The quiz is the faster version: six questions, one shape, scored in the browser."
+    },
+    {
+      "id": "length-first",
+      "title": "Length first: short, medium or long by shape",
+      "body": "Pick length before layers. Length is what a stranger sees as the outline.\n\n- **Short** (above the jaw) suits oval and, with texture, heart — the chin is already narrow, so a short cut does not have to hide it. On square, keep the nape and the jaw from being the same hard line; a textured crop does that better than a blunt bowl.\n- **Medium** (jaw to collarbone) is the default for round, square and diamond. It gives the jaw a place to land without adding another length to an oblong face. On round, medium only works if the ends are not a perfect circle at the chin.\n- **Long** (past the collarbone) suits heart and oblong when the ends have weight or a wave. Flat, stringy length on oblong adds to the length you already have. Long hair on round is fine if the crown has lift; without it, the width stays the whole story.\n\nIf two lengths both fit, choose the one you already maintain. A shape-friendly cut you will not dry is worse than a slightly less precise one you wear."
+    },
+    {
+      "id": "bangs-layers-parting",
+      "title": "Bangs, layers and parting by shape",
+      "body": "Three small choices change the outline more than the salon name of the cut.\n\n**Bangs.** A full fringe shortens a long forehead and helps oblong and diamond. On heart, a full heavy fringe adds to a forehead that is already wide; a side-swept piece is enough. On round, a wispy fringe can work; a thick straight one sits on the widest part and adds width.\n\n**Layers.** Layers remove weight. Use them where the face is already wide: through the cheeks on round and diamond, around the jaw on square. On heart, layers that start too high thin the only place you wanted width. On oblong, long layers that flip out at the shoulder are more useful than short layers around the ears, which expose more length.\n\n**Parting.** A center part is symmetrical. It suits oval and a balanced diamond. A side part moves width: toward the narrower side of a heart forehead, or off a square center line. Deep side parts are not a fix for every shape; they only move hair from one width to another.\n\nTell the stylist the constraint in one sentence: \"keep width off the cheeks\" or \"add width below the cheekbones.\" That sentence comes from the quiz result, not from a trend name."
+    },
+    {
+      "id": "haircut-brief-example",
+      "title": "Worked example: from quiz result to a haircut brief",
+      "body": "Input, using the same checks as the homepage quiz: forehead a bit wider than the cheekbones, cheekbones wider than the jaw, chin pointed, face only slightly longer than wide. The quiz returns **heart**.\n\nChecked output, the brief you can hand over:\n\n- Shape: heart (quiz result, not a tape measurement).\n- Do not add height only at the crown.\n- Keep length at or below the jaw so the pointed chin is not the whole lower face.\n- Side-swept fringe, not a full heavy one.\n- Soft wave or ends that turn under through the jaw; no skinny layer exactly at the cheekbones.\n- Part: off-center, so the wider forehead is not framed in two equal halves.\n\nWhat this example does not do: it does not name a celebrity cut, a product, or a price. If the quiz had returned square instead, the brief would flip — soften the jaw corners, avoid a blunt end exactly at the jaw, and keep the fringe light. Recheck the six answers if the result surprises you; the score only reflects what you picked. Then open [makeup for your face shape](/makeup-for-your-face-shape/) and use the heart section so blush and brows follow the same taper the hair is balancing."
+    },
+    {
+      "id": "between-two-shapes",
+      "title": "Between two shapes: pick the cut that splits the difference",
+      "body": "The quiz always returns one shape. If you were torn between two answers, use the cut that satisfies both constraints instead of averaging two unrelated styles.\n\n- **Round and square.** Both are about as wide as they are long. The split is the chin. Choose length past the chin (the round need) and broken, not blunt, ends at the jaw (the square need). Do not pick a round bob with a sharp square fringe.\n- **Heart and oval.** Both taper. If the chin might be only gently pointed, keep the heart rule on the forehead (no extra crown volume) and the oval rule on length (most lengths are allowed). Skip a cut that is extreme at either end.\n- **Diamond and oblong.** Cheekbones lead on diamond; length leads on oblong. If you see both, add a light fringe for the forehead and stop the length around the collarbone so you are not stacking length on length.\n- **Square and the jaw-wider reading.** The quiz will not say triangle. If the jaw won the width question and the corners are sharp, follow square. If the cheekbones still won, follow diamond and mention the strong jaw as a second note.\n\nWhen the two briefs conflict, the quiz result wins. Retake the [homepage test](/) with the closer description on the question you hesitated over, then book from that single result."
     }
   ],
   "faq": [
     {
-      "question": "How many face shapes are there?",
-      "answer": "Most beauty sources recognize seven: oval, round, square, heart, diamond, oblong and triangle. Our quiz returns six of them — oval, round, square, heart, diamond and oblong — and distinguishes the proportions that define triangle within its square and diamond results instead."
+      "question": "Does this page name a haircut for my shape?",
+      "answer": "It names a direction — where to add or avoid width, and which length band fits — after the homepage quiz returns one of six shapes. It does not assign a named salon cut, and it does not return triangle as its own result."
     },
     {
-      "question": "Can my features mix between shapes?",
-      "answer": "Yes, and it is common. Real faces rarely match a shape description exactly — you might have a heart's taper with a square's strong jaw, or cheekbones that read diamond against an oval baseline. The shapes are a map of tendencies, not rigid boxes; the test resolves a mixed picture into the one shape its weighted rule set fits best."
+      "question": "Should I change my parting if the quiz and the mirror disagree?",
+      "answer": "Recheck the six answers first. A side part only moves hair from a wider area to a narrower one; it does not change the shape the quiz scored. If two answers were guesses, retake the test before you cut."
     },
     {
-      "question": "How does the test decide on one shape?",
-      "answer": "Each answer you give maps to proportions — forehead width, cheekbone width, jawline width and length against width — and the test applies a documented weighted rule set to those answers, returning a single result. The full scoring rules are published on our methodology page, so you can check exactly how your answers lead to your result."
+      "question": "Where do brows and blush fit with the haircut?",
+      "answer": "Use the same quiz result on the makeup guide. Hair handles the outline; blush and brows handle placement on the face. This page does not repeat those product steps."
     }
   ]
 }
