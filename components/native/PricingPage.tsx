@@ -2,8 +2,20 @@ import { Faq, Inline, Sections, type Section } from "./PageBits";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 
+function formatUpdated(iso: string): string {
+  const date = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(date.getTime())) return iso;
+  return new Intl.DateTimeFormat("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC",
+  }).format(date);
+}
+
 export default function PricingPage({ content, config }: NativeRouteProps) {
   const plans = content.sections.find((s) => s.id === "plans");
+  const updated = config.routes.find((route) => route.path === "/pricing/")?.lastModified;
   return (
     <>
       <SiteHeader config={config} />
@@ -14,6 +26,11 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
             <p className="fst-page-lead">
               The quiz is free. The plans are for personalized style reports.
             </p>
+            {updated ? (
+              <p className="fst-updated">
+                <time dateTime={updated}>Last updated {formatUpdated(updated)}</time>
+              </p>
+            ) : null}
           </header>
           {plans ? (
             <section id="plans" className="fst-section">
