@@ -108,7 +108,7 @@ function parseBlocks(body: string): ReactNode[] {
               {data.map((row, r) => (
                 <tr key={r}>
                   {row.map((cell, c) => (
-                    <td key={c}>
+                    <td key={c} data-label={header[c] ?? ""}>
                       <Inline text={cell} />
                     </td>
                   ))}
@@ -171,7 +171,9 @@ export function SectionBody({ s }: { s: Section }) {
                 {s.table.rows.map((r, i) => (
                   <tr key={i}>
                     {r.cells.map((cell, j) => (
-                      <td key={j}><Inline text={cell} /></td>
+                      <td key={j} data-label={s.table?.columns?.[j] ?? ""}>
+                        <Inline text={cell} />
+                      </td>
                     ))}
                   </tr>
                 ))}

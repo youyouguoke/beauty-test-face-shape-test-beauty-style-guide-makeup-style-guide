@@ -310,12 +310,15 @@ main.fst-page {
 }
 
 .fst-card {
-  background: var(--fst-surface);
-  border: 1px solid var(--fst-line);
-  border-radius: var(--fst-radius-card);
+  /* Literal white and a dark line, not tokens: the page band is blush, and a
+     missing token would leave the tool with no edge against that band. */
+  background: #ffffff;
+  border: 1px solid #d8bdb4;
+  border-radius: 14px;
   padding: 28px;
   text-align: left;
   box-sizing: border-box;
+  box-shadow: 0 1px 3px rgba(51, 19, 31, 0.08);
 }
 
 /* ---- Quiz --------------------------------------------------------- */
@@ -457,7 +460,12 @@ main.fst-page {
 
 @media (max-width: 700px) {
   .fst-hero { padding: 14px 14px 0; }
-  .fst-card { padding: 14px 12px; }
+  .fst-quiz__form.fst-card {
+    padding: 14px 12px;
+    background: #ffffff;
+    border: 1px solid #d8bdb4;
+    box-shadow: 0 1px 3px rgba(51, 19, 31, 0.08);
+  }
   .fst-quiz__grid { gap: 7px; }
   .fst-question legend { font-size: 0.82rem; line-height: 1.25; margin-bottom: 3px; }
   .fst-question__num { width: 15px; height: 15px; line-height: 15px; font-size: 0.62rem; margin-right: 5px; }
@@ -785,9 +793,42 @@ main.fst-page {
 }
 .fst-table thead th {
   font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.02em;
   color: var(--fst-secondary);
+  white-space: nowrap;
+}
+.fst-table th,
+.fst-table td {
+  min-width: 11rem;
+}
+/* "50-Report Pack" is 15 characters; uppercase tracking squeezed it to 88px. */
+.fst-table thead th:last-child {
+  min-width: 12.5rem;
+}
+@media (max-width: 700px) {
+  /* Names sit above their values so a long plan name is not squeezed into a column. */
+  .fst-table thead { display: none; }
+  .fst-table,
+  .fst-table tbody,
+  .fst-table tr,
+  .fst-table td { display: block; width: 100%; min-width: 0; }
+  .fst-table tr {
+    border-bottom: 1px solid var(--fst-line);
+    padding: 8px 0;
+  }
+  .fst-table td {
+    border-bottom: 0;
+    padding: 4px 16px;
+  }
+  .fst-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--fst-secondary);
+  }
 }
 
 .fst-plans {

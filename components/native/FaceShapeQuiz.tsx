@@ -128,7 +128,7 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
       data-tool-output={status === "success" && result ? result : undefined}
     >
       <form
-        className="fst-quiz__form"
+        className="fst-quiz__form fst-card"
         onSubmit={(e) => {
           e.preventDefault();
           run();
