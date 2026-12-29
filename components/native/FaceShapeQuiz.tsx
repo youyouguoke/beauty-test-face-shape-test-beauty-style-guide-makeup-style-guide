@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import type { UiStrings } from "@/lib/ui-strings";
+import { track } from "@/lib/shipsite-events";
 import { CONTOURS, decideShape, type QuizAnswers, type ShapeId } from "@/lib/quiz";
 
 const QUESTIONS: {
@@ -230,6 +231,23 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
               <a href="/makeup-for-your-face-shape/">Makeup for Your Face Shape</a>.
             </p>
             <div className="fst-result__actions">
+              <a
+                data-shipsite-export="txt"
+                data-tool-download="txt"
+                onClick={() => track("export", { format: "txt" })}
+                download={`face-shape-${result}.txt`}
+                href={`data:text/plain;charset=utf-8,${encodeURIComponent(
+                  [
+                    t[`resultShape${result.charAt(0).toUpperCase()}${result.slice(1)}` as keyof UiStrings],
+                    t[`resultLead${result.charAt(0).toUpperCase()}${result.slice(1)}` as keyof UiStrings],
+                    `${t.contourTitle}: ${t[`contour${result.charAt(0).toUpperCase()}${result.slice(1)}` as keyof UiStrings]}`,
+                    `${t.browsTitle}: ${t[`brows${result.charAt(0).toUpperCase()}${result.slice(1)}` as keyof UiStrings]}`,
+                    `${t.hairTitle}: ${t[`hair${result.charAt(0).toUpperCase()}${result.slice(1)}` as keyof UiStrings]}`,
+                  ].join("\n"),
+                )}`}
+              >
+                {t.quizDownload}
+              </a>
               <p className="fst-result__hint">{t.quizRetake}</p>
               <button type="button" className="fst-quiz__again" onClick={restart}>
                 {t.quizRestart}

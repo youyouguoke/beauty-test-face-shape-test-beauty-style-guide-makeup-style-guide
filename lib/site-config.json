@@ -1164,6 +1164,7 @@
     }
   ],
   "footerNote": "Face Shape Test is an independent site and is not affiliated with any app or brand. Results are for style guidance and fun — they are not a scientific or medical assessment of your face.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "accounts_missing",
     "deferred": [
@@ -1171,7 +1172,6 @@
       "payment_platform"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-Y8PNYQ9B4C",
     "clarity": "zycftm8zm7",

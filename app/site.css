@@ -227,6 +227,12 @@ main.fst-page {
   margin: 12px 0 0;
 }
 
+.fst-updated {
+  font-size: 0.85rem;
+  color: var(--fst-secondary);
+  margin: 8px 0 0;
+}
+
 .fst-steps {
   list-style: none;
   counter-reset: fst-step;

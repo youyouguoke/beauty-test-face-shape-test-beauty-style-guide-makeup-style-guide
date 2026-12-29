@@ -52,6 +52,8 @@ const primary = {
   quizNotReady: "Answer all six questions to see your shape",
   quizStart: "See my face shape",
   quizRestart: "Start over",
+  quizDownload: "Download my result",
+  quizDownloadFile: "face-shape-result.txt",
   quizWorking: "Scoring your answers…",
   quizErrorIncomplete: "Please answer all six questions — you left one or more blank, and the scoring needs every one to return a shape.",
   quizResultLabel: "Your result",

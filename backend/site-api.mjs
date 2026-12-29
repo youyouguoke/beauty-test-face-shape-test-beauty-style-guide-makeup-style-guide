@@ -202,8 +202,10 @@ async function events(request, env) {
     if (typeof v === "string" || typeof v === "number" || typeof v === "boolean") safeProps[k.slice(0, 40)] = v;
   }
   safeProps.site_version_id = versionId(env);
+  const idBytes = globalThis.crypto?.getRandomValues?.(new Uint8Array(8));
+  const eventId = `evt_${idBytes ? [...idBytes].map((b) => b.toString(16).padStart(2, "0")).join("") : Date.now().toString(16).padStart(16, "0").slice(-16)}`;
   await db.prepare("INSERT INTO shipsite_events (id, name, path, props, sid, site_version_id, occurred_at) VALUES (?,?,?,?,?,?,?)")
-    .bind(`e_${globalThis.crypto?.randomUUID?.().slice(0, 16) ?? Date.now().toString(36)}`, name,
+    .bind(eventId, name,
       String(body?.path ?? "").slice(0, 300), JSON.stringify(safeProps).slice(0, 2000), sid, versionId(env), new Date().toISOString())
     .run();
   return json({ ok: true }, 200);

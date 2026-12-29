@@ -26,15 +26,29 @@ function linkifyBarePaths(text: string, keyBase: string): ReactNode[] {
   return parts.length ? parts : [<span key={keyBase}>{text}</span>];
 }
 
+function decoratePlain(text: string, keyBase: string): ReactNode[] {
+  // **bold** becomes <strong>; ~~strike~~ becomes <del>. Links are already split out.
+  const chunks = text.split(/(\*\*[^*]+\*\*|~~[^~]+~~)/g);
+  return chunks.map((p, i): ReactNode => {
+    if (p.startsWith("**") && p.endsWith("**") && p.length > 4) {
+      return <strong key={`${keyBase}-b${i}`}>{p.slice(2, -2)}</strong>;
+    }
+    if (p.startsWith("~~") && p.endsWith("~~") && p.length > 4) {
+      return <del key={`${keyBase}-d${i}`}>{p.slice(2, -2)}</del>;
+    }
+    return <span key={`${keyBase}-s${i}`}>{...linkifyBarePaths(p, `${keyBase}-l${i}`)}</span>;
+  });
+}
+
 export function Inline({ text }: { text: string }) {
-  // Render inline [label](href) markdown links as real anchors; ~~strike~~ as <del>.
+  // Render inline [label](href) markdown links as real anchors, **bold** as <strong>, ~~strike~~ as <del>.
   const nodes: ReactNode[] = [];
   const re = /\[([^\]]+)\]\(([^)\s]+)\)/g;
   let last = 0;
   let m: RegExpExecArray | null;
   let key = 0;
   while ((m = re.exec(text))) {
-    if (m.index > last) nodes.push(...linkifyBarePaths(text.slice(last, m.index), `k${key++}`));
+    if (m.index > last) nodes.push(...decoratePlain(text.slice(last, m.index), `k${key++}`));
     nodes.push(
       <a key={key++} href={m[2]}>
         {m[1]}
@@ -42,19 +56,8 @@ export function Inline({ text }: { text: string }) {
     );
     last = m.index + m[0].length;
   }
-  if (last < text.length) nodes.push(...linkifyBarePaths(text.slice(last), `k${key++}`));
-  const parts: ReactNode[] = nodes.flatMap((n): ReactNode[] =>
-    typeof n === "object" && n !== null && "props" in n && typeof (n as { props: { children?: unknown } }).props.children === "string"
-      ? String((n as { props: { children?: unknown } }).props.children).split(/(~~[^~]+~~)/g).map((p, i): ReactNode =>
-          p.startsWith("~~") && p.endsWith("~~") && p.length > 4 ? (
-            <del key={`${key++}-d${i}`}>{p.slice(2, -2)}</del>
-          ) : (
-            <span key={`${key++}-s${i}`}>{p}</span>
-          ),
-        )
-      : [n],
-  );
-  return <>{parts}</>;
+  if (last < text.length) nodes.push(...decoratePlain(text.slice(last), `k${key++}`));
+  return <>{nodes}</>;
 }
 
 export type Section = {
@@ -70,10 +73,64 @@ export type Section = {
   };
 };
 
+function parseBlocks(body: string): ReactNode[] {
+  const blocks = body.split(/\n\n+/);
+  return blocks.map((block, i) => {
+    const lines = block.split("\n").map((line) => line.trim()).filter(Boolean);
+    if (lines.length && lines.every((line) => line.startsWith("- "))) {
+      return (
+        <ul key={i} className="fst-items">
+          {lines.map((line) => (
+            <li key={line}>
+              <Inline text={line.slice(2)} />
+            </li>
+          ))}
+        </ul>
+      );
+    }
+    if (lines.length >= 2 && lines.every((line) => line.startsWith("|") && line.endsWith("|"))) {
+      const cells = (line: string) => line.slice(1, -1).split("|").map((cell) => cell.trim());
+      const header = cells(lines[0]);
+      const data = lines.slice(1).filter((line) => !/^\|\s*-+/.test(line)).map(cells);
+      return (
+        <div key={i} className="ss-scroll">
+          <table className="fst-table">
+            <thead>
+              <tr>
+                {header.map((cell) => (
+                  <th key={cell} scope="col">
+                    <Inline text={cell} />
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {data.map((row, r) => (
+                <tr key={r}>
+                  {row.map((cell, c) => (
+                    <td key={c}>
+                      <Inline text={cell} />
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+    }
+    return (
+      <p key={i} className={i === 0 ? "fst-section__lead" : undefined}>
+        <Inline text={block} />
+      </p>
+    );
+  });
+}
+
 export function SectionBody({ s }: { s: Section }) {
   return (
     <>
-      {s.body ? <p className="fst-section__lead"><Inline text={s.body} /></p> : null}
+      {s.body ? parseBlocks(s.body) : null}
       {s.steps ? (
         <ol className="fst-steps">
           {s.steps.map((st) => (
