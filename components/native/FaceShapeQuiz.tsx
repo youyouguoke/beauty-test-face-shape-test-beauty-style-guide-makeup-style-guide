@@ -136,29 +136,32 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
       >
         <div className="fst-quiz__grid">
           {QUESTIONS.map((q, i) => (
-              <div key={q.id} className="fst-question">
-                <label htmlFor={q.id} className="fst-question__label">
+              <fieldset key={q.id} id={q.id} tabIndex={-1} className="fst-question">
+                <legend className="fst-question__label">
                   <span className="fst-question__num" aria-hidden="true">
                     {i + 1}
                   </span>
                   {t[q.labelKey]}
-                </label>
-                <select
-                  id={q.id}
-                  name={q.id}
-                  className="fst-question__select"
-                  data-tool-input={q.id}
-                  value={answers[q.id]}
-                  onChange={(e) => setAnswer(q.id, e.target.value)}
-                >
-                  <option value="">{t.quizChoosePlaceholder}</option>
-                  {q.options.map((opt) => (
-                    <option key={opt.value} value={opt.value}>
-                      {t[opt.labelKey]}
-                    </option>
-                  ))}
-                </select>
-              </div>
+                </legend>
+                <div className="fst-question__options">
+                  <select
+                    name={q.id}
+                    data-tool-input={q.id}
+                    value={answers[q.id]}
+                    onChange={(e) => setAnswer(q.id, e.target.value)}
+                    aria-label={`${t.quizChoosePlaceholder} — ${t[q.labelKey]}`}
+                    className="fst-question__select"
+                    style={{ maxWidth: "none" }}
+                  >
+                    <option value="">{t.quizChoosePlaceholder}</option>
+                    {q.options.map((opt) => (
+                      <option key={opt.value} value={opt.value}>
+                        {t[opt.labelKey]}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              </fieldset>
           ))}
         </div>
 
