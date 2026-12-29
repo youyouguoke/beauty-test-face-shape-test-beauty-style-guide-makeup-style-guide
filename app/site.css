@@ -464,16 +464,20 @@ main.fst-page {
 
 .fst-result {
   margin-top: 28px;
-  padding-top: 28px;
-  border-top: 1px solid var(--fst-line);
+  padding: 28px;
+  border: 1px solid var(--fst-line);
+  border-top: 3px solid var(--fst-accent);
+  border-radius: var(--fst-radius-card);
+  background: linear-gradient(180deg, rgba(176, 30, 75, 0.05), rgba(176, 30, 75, 0.02) 60%, transparent), var(--fst-surface);
   display: grid;
-  grid-template-columns: 160px 1fr;
+  grid-template-columns: 200px 1fr;
   gap: 28px;
   animation: fst-arrive 320ms cubic-bezier(0.3, 0, 0.2, 1);
 }
 @media (max-width: 700px) {
-  .fst-result { grid-template-columns: 1fr; }
-  .fst-result__contour { max-width: 160px; }
+  .fst-result { grid-template-columns: 1fr; padding: 18px 14px; gap: 18px; }
+  .fst-result__contour { max-width: 140px; margin: 0 auto; }
+  .fst-result__actions { flex-direction: column; align-items: flex-start; gap: 10px; }
 }
 
 @keyframes fst-arrive {
@@ -481,12 +485,25 @@ main.fst-page {
   to { opacity: 1; transform: none; }
 }
 
-.fst-contour { width: 100%; height: auto; }
+.fst-result__contour {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fst-contour {
+  width: 100%;
+  height: auto;
+  max-width: 180px;
+  margin: 0 auto;
+  display: block;
+  filter: drop-shadow(0 6px 14px rgba(176, 30, 75, 0.18));
+}
 .fst-contour__path {
-  fill: none;
+  fill: rgba(176, 30, 75, 0.07);
   stroke: var(--fst-accent);
-  stroke-width: 2.5;
+  stroke-width: 3.5;
   stroke-linecap: round;
+  stroke-linejoin: round;
   stroke-dasharray: 700;
   stroke-dashoffset: 700;
   animation: fst-draw 600ms cubic-bezier(0.3, 0, 0.2, 1) forwards;
@@ -504,8 +521,18 @@ main.fst-page {
   .fst-result { animation: none; }
 }
 
+.fst-result__eyebrow {
+  margin: 0 0 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fst-secondary);
+}
+
 .fst-result__name {
-  font-size: 2.2rem;
+  font-family: var(--fst-heading);
+  font-size: 2.4rem;
   color: var(--fst-accent);
   margin-bottom: 8px;
 }
@@ -518,11 +545,13 @@ main.fst-page {
 .fst-result__tips {
   margin: 0 0 18px;
   display: grid;
-  gap: 12px;
+  gap: 10px;
 }
 .fst-result__tips div {
-  border-left: 3px solid var(--fst-line);
-  padding-left: 14px;
+  border: 1px solid var(--fst-line);
+  border-radius: var(--fst-radius-card, 10px);
+  background: var(--fst-surface);
+  padding: 10px 14px;
 }
 .fst-result__tips dt {
   font-weight: 700;
@@ -535,7 +564,7 @@ main.fst-page {
 
 .fst-result__actions {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 18px;
   flex-wrap: wrap;
 }
@@ -548,15 +577,17 @@ main.fst-page {
 .fst-quiz__again {
   appearance: none;
   background: none;
-  border: none;
-  padding: 0;
+  border: 1.5px solid var(--fst-accent);
+  border-radius: 999px;
+  padding: 8px 20px;
   color: var(--fst-accent);
   font: inherit;
-  text-decoration: underline;
+  font-weight: 600;
   cursor: pointer;
-  min-height: 24px;
+  min-height: 40px;
 }
-.fst-quiz__again:hover { color: var(--fst-accent-hover); }
+.fst-quiz__again:hover { color: var(--fst-accent); border-color: var(--fst-accent); }
+.fst-quiz__again:focus-visible { outline: 2px solid var(--fst-text); outline-offset: 2px; }
 
 /* ---- Content sections --------------------------------------------- */
 

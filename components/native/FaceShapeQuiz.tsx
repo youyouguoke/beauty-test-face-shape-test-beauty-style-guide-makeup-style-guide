@@ -208,6 +208,7 @@ export default function FaceShapeQuiz({ strings: t }: { strings: UiStrings }) {
             </svg>
           </div>
           <div className="fst-result__body">
+            <p className="fst-result__eyebrow">{t.quizResultLabel}</p>
             <h3 className="fst-result__name">{t[`resultShape${result.charAt(0).toUpperCase()}${result.slice(1)}` as keyof UiStrings]}</h3>
             <p className="fst-result__lead">{t[`resultLead${result.charAt(0).toUpperCase()}${result.slice(1)}` as keyof UiStrings]}</p>
             <dl className="fst-result__tips">
