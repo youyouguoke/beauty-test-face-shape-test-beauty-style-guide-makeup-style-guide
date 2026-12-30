@@ -57,7 +57,7 @@ export default function GuidePage({ content, config, route }: NativeRouteProps) 
                 <strong>
                   <a href="/">Face Shape Test</a>
                 </strong>
-                <p>Take the free quiz to learn your shape in about 2 minutes.</p>
+                <p>Score a front-facing photo to learn your shape. Nothing is uploaded.</p>
               </li>
               <li>
                 <strong>

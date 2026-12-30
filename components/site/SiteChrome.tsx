@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { uiStringsFor } from "@/lib/ui-strings";
 import MobileNav from "./MobileNav";
+import { AccountArea } from "@/components/AccountArea";
 import { SiteEvents } from "@/components/SiteEvents";
 
 type NavLink = { label: string; href: string };
@@ -26,23 +27,17 @@ export function SiteHeader({
   const pathname = usePathname();
   const path = currentPath ?? pathname ?? "/";
   const t = uiStringsFor(config.language);
-  const allLinks: NavLink[] = [
-    ...config.nav,
-    { label: "Contact", href: "/contact/" },
-  ];
-  // The brand link already points at "/" with this label: one entry on the
-  // desktop row, the full list stays in the phone menu.
-  const links = allLinks.filter((l) => l.href !== "/");
+  const links = config.nav.filter((l) => l.href !== "/");
   return (
     <>
-      <a className="fst-skip" href="#main">
+      <a className="ss-skip" href="#main">
         {t.skipToContent}
       </a>
       <header className="fst-header">
         <div className="fst-header__inner">
           <a className="fst-brand" href="/" aria-label={config.brandName}>
             {config.brandLogo ? (
-              <img src={config.brandLogo} alt="" width={28} height={28} />
+              <img className="fst-brand__mark" src={config.brandLogo} alt="" width={32} height={32} />
             ) : null}
             <span>{config.brandName}</span>
           </a>
@@ -57,8 +52,12 @@ export function SiteHeader({
               </a>
             ))}
           </nav>
-          <div className="fst-header__account" />
-          <MobileNav links={links} />
+          <div className="fst-header__account">
+            <AccountArea />
+          </div>
+          <MobileNav links={links} menuOpen={t.menuOpen} menuClose={t.menuClose}>
+            <AccountArea layout="list" />
+          </MobileNav>
         </div>
       </header>
       <SiteEvents />

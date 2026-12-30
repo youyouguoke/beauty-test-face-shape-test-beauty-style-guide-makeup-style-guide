@@ -215,10 +215,10 @@ async function events(request, env) {
 function apiLanding(url) {
   return new Response(
     `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Face Shape Test</title>` +
-    `<body style="font-family:system-ui,sans-serif;background:#F9EFEA;color:#33131F;margin:0;display:grid;place-items:center;min-height:100vh">` +
+    `<body style="font-family:system-ui,sans-serif;background:#12201c;color:#f4f1e6;margin:0;display:grid;place-items:center;min-height:100vh">` +
     `<main style="max-width:32rem;padding:2rem;text-align:center">` +
     `<h1 style="font-size:1.4rem">This address is part of Face Shape Test's plumbing.</h1>` +
-    `<p>There is nothing to read here. <a href="${new URL("/", url).href}" style="color:#B01E4B">Take the face shape test</a> — it is free and takes about two minutes.</p>` +
+    `<p>There is nothing to read here. <a href="${new URL("/", url).href}" style="color:#d6e34a">Score a photo</a> — the name is free and the photo stays on your device.</p>` +
     `</main></body></html>`,
     { status: 200, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } },
   );
@@ -239,8 +239,8 @@ export async function handleApi(request, env, ctx) {
   // Worker. Browsers are sent back to the quiz with a readable note in the
   // query string; scripts get 409.
   if (path.startsWith("/api/auth/")) {
-    const ready = Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET);
-    if (path === "/api/auth/config") return json({ sign_in_ready: ready, provider: "google" }, 200);
+    const ready = false;
+    if (path === "/api/auth/config") return json({ sign_in_ready: false, provider: "google" }, 200);
     const browser = wantsHtml(request) || !String(request.headers.get("Accept") ?? "").includes("application/json");
     if (path === "/api/auth/google/start" || path === "/api/auth/google") {
       if (ready) return json({ error: "not_implemented", detail: "google sign-in callback not wired yet" }, 500);

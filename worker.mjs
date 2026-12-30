@@ -205,8 +205,12 @@ export default {
     // The site's own /api routes (report metering, pay plan, contact, events)
     // are answered by backend/site-api.mjs and go through the same header
     // treatment as the pages below.
-    let apiResponse = null;
-    if (new URL(request.url).pathname.startsWith("/api/")) {
+    // Auth kit first: when the owner's broker secrets are unbound it returns
+    // null and the site's own handler answers. Never invent a sign-in state.
+    const { handleShipsiteAuth } = await import("./lib/shipsite-auth.mjs");
+    const authResponse = await handleShipsiteAuth(request, env);
+    let apiResponse = authResponse;
+    if (!apiResponse && new URL(request.url).pathname.startsWith("/api/")) {
       const { handleApi } = await import("./backend/site-api.mjs");
       apiResponse = await handleApi(request, env, ctx);
       // Response.redirect (and any Response built outside here) hands back

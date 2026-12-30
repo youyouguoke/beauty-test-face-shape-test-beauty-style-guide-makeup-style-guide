@@ -24,7 +24,7 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
           <header className="fst-section">
             <h1 className="fst-h1">{content.h1}</h1>
             <p className="fst-page-lead">
-              The quiz is free. The plans are for personalized style reports.
+              The photo test is free. The plans are for personalized style reports.
             </p>
             {updated ? (
               <p className="fst-updated">
@@ -57,9 +57,9 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
           />
           <section className="fst-section fst-closing">
             <h2>Start free</h2>
-            <p>Take the quiz now — no account needed.</p>
+            <p>Score a front-facing photo now. No account needed.</p>
             <a className="fst-btn" href="/">
-              Use the free quiz
+              Use the free photo test
             </a>
           </section>
           <Faq faq={content.faq as never} />

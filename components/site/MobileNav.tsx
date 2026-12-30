@@ -1,10 +1,20 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 
 type NavLink = { label: string; href: string };
 
-export default function MobileNav({ links }: { links: NavLink[] }) {
+export default function MobileNav({
+  links,
+  menuOpen,
+  menuClose,
+  children,
+}: {
+  links: NavLink[];
+  menuOpen: string;
+  menuClose: string;
+  children?: ReactNode;
+}) {
   const [open, setOpen] = useState(false);
   return (
     <>
@@ -15,7 +25,7 @@ export default function MobileNav({ links }: { links: NavLink[] }) {
         aria-controls="fst-mobile-nav"
         onClick={() => setOpen((v) => !v)}
       >
-        {open ? "Close" : "Menu"}
+        {open ? menuClose : menuOpen}
       </button>
       <nav
         id="fst-mobile-nav"
@@ -27,6 +37,7 @@ export default function MobileNav({ links }: { links: NavLink[] }) {
             {l.label}
           </a>
         ))}
+        {children}
       </nav>
     </>
   );
