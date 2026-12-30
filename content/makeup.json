@@ -1,0 +1,216 @@
+{
+  "title": "Face Shape Test: Makeup for Your Face Shape",
+  "description": "Makeup for your face shape starts with the name. Face Shape Test maps blush, contour and highlight placement for the shapes its photo test returns.",
+  "h1": "Makeup for your face shape",
+  "heroText": "Placement only helps after you know the name. Run the free face shape test, then use the matching row below for blush, contour and highlight.",
+  "ctas": [
+    {
+      "label": "Find my face shape",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "Start with the name",
+      "body": "A placement map is useless until the face shape is named. The free test on the home page returns that name from one front-facing photo.",
+      "items": [
+        {
+          "title": "Why the name comes first",
+          "body": "Oval, round, square and heart do not share one contour path. Using another shape's row puts shadow where this page did not intend it."
+        },
+        {
+          "title": "What this page is",
+          "body": "It is a placement guide for the six names the test can return. It is not a product shop or a lesson in skin care."
+        },
+        {
+          "title": "Where the name comes from",
+          "body": "Get it from the [face shape test](/) before you pick a row."
+        }
+      ]
+    },
+    {
+      "id": "by-shape",
+      "title": "Placement by shape",
+      "body": "Shade is meant to recede, and highlight is meant to come forward. Only the round row follows a complete published note. The other five shapes are left blank rather than filled in.",
+      "items": [
+        {
+          "title": "Oval",
+          "body": "No oval placement is given here. A complete note for that shape was not in the sources used for this page."
+        },
+        {
+          "title": "Round",
+          "body": "Draw the cheeks in to find the hollow, place color about a quarter inch above it, and blend upward toward the cheekbones."
+        },
+        {
+          "title": "Square",
+          "body": "No square placement is given here. The published note for that shape stopped before the steps, so nothing is filled in."
+        },
+        {
+          "title": "Heart",
+          "body": "No heart placement is given here. A complete note for that shape was not in the sources used for this page."
+        },
+        {
+          "title": "Oblong",
+          "body": "No oblong placement is given here. A complete note for that shape was not in the sources used for this page."
+        },
+        {
+          "title": "Diamond",
+          "body": "No diamond placement is given here. A complete note for that shape was not in the sources used for this page."
+        }
+      ]
+    },
+    {
+      "id": "what-to-bring",
+      "title": "What to have ready",
+      "body": "Formula is a skin choice, not a shape choice. The placement rows stay the same whether the color is powder, cream or liquid.",
+      "items": [
+        {
+          "title": "Powder",
+          "body": "A lighter powder is the easier first formula, and it leaves a matte finish, which suits oily skin."
+        },
+        {
+          "title": "Cream or liquid",
+          "body": "Cream suits dry skin and a dewy finish. A liquid a shade or two darker than foundation can do the same shadow job."
+        },
+        {
+          "title": "Base first",
+          "body": "Clean skin, then primer and foundation, gives the shadow something to grip. Product steps are in the [Maybelline contour guide](https://www.maybelline.com/makeup-tips/face/face-artistry-makeup-tutorials/how-to-contour)."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Get the name first",
+      "body": "Run the test, then come back to the row that matches.",
+      "steps": [
+        {
+          "title": "Open the test",
+          "body": "The [face shape test](/) returns the name this page is organized around."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need the face shape before using this page?",
+      "answer": "Yes. Each row is written for one name. Without that name, there is no way to choose the row that matches the photo."
+    },
+    {
+      "question": "Why do five shapes have no placement?",
+      "answer": "Only the round row had a complete artist note in the sources used here. The other five are left blank rather than invented."
+    },
+    {
+      "question": "Does contour change my face shape?",
+      "answer": "No. It changes where light and shadow sit in a photo or a mirror. The test name stays the name the photo scored."
+    },
+    {
+      "question": "Is this page tied to one makeup brand?",
+      "answer": "No. Face Shape Test is independent and not affiliated with the brands named as sources. The notes are placement, not a shopping list."
+    },
+    {
+      "question": "Where do I learn what each shape name means?",
+      "answer": "The outline of each name is on the face shapes page. This page only says where color goes once that name is known."
+    },
+    {
+      "question": "Can I contour without knowing the hollow of my cheek?",
+      "answer": "For the round row, the hollow is the starting mark. Draw the cheeks in, place color about a quarter inch above it, and blend upward."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://glowmuse.link/makeup-for-your-face-shape/#article",
+        "headline": "Makeup for your face shape",
+        "description": "Placement for blush, contour and highlight once a face shape test has named the face.",
+        "author": {
+          "@id": "https://glowmuse.link/#org"
+        },
+        "publisher": {
+          "@id": "https://glowmuse.link/#org"
+        },
+        "mainEntityOfPage": "https://glowmuse.link/makeup-for-your-face-shape/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://glowmuse.link/#org",
+        "name": "Face Shape Test",
+        "url": "https://glowmuse.link/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Face Shape Test",
+            "item": "https://glowmuse.link/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Makeup",
+            "item": "https://glowmuse.link/makeup-for-your-face-shape/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need the face shape before using this page?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Each row is written for one name. Without that name, there is no way to choose the row that matches the photo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do five shapes have no placement?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only the round row had a complete artist note in the sources used here. The other five are left blank rather than invented."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does contour change my face shape?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It changes where light and shadow sit in a photo or a mirror. The test name stays the name the photo scored."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this page tied to one makeup brand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Face Shape Test is independent and not affiliated with the brands named as sources. The notes are placement, not a shopping list."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where do I learn what each shape name means?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The outline of each name is on the face shapes page. This page only says where color goes once that name is known."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I contour without knowing the hollow of my cheek?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For the round row, the hollow is the starting mark. Draw the cheeks in, place color about a quarter inch above it, and blend upward."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

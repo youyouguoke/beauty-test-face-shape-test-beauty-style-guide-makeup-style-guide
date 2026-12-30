@@ -1,0 +1,334 @@
+{
+  "title": "How to Determine Your Face Shape | Face Shape Test",
+  "description": "A face shape test compares four widths on one front photo. Face Shape Test names oval, round, square, heart, oblong or diamond on your device.",
+  "h1": "How it works to determine your face shape",
+  "heroText": "A face shape test compares four widths on one front-facing photo, then names the outline those widths describe. Face Shape Test returns exactly one of six names: oval, round, square, heart, oblong or diamond. The free result is made on your device, and that photo is never uploaded.",
+  "ctas": [
+    {
+      "label": "Find my face shape",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "Set the photo so widths compare",
+      "body": "The four widths only compare if the camera sees the face square on. A turned head makes one side look wider, and a tilt changes the length from hairline to chin.",
+      "steps": [
+        {
+          "title": "Face the camera",
+          "body": "Look straight ahead, with both ears about equally visible. A side view, or a head turned toward one shoulder, cannot be compared width to width."
+        },
+        {
+          "title": "Show the hairline",
+          "body": "Pull hair and bangs off the forehead so the hairline can be estimated. A covered hairline shortens the length the rule uses."
+        },
+        {
+          "title": "Keep the jaw clear",
+          "body": "A hand, a high collar or a thick beard that hides the jaw corners leaves the jaw width incomplete. Glasses frames that cross the cheek line do the same."
+        },
+        {
+          "title": "Use even light",
+          "body": "Light from one side throws a shadow that the landmark finder can treat as an edge. Soft light from the front keeps forehead, cheeks and chin readable."
+        },
+        {
+          "title": "One face, no smile",
+          "body": "A smile lifts the cheeks and rounds the jaw. Use a relaxed mouth, and a frame that contains only one face."
+        }
+      ]
+    },
+    {
+      "id": "measurements",
+      "title": "Four widths, then one name",
+      "body": "The free test finds face landmarks on the photo and applies one fixed comparison. It does not score beauty, and it does not return a second name.",
+      "items": [
+        {
+          "title": "Forehead width",
+          "body": "The span across the temples, just above the brows. Hair covering that line makes this width shorter than the face is."
+        },
+        {
+          "title": "Cheekbone width",
+          "body": "The widest span across the cheeks, under the outer corners of the eyes. This is the width the other three are compared with."
+        },
+        {
+          "title": "Jaw width",
+          "body": "The span between the jaw corners, where the jawline turns toward the chin. A beard that pads those corners widens this reading."
+        },
+        {
+          "title": "Face length",
+          "body": "From an estimated hairline down to the bottom of the chin. A high forehead lengthens it; bangs that hide the hairline shorten it."
+        }
+      ],
+      "table": {
+        "caption": "Which comparison earns each of the six names",
+        "columns": [
+          "Name",
+          "Widest span",
+          "Length against width",
+          "Jawline"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Oval",
+              "Cheekbones, only slightly",
+              "A bit longer than wide",
+              "Soft curve, close in width to the forehead"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "shape-oval",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Round",
+              "Cheekbones",
+              "Close to as wide as it is long",
+              "Soft jawline, little corner at the chin"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "shape-round",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Square",
+              "Jaw nearly matches the cheeks",
+              "Close to as wide as it is long",
+              "Jawline with corners, a flatter chin"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "shape-square",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Heart",
+              "Forehead",
+              "Moderate",
+              "Jawline narrows to a pointed chin"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "shape-heart",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Oblong",
+              "Forehead, cheeks and jaw nearly equal",
+              "Clearly longer than wide",
+              "Straighter sides, a narrower chin angle"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "shape-oblong",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Diamond",
+              "Cheekbones, by a clear margin",
+              "Moderate",
+              "Narrow forehead and a narrow jawline"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "shape-diamond",
+            "observedAt": "2026-12-30"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "worked-example",
+      "title": "A tape-measure walkthrough",
+      "body": "These numbers are an example, not the rule the photo test applies. They show how a person with a tape decides which comparison fits.",
+      "steps": [
+        {
+          "title": "Write four numbers",
+          "body": "Say the forehead reads 13 cm, the cheekbones 14 cm, the jaw 12 cm, and the length from hairline to chin 19 cm."
+        },
+        {
+          "title": "Name the widest",
+          "body": "14 cm at the cheeks is wider than both 13 cm at the forehead and 12 cm at the jaw, and the gap is clear rather than slight."
+        },
+        {
+          "title": "Compare length",
+          "body": "19 cm against a 14 cm width is longer, but not so long that length is the deciding fact. The width pattern decides first."
+        },
+        {
+          "title": "Match the pattern",
+          "body": "Cheeks widest by a clear margin, with a narrower forehead and jaw, is the diamond comparison in the table above. A slight cheek lead, with forehead close to jaw, would be the oval comparison instead."
+        }
+      ]
+    },
+    {
+      "id": "when-a-reading-slips",
+      "title": "When a reading slips",
+      "body": "The comparison assumes a clear front view of one adult face. These conditions change a width, so the name can move even when the face has not.",
+      "items": [
+        {
+          "title": "Bangs and a high collar",
+          "body": "Bangs hide the hairline the length starts from. A collar or scarf that covers the chin cuts the length short."
+        },
+        {
+          "title": "A beard or stubble",
+          "body": "Hair along the jaw adds to the span between the corners and can square off a chin that is bare underneath."
+        },
+        {
+          "title": "Glasses on the cheeks",
+          "body": "Thick frames sitting on the cheek line can be read as the outer edge of the face, which widens that span."
+        },
+        {
+          "title": "A smile or a squint",
+          "body": "Both lift the cheeks. The cheek span grows, and a soft jaw can look rounder than it does at rest."
+        },
+        {
+          "title": "More than one face",
+          "body": "A group photo gives the finder several sets of landmarks. Use a frame with one face only."
+        },
+        {
+          "title": "A profile or a tilt",
+          "body": "A side view has no left-right widths to compare. A tilt changes length without changing the face."
+        }
+      ]
+    },
+    {
+      "id": "after-the-name",
+      "title": "What to do with the name",
+      "body": "The name is a styling label, not a measurement you keep. What each outline means, and which makeup placement uses it, lives on two other pages.",
+      "items": [
+        {
+          "title": "Read the six outlines",
+          "body": "Each name is drawn out, with what is widest and how the chin finishes, on [Face shapes explained](/face-shapes-explained/)."
+        },
+        {
+          "title": "Place makeup from the name",
+          "body": "Blush, contour and brow placement for that outline is on [Makeup for your face shape](/makeup-for-your-face-shape/)."
+        },
+        {
+          "title": "Ask for a style report",
+          "body": "A written style report is sold only, on the [Face Shape Test pricing](/pricing/) page. The free photo result does not include one."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Run it on your photo",
+      "body": "One front-facing photo is enough.",
+      "steps": [
+        {
+          "title": "Open the test",
+          "body": "[Find your face shape from one photo](/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is oblong the same as a rectangle face?",
+      "answer": "Rectangle is not a name this test returns. The long name, and the comparison that earns it, is in the table above."
+    },
+    {
+      "question": "Why is there no triangle face shape?",
+      "answer": "The fixed rule returns only oval, round, square, heart, oblong or diamond. A jaw wider than the forehead is scored against those six, and triangle is not a seventh result."
+    },
+    {
+      "question": "Does weight change the name?",
+      "answer": "The rule reads the photo in front of it, not a face from last year. Fuller cheeks can move the widest span, so a later photo can earn a different name."
+    },
+    {
+      "question": "Will the same photo always get the same name?",
+      "answer": "The comparison is fixed, so the same clear photo is scored the same way. A crop, a filter or a different file of the same sitting can move a landmark."
+    },
+    {
+      "question": "Can I test someone else's photo?",
+      "answer": "The free test scores any single front-facing photo you can open on your device. Use a photo you have the right to use, and see the [terms of use](/terms/) for what you may submit."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How it works to determine your face shape",
+        "description": "A face shape test compares four widths on one front photo. Face Shape Test names oval, round, square, heart, oblong or diamond on your device.",
+        "author": {
+          "@type": "Organization",
+          "name": "Face Shape Test",
+          "url": "https://glowmuse.link/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Face Shape Test",
+          "url": "https://glowmuse.link/"
+        },
+        "mainEntityOfPage": "https://glowmuse.link/how-to-determine-your-face-shape/",
+        "datePublished": "2026-12-30",
+        "dateModified": "2026-12-30"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Face Shape Test",
+            "item": "https://glowmuse.link/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "How It Works",
+            "item": "https://glowmuse.link/how-to-determine-your-face-shape/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is oblong the same as a rectangle face?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rectangle is not a name this test returns. The long name, and the comparison that earns it, is in the table above."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is there no triangle face shape?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The fixed rule returns only oval, round, square, heart, oblong or diamond. A jaw wider than the forehead is scored against those six, and triangle is not a seventh result."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does weight change the name?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The rule reads the photo in front of it, not a face from last year. Fuller cheeks can move the widest span, so a later photo can earn a different name."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the same photo always get the same name?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The comparison is fixed, so the same clear photo is scored the same way. A crop, a filter or a different file of the same sitting can move a landmark."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I test someone else's photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The free test scores any single front-facing photo you can open on your device. Use a photo you have the right to use, and see the terms of use for what you may submit."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,60 +1,108 @@
 {
-  "title": "Terms of Service — Face Shape Test",
-  "description": "Terms of Service for Face Shape Test: data practices, commitments, and how to reach the operator.",
-  "h1": "Terms of Service",
-  "heroText": "This page states the terms of service for Face Shape Test. Practices change only after this page is updated.",
-  "ctas": [],
+  "title": "Terms of Use | Face Shape Test",
+  "description": "Terms for the free face shape result on your device, paid style reports, cancellation, and what the names are not.",
+  "h1": "Terms of use",
+  "heroText": "These terms cover the free face shape result and the paid style reports sold by Face Shape Test. Using the site means you accept them.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "acceptable-use",
-      "title": "Acceptable Use",
-      "body": "Use the site lawfully. Only process files and content you have the right to use, do not use it to infringe anyone else's copyright or other rights, do not try to disrupt, overload or get around how the site works, and do not scrape it at volume with automated tools. Use that breaks these rules may be blocked."
+      "id": "the-free-result",
+      "title": "The free result",
+      "body": "The free test returns one of six names from a photo on your device. It is a styling label from a fixed comparison of widths, not a measurement a clinic would record.",
+      "items": [
+        {
+          "title": "What you may submit",
+          "body": "Submit a photo you have the right to use. Do not submit a photo of someone who has not agreed, or a photo of a child."
+        },
+        {
+          "title": "What the name is not",
+          "body": "The name is not a medical finding, not an identity check, and not a score of attractiveness. Do not use it to decide health care or to identify a person."
+        }
+      ]
     },
     {
-      "id": "warranty-boundary",
-      "title": "Warranty Boundary",
-      "body": "The site is provided “as is”, without warranties of any kind, express or implied, including accuracy of results, fitness for a particular purpose, or uninterrupted availability. Treat results as a starting point and check them before relying on them for anything important."
+      "id": "paid-reports",
+      "title": "Paid style reports",
+      "body": "Style reports are sold only, after checkout. Prices, report counts and billing periods are on the [pricing page](/pricing/), and they are the figures charged.",
+      "items": [
+        {
+          "title": "Plans renew until you cancel",
+          "body": "A monthly or yearly plan renews at the regular price until you cancel. Cancel anytime from the account that checkout created. A one-time pack does not renew."
+        },
+        {
+          "title": "The first month",
+          "body": "Where a plan shows an introductory first month, that price applies to new customers only, and the following months bill at the regular price."
+        },
+        {
+          "title": "Refunds",
+          "body": "How to cancel and when a charge is refunded is on the [refunds and cancellation](/refund/) page."
+        }
+      ]
     },
     {
-      "id": "liability",
-      "title": "Liability",
-      "body": "To the extent the law allows, the operator is not liable for any indirect, incidental or consequential loss arising from using or being unable to use the site, including loss of data or files. Keep a copy of your original files."
-    },
-    {
-      "id": "termination",
-      "title": "Termination",
-      "body": "You can stop using the site at any time. The operator may suspend or end access for use that breaks these terms, and may change or close the site or any feature of it; what happens to the remaining period of a paid plan is set out in the refund policy."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
-    },
-    {
-      "id": "terms",
-      "title": "Terms",
-      "body": "By using Face Shape Test you agree to these terms. If you do not agree, please stop using the site. The basic tool is free to use; use beyond the free allowance needs an account, and the price, renewal, cancellation and refund of a paid plan are as stated on the pricing page and in the refund policy."
-    },
-    {
-      "id": "your-content",
-      "title": "Your Content",
-      "body": "Files, text and settings you provide stay yours. The site uses them only to do the processing you asked for, and processing that runs in your browser does not send your content to the operator. You are responsible for the content you provide and for how you use the results."
-    },
-    {
-      "id": "intellectual-property",
-      "title": "Intellectual Property",
-      "body": "The site's text, design, code and images belong to the operator of Face Shape Test or its licensors. You may use the results you create with the site's tools for personal or commercial purposes; you may not copy or resell the site itself without permission."
-    },
-    {
-      "id": "changes-to-these-terms",
-      "title": "Changes To These Terms",
-      "body": "These terms may change as the site changes. The updated terms are published on this page and apply from then on; continuing to use the site after an update means you accept them."
+      "id": "your-photo-and-the-site",
+      "title": "Your photo and the site",
+      "body": "You keep the rights in photos you submit. The site uses a submitted photo only to make the result or the report you asked for.",
+      "items": [
+        {
+          "title": "No resale of your photo",
+          "body": "The site does not sell your photo, and it does not publish it."
+        },
+        {
+          "title": "The site can refuse a request",
+          "body": "A photo that cannot be read, or a request that breaks these terms, can be refused."
+        },
+        {
+          "title": "Who runs the site",
+          "body": "Face Shape Test is an independent site run by its owner, and it is not affiliated with the brands named on its pages. Questions about these terms go through the [contact form](/contact/)."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Terms of Service",
-    "dateModified": "2026-12-24"
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Terms of use",
+        "description": "Terms for the free face shape result on your device, paid style reports, cancellation, and what the names are not.",
+        "author": {
+          "@type": "Organization",
+          "name": "Face Shape Test",
+          "url": "https://glowmuse.link/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Face Shape Test",
+          "url": "https://glowmuse.link/"
+        },
+        "mainEntityOfPage": "https://glowmuse.link/terms/",
+        "datePublished": "2026-12-30",
+        "dateModified": "2026-12-30"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Face Shape Test",
+            "item": "https://glowmuse.link/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms",
+            "item": "https://glowmuse.link/terms/"
+          }
+        ]
+      }
+    ]
   }
 }

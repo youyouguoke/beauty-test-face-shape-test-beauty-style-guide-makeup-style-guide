@@ -1,25 +1,241 @@
 {
-  "title": "Cookie Policy — Face Shape Test",
-  "description": "Cookie Policy for Face Shape Test: data practices, commitments, and how to reach the operator.",
-  "h1": "Cookie Policy",
-  "heroText": "This page states the cookie policy for Face Shape Test. Practices change only after this page is updated.",
-  "ctas": [],
-  "sections": [
+  "title": "Face Shape Test: Cookie Policy",
+  "description": "How Face Shape Test treats cookies: a necessary sign-in file may be used only for a paid account, optional measurement needs consent, and marketing cookies are not used.",
+  "h1": "Cookies on Face Shape Test",
+  "heroText": "A cookie is a small text file a browser can keep for a site. Face Shape Test explains the kinds it may use, and it does not place a marketing cookie.",
+  "ctas": [
     {
-      "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "label": "Ask about stored data",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-a-cookie-is",
+      "title": "What a cookie is here",
+      "body": "Cookies are small text files a site can place while you browse. Your browser stores them, and you can usually view or delete them.",
+      "items": [
+        {
+          "title": "Session files",
+          "body": "A session cookie is temporary. It expires when you close the browser or the session ends, as [GDPR.eu](https://gdpr.eu/cookies/) describes that category."
+        },
+        {
+          "title": "Persistent files",
+          "body": "A persistent cookie stays until you erase it or its expiration date arrives. Guidance cited by that page says they should not last longer than 12 months."
+        },
+        {
+          "title": "Not a face-shape file",
+          "body": "A cookie is not your photo and not a named shape. The free result is made on your own device, and that photo is never uploaded."
+        }
+      ]
+    },
+    {
+      "id": "cookies-we-set",
+      "title": "Cookies we may use",
+      "body": "This page states categories, not a published inventory of named files. Only a necessary file can be used without a separate choice.",
+      "table": {
+        "caption": "Cookie categories this policy covers",
+        "columns": [
+          "Category",
+          "What it is for",
+          "Consent"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Strictly necessary",
+              "Lets a paid sign-in stay attached to the account that bought it, so a purchase can be used. Not used for the free test.",
+              "Not required; the purpose is explained here"
+            ],
+            "status": "working",
+            "recordKey": "cookie-necessary",
+            "evidenceRefs": [
+              "ev_096"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://gdpr.eu/cookies/"
+          },
+          {
+            "cells": [
+              "Statistics",
+              "Would count pages in aggregate only after you allow it. It is not used to name a face shape.",
+              "Required before it is set"
+            ],
+            "status": "working",
+            "recordKey": "cookie-statistics",
+            "evidenceRefs": [
+              "ev_096"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://gdpr.eu/cookies/"
+          },
+          {
+            "cells": [
+              "Marketing",
+              "Tracks activity so ads can follow a person across sites. Face Shape Test does not use this category.",
+              "Not used"
+            ],
+            "status": "working",
+            "recordKey": "cookie-marketing",
+            "evidenceRefs": [
+              "ev_096"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://gdpr.eu/cookies/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "what-we-do-not-set",
+      "title": "What we do not set",
+      "body": "Marketing cookies are left unused. Card numbers are not written into a file on this site.",
+      "items": [
+        {
+          "title": "No ad tracker",
+          "body": "No third-party advertising cookie is placed to follow you from this site onto other sites."
+        },
+        {
+          "title": "No card file",
+          "body": "Stripe handles the card at checkout. Face Shape Test does not store a card number in a cookie."
+        },
+        {
+          "title": "Refusal still opens the test",
+          "body": "Refusing a statistics cookie does not block the free test. A purchase already paid for stays available to the account that bought it."
+        }
+      ]
+    },
+    {
+      "id": "how-to-change-them",
+      "title": "How to change them",
+      "body": "Consent for anything beyond a necessary cookie has to be as easy to withdraw as it was to give.",
+      "steps": [
+        {
+          "title": "Allow or refuse",
+          "body": "The notice asks before a statistics cookie is set. Keeping only a necessary cookie is a complete choice."
+        },
+        {
+          "title": "Withdraw later",
+          "body": "The same notice can turn that choice off. Withdrawal is as direct as the original allow."
+        },
+        {
+          "title": "Clear the browser",
+          "body": "Deleting this site's data in your browser removes files it already holds. A later visit asks again before any optional cookie is set."
+        }
+      ]
+    },
+    {
+      "id": "related-pages",
+      "title": "Where else this is covered",
+      "body": "A cookie choice is separate from a charge, a photo, or a deletion request.",
+      "items": [
+        {
+          "title": "Privacy",
+          "body": "The [privacy policy](/privacy/) covers the photo, a style report, and a deletion request."
+        },
+        {
+          "title": "Refunds",
+          "body": "A charge, a cancellation, and an unused report are explained on [refunds and cancellation](/refund/)."
+        },
+        {
+          "title": "Who runs it",
+          "body": "Face Shape Test is an independent site run by its owner, and it is not affiliated with the brands named on its pages."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the free face shape test set a cookie?",
+      "answer": "No. The free test runs on your device and does not upload the photo. A cookie category on this page is about a paid sign-in or, only if you allow it, aggregate page counts."
+    },
+    {
+      "question": "Can I refuse cookies and still use the site?",
+      "answer": "Yes for the free test. A paid account may need a necessary cookie so the purchase stays signed in. A statistics cookie can stay off."
+    },
+    {
+      "question": "Do you name every cookie file on this page?",
+      "answer": "No. This page describes categories and purposes. It does not publish a file name or a duration as if that file had already been measured on this site."
+    },
+    {
+      "question": "Do you share cookie data with advertisers?",
+      "answer": "No. Marketing cookies are not used, and cookie data is not sold. Stripe processes the card at checkout and is not given a face-shape score."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cookie Policy",
-    "dateModified": "2026-12-24"
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://glowmuse.link/cookies/#webpage",
+        "url": "https://glowmuse.link/cookies/",
+        "name": "Face Shape Test: Cookie Policy",
+        "description": "How Face Shape Test treats cookies: a necessary sign-in file may be used only for a paid account, optional measurement needs consent, and marketing cookies are not used.",
+        "isPartOf": {
+          "@id": "https://glowmuse.link/#website"
+        },
+        "about": {
+          "@id": "https://glowmuse.link/cookies/#policy"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://glowmuse.link/#website",
+        "name": "Face Shape Test",
+        "url": "https://glowmuse.link/"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://glowmuse.link/#organization",
+        "name": "Face Shape Test",
+        "url": "https://glowmuse.link/"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://glowmuse.link/cookies/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does the free face shape test set a cookie?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The free test runs on your device and does not upload the photo. A cookie category on this page is about a paid sign-in or, only if you allow it, aggregate page counts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I refuse cookies and still use the site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes for the free test. A paid account may need a necessary cookie so the purchase stays signed in. A statistics cookie can stay off."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you name every cookie file on this page?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. This page describes categories and purposes. It does not publish a file name or a duration as if that file had already been measured on this site."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you share cookie data with advertisers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Marketing cookies are not used, and cookie data is not sold. Stripe processes the card at checkout and is not given a face-shape score."
+            }
+          }
+        ]
+      }
+    ]
   }
 }

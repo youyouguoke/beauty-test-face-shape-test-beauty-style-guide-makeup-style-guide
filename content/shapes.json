@@ -1,0 +1,338 @@
+{
+  "title": "Face Shape Test: Face Shapes Explained",
+  "description": "Face shapes explained: oval, round, square, heart, oblong and diamond, from forehead, cheekbones, jaw and chin. Then try the free photo test.",
+  "h1": "Face shapes explained",
+  "heroText": "A face shape is the outline you see when you compare four widths: forehead, cheekbones, jaw and chin, then set that outline against the length of the face. Six names cover most of those outlines. The name is a styling shorthand, not a measurement of bone.",
+  "ctas": [
+    {
+      "label": "Try the free photo test",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "What the six names compare",
+      "body": "The six names describe the same four widths in different combinations. They do not grade attractiveness, and they do not diagnose anything about health.",
+      "items": [
+        {
+          "title": "Forehead",
+          "body": "Width at the temples, just above the brows. A forehead wider than the jaw is the start of a heart outline."
+        },
+        {
+          "title": "Cheekbones",
+          "body": "The widest bony point under the eyes. When cheekbones lead both forehead and jaw, the outline reads diamond."
+        },
+        {
+          "title": "Jaw",
+          "body": "Width at the angles of the jaw. A jaw as wide as the forehead, with hard corners, is the square test."
+        },
+        {
+          "title": "Chin and length",
+          "body": "A narrow or pointed chin does not shorten the lower third. Narrowness is width, and a pointed chin usually lengthens that third. Length is hairline to chin, compared with width at the cheekbones."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Trace the outline",
+          "body": "Pull the hair back and look straight on, in a mirror or a front-facing photo. Ignore hair volume. The outline is skin and bone, not the hair around it."
+        },
+        {
+          "title": "Mark the four widths",
+          "body": "Note forehead, cheekbones, jaw and chin, then ask which of the first three is widest. That single comparison eliminates half the names."
+        },
+        {
+          "title": "Compare length to width",
+          "body": "If the face is clearly longer than it is wide at the cheekbones, oblong stays in the running. If length and width are close, round or square stays."
+        },
+        {
+          "title": "Commit to one name",
+          "body": "Most faces sit between two names. Pick the closer one and use it for placement. A second name is a note, not a second result."
+        }
+      ]
+    },
+    {
+      "id": "shapes",
+      "title": "The six outlines, one by one",
+      "body": "Each name below is one outline, the placement that usually follows from it, and the neighbour it is most often confused with. Placement is a convention, not a rule of bone.",
+      "items": [
+        {
+          "title": "Oval",
+          "body": "Longer than wide, with no sharp corners, and a jaw a little narrower than the cheekbones. The outline is already balanced, so blush sits on the apples and fades out, and contour stays light."
+        },
+        {
+          "title": "Round",
+          "body": "Length and width are close, the jaw is soft, and the fullest point is the cheeks. Vertical blush, swept up toward the temples, lengthens the outline more than a round patch on the apples."
+        },
+        {
+          "title": "Square",
+          "body": "Forehead, cheekbones and jaw sit near the same width, and the jaw corners are hard. Soft shading at those corners, not along the whole jaw, is the usual move."
+        },
+        {
+          "title": "Heart",
+          "body": "Forehead and cheekbones are wider than a pointed chin. Blush stays low, toward the apples, so the lower half reads wider than the forehead already is."
+        },
+        {
+          "title": "Oblong",
+          "body": "Noticeably longer than wide, often with a higher forehead and few angles. Horizontal blush across the cheekbones adds width the length does not have."
+        },
+        {
+          "title": "Diamond",
+          "body": "Cheekbones are the widest point, with a narrower forehead and a narrower chin. Blush stays on the cheekbones themselves rather than being swept outward."
+        }
+      ],
+      "table": {
+        "caption": "What separates each outline",
+        "columns": [
+          "Shape",
+          "Widest point",
+          "Length against width",
+          "Jaw and chin",
+          "Often confused with"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Oval",
+              "Cheekbones, slightly",
+              "Longer than wide",
+              "Jaw a little narrower, chin rounded",
+              "Oblong"
+            ],
+            "recordKey": "shape-oval"
+          },
+          {
+            "cells": [
+              "Round",
+              "Cheeks",
+              "About equal",
+              "Soft jaw, short chin",
+              "Square"
+            ],
+            "recordKey": "shape-round"
+          },
+          {
+            "cells": [
+              "Square",
+              "Forehead, cheekbones and jaw nearly equal",
+              "About equal",
+              "Hard jaw corners",
+              "Round"
+            ],
+            "recordKey": "shape-square"
+          },
+          {
+            "cells": [
+              "Heart",
+              "Forehead",
+              "Slightly longer",
+              "Pointed chin",
+              "Oval"
+            ],
+            "recordKey": "shape-heart"
+          },
+          {
+            "cells": [
+              "Oblong",
+              "None clearly; the length leads",
+              "Clearly longer",
+              "Narrow jaw, long chin",
+              "Oval"
+            ],
+            "recordKey": "shape-oblong"
+          },
+          {
+            "cells": [
+              "Diamond",
+              "Cheekbones",
+              "Slightly longer",
+              "Narrow jaw and chin",
+              "Heart"
+            ],
+            "recordKey": "shape-diamond"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "why-names-split",
+      "title": "Why two honest looks can disagree",
+      "body": "The outline is set by bone, and bone is covered by tissue that changes. Two careful looks can name different shapes without either one being careless.",
+      "items": [
+        {
+          "title": "The cheekbone itself",
+          "body": "The widest point under the eyes is bone, not blush. The [Wikipedia entry on the zygomatic bone](https://en.wikipedia.org/wiki/Zygomatic_bone) places that pair on the upper and lateral part of the face, which is why a diamond reading starts there."
+        },
+        {
+          "title": "Tissue over the bone",
+          "body": "The [Wikipedia entry on the face](https://en.wikipedia.org/wiki/Face) notes that fat, hair and skin also change the outline, and that children's fuller cheek pads often shrink as the bones grow. A name from a teenage photo may not hold."
+        },
+        {
+          "title": "Colour is a separate fact",
+          "body": "[MedlinePlus on melanin](https://medlineplus.gov/ency/article/002256.htm) describes the pigment in skin, hair and the iris. Skin colour does not move forehead, cheekbones, jaw or chin, so it never decides the name."
+        },
+        {
+          "title": "Angle and hair",
+          "body": "A chin-down photo widens the jaw. Hair worn forward hides the temples. Either one can flip a heart reading into an oval reading, or the reverse."
+        }
+      ]
+    },
+    {
+      "id": "where-to-use-it",
+      "title": "Where the name earns its keep",
+      "body": "The name is useful where placement follows the outline. It is weak where the decision is about colour, texture or a product claim.",
+      "steps": [
+        {
+          "title": "Blush and contour",
+          "body": "Blush direction is the fastest use. Up and out lengthens a round outline. Across the cheekbones widens an oblong one. Low on the apples steadies a heart. The [makeup guide](/makeup-for-your-face-shape/) works each of the six through."
+        },
+        {
+          "title": "Hair length and parting",
+          "body": "Volume at the narrowest width is the usual aim. An oblong face rarely wants more height at the crown. A heart rarely wants width piled at the temples."
+        },
+        {
+          "title": "Brows and frames",
+          "body": "Brow length can echo or cut against the widest point. Glasses do the same: a frame wider than the cheekbones changes a diamond outline before any lens tint does."
+        },
+        {
+          "title": "What the name does not settle",
+          "body": "Foundation shade, undertone and skin concerns sit outside the six names. So does any claim about health. The name is a map for placement, nothing more."
+        }
+      ]
+    },
+    {
+      "id": "try-it",
+      "title": "Name yours from one photo",
+      "body": "Reading the four widths by eye is enough for a first guess. A front-facing photo scored on your own device removes the mirror's angle, and the file stays on that device.",
+      "steps": [
+        {
+          "title": "One front-facing photo",
+          "body": "Hair off the forehead and jaw, eyes level with the lens, no strong shadow under the chin. That is the whole input."
+        },
+        {
+          "title": "One of the six",
+          "body": "The [face shape test](/) returns exactly one of oval, round, square, heart, oblong or diamond. It does not return a blend, a score or a second name."
+        },
+        {
+          "title": "If two names still feel close",
+          "body": "The [step-by-step method](/how-to-determine-your-face-shape/) walks the same four widths with a tape or a ruler, so you can check the photo result against your own marks."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "title": "Read your outline next",
+      "body": "The four widths are enough to choose one name. The photo test on the home page scores a front-facing photo on your own device.",
+      "steps": [
+        {
+          "title": "Use the photo test",
+          "body": "Start the [face shape test](/) when you want one of the six names from a front-facing photo."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is oval the default, or a real outline?",
+      "answer": "Oval is a real outline: longer than wide, cheekbones slightly widest, jaw a little narrower, no hard corners. It is also the name people reach for when they cannot decide, which is why it is worth checking against oblong before you keep it."
+    },
+    {
+      "question": "Can cheekbones be the widest point and the face still be round?",
+      "answer": "No. Round means length and width are close and the fullness is soft cheek, not a bony widest point. If the cheekbones clearly lead the forehead and the jaw, diamond fits better than round."
+    },
+    {
+      "question": "Does oblong just mean a long oval?",
+      "answer": "Not quite. Oblong is clearly longer than it is wide, often with a higher forehead and a jaw that does not narrow much. Oval is only somewhat longer, and its jaw narrows. The blush direction differs: across for oblong, on the apples for oval."
+    },
+    {
+      "question": "Where should blush go if I sit between two names?",
+      "answer": "Place blush for the name whose widest point you actually have. A face that is long and also wide at the cheekbones follows the oblong rule, horizontal across the cheekbones, even if the jaw looks a little oval."
+    },
+    {
+      "question": "Do these names come from medicine?",
+      "answer": "No. The six names are a styling convention built on comparing widths. They are not a diagnosis, and a result that worries you belongs with a clinician, not with a makeup guide."
+    },
+    {
+      "question": "Will the name change if I gain or lose weight?",
+      "answer": "Soft tissue can. Fat over the cheeks and jaw changes which width looks widest, so a round reading can become an oval one, or the reverse. The bones underneath do not move with a few pounds."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Face shapes explained",
+        "description": "Face shapes explained: oval, round, square, heart, oblong and diamond, from forehead, cheekbones, jaw and chin.",
+        "author": {
+          "@type": "Organization",
+          "name": "Face Shape Test",
+          "url": "https://glowmuse.link/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Face Shape Test",
+          "url": "https://glowmuse.link/"
+        },
+        "mainEntityOfPage": "https://glowmuse.link/face-shapes-explained/",
+        "datePublished": "2026-12-30",
+        "dateModified": "2026-12-30"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is oval the default, or a real outline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oval is a real outline: longer than wide, cheekbones slightly widest, jaw a little narrower, no hard corners. It is also the name people reach for when they cannot decide, which is why it is worth checking against oblong before you keep it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can cheekbones be the widest point and the face still be round?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Round means length and width are close and the fullness is soft cheek, not a bony widest point. If the cheekbones clearly lead the forehead and the jaw, diamond fits better than round."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does oblong just mean a long oval?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not quite. Oblong is clearly longer than it is wide, often with a higher forehead and a jaw that does not narrow much. Oval is only somewhat longer, and its jaw narrows. The blush direction differs: across for oblong, on the apples for oval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where should blush go if I sit between two names?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Place blush for the name whose widest point you actually have. A face that is long and also wide at the cheekbones follows the oblong rule, horizontal across the cheekbones, even if the jaw looks a little oval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do these names come from medicine?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Medicine describes the bones and the soft tissue. The six names are a styling convention built on those widths. They are not a diagnosis, and a result that worries you belongs with a clinician, not with a makeup guide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the name change if I gain or lose weight?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Soft tissue can. Fat over the cheeks and jaw changes which width looks widest, so a round reading can become an oval one, or the reverse. The bones underneath do not move with a few pounds."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,45 +1,109 @@
 {
-  "title": "Privacy Policy — Face Shape Test",
-  "description": "Privacy Policy for Face Shape Test: data practices, commitments, and how to reach the operator.",
-  "h1": "Privacy Policy",
-  "heroText": "This page states the privacy policy for Face Shape Test. Practices change only after this page is updated.",
-  "ctas": [],
+  "title": "Privacy Policy | Face Shape Test",
+  "description": "How Face Shape Test handles a photo scored on your device, a style report sent to the server, the contact form, and payment through Stripe.",
+  "h1": "Privacy policy",
+  "heroText": "Face Shape Test is an independent site run by its owner, and it is not affiliated with the brands named on its pages. This policy says what happens to a photo, a message and a payment.",
+  "ctas": [
+    {
+      "label": "Write to the owner",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
   "sections": [
-    {
-      "id": "data-categories",
-      "title": "Data Categories",
-      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser, or gemini-flash for the paid tools that run on a server; legal basis: contract); Account email (source: the visitor, at sign-in; purpose: sign-in, purchases and the receipts and notices that go with them; retention: while the account is open, then deleted on request; processor: the site's sign-in provider; legal basis: contract); Payment details (source: the visitor, at checkout; purpose: to take payment; retention: held by the payment provider, never by this site; processor: the hosted payment provider; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
-    },
-    {
-      "id": "processors",
-      "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser, or gemini-flash for the paid tools that run on a server handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; the hosted payment provider handles Payment details. No other party receives it."
-    },
-    {
-      "id": "retention",
-      "title": "Retention",
-      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it; Account email: while the account is open, then deleted on request; Payment details: held by the payment provider, never by this site. When that period ends, the data is deleted."
-    },
-    {
-      "id": "rights-contact",
-      "title": "Rights/Contact",
-      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
-    },
     {
       "id": "your-files",
       "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (success or failure, duration, and the plan that covered it). Photos and landmarks stay in your browser and are not stored on our servers."
+    },
+    {
+      "id": "on-your-device",
+      "title": "A photo scored on your device",
+      "body": "The free result is made on your own device. That photo is never uploaded, and the site does not keep a copy of it.",
+      "items": [
+        {
+          "title": "No account for the free result",
+          "body": "The free test does not ask you to sign in, and it does not count how many photos you score."
+        },
+        {
+          "title": "Nothing stored from that photo",
+          "body": "Landmarks are calculated in the browser for that visit. Closing the tab ends that calculation."
+        }
+      ]
+    },
+    {
+      "id": "style-report",
+      "title": "A style report sent to the server",
+      "body": "A style report is sold only. Buying one sends your input to the site's server so the report can be written and returned.",
+      "items": [
+        {
+          "title": "What is sent",
+          "body": "That input is the photo you chose for the report."
+        },
+        {
+          "title": "No free report",
+          "body": "There is no trial, sample or credit report. A report exists only after checkout on a paid plan."
+        }
+      ]
+    },
+    {
+      "id": "messages-and-payment",
+      "title": "Messages and payment",
+      "body": "A message stays with the site. A card payment is handled apart from the message form.",
+      "items": [
+        {
+          "title": "What a message should include",
+          "body": "Send it through the [contact form](/contact/). For a result that looks wrong, include the photo conditions and the name you expected. For a deletion request, include the email used at checkout."
+        },
+        {
+          "title": "Payment through Stripe",
+          "body": "Stripe handles the payment under its own [privacy policy](https://stripe.com/privacy). This site does not see or store your card number."
+        },
+        {
+          "title": "Cookies",
+          "body": "How this site uses cookies is on the [cookie policy](/cookies/)."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Privacy Policy",
-    "dateModified": "2026-12-24"
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Privacy policy",
+        "description": "How Face Shape Test handles a photo scored on your device, a style report sent to the server, the contact form, and payment through Stripe.",
+        "author": {
+          "@type": "Organization",
+          "name": "Face Shape Test",
+          "url": "https://glowmuse.link/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Face Shape Test",
+          "url": "https://glowmuse.link/"
+        },
+        "mainEntityOfPage": "https://glowmuse.link/privacy/",
+        "datePublished": "2026-12-30",
+        "dateModified": "2026-12-30"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Face Shape Test",
+            "item": "https://glowmuse.link/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy",
+            "item": "https://glowmuse.link/privacy/"
+          }
+        ]
+      }
+    ]
   }
 }

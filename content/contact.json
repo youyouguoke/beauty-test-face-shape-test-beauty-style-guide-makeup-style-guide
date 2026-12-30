@@ -1,52 +1,74 @@
 {
-  "title": "Contact Us — Face Shape Test",
-  "description": "Write to the site's owner through the message form: a wrong-looking result, a missing feature, a billing question or a privacy request.",
-  "h1": "Contact",
-  "heroText": "",
+  "title": "Face Shape Test: Contact",
+  "description": "Write to Face Shape Test about a wrong photo result, a missing feature, a plan or a billing charge, or a privacy request. Use the form on this page.",
+  "h1": "Contact Face Shape Test",
+  "heroText": "Use the form on this page. A message reaches the owner through this site's own form, and that is the way to write in. Say which of the four kinds below yours is, and include the detail that kind needs.",
   "ctas": [
     {
-      "label": "See plans and prices",
-      "href": "/pricing/",
-      "primary": false
+      "label": "Back to the photo test",
+      "href": "/",
+      "primary": true
     }
   ],
   "sections": [
     {
       "id": "what-to-write",
-      "title": "What to write in about",
-      "body": "Use the message form on this page — it reaches the site's owner directly. Pick the subject that fits and include what is listed, so the message can be acted on.",
+      "title": "What to include",
+      "body": "Four kinds of message get an answer. Each one needs a different detail, so the reply can act on it instead of asking again.",
       "items": [
         {
           "title": "A result that looks wrong",
-          "body": "Include the answers you gave and the shape you expected. A result is only as good as its answers, so this is the first thing to check."
+          "body": "Name the shape the photo returned and the shape you expected. Add the lighting and whether hair covered the forehead or the jaw."
         },
         {
           "title": "A missing feature",
-          "body": "Say what you were trying to do and where you got stuck."
+          "body": "Say what you wanted the page to do, and which page you were on. One concrete example is enough."
         },
         {
-          "title": "A billing question",
-          "body": "Include the date and the amount of the charge, and the email on the account."
+          "title": "A plan or a charge",
+          "body": "Name the plan, the date of the charge and the amount. Cancellation and refund requests both start here. Policy detail lives on the refund page."
         },
         {
-          "title": "A privacy or deletion request",
-          "body": "Include the email you signed in with, and what you want done."
+          "title": "Privacy or deletion",
+          "body": "Say what you want removed and the address you used if you bought a plan. The privacy page states what the site keeps."
         }
       ]
     },
     {
-      "id": "limits",
-      "title": "What this site cannot help with",
-      "body": "Face Shape Test is an independent site run by its owner. Messages cannot replace the tools: personal styling advice by email is not offered, and questions about another site's tool or account belong with that site."
+      "id": "cannot-help",
+      "title": "What this page cannot do",
+      "body": "Some requests need a different place, and sending them here only delays them.",
+      "items": [
+        {
+          "title": "Not a clinic",
+          "body": "A worry about skin, bone or health belongs with a clinician. The six shape names are a styling shorthand, not a medical finding."
+        },
+        {
+          "title": "Not a product counter",
+          "body": "Questions meant for a makeup brand, a retailer or a payment provider's own support do not get answered here."
+        },
+        {
+          "title": "Who reads it",
+          "body": "Face Shape Test is an independent site run by its owner, and it is not affiliated with the brands named on its pages."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": [
-      "Organization",
-      "WebSite"
-    ],
-    "name": "Face Shape Test",
-    "url": "https://site.example/"
+    "@type": "Article",
+    "headline": "Contact Face Shape Test",
+    "description": "Write to Face Shape Test about a wrong photo result, a missing feature, a plan or a billing charge, or a privacy request.",
+    "author": {
+      "@type": "Organization",
+      "name": "Face Shape Test",
+      "url": "https://glowmuse.link/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Face Shape Test",
+      "url": "https://glowmuse.link/"
+    },
+    "mainEntityOfPage": "https://glowmuse.link/contact/"
   }
 }

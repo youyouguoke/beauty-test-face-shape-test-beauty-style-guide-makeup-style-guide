@@ -6,10 +6,14 @@
     "/images/entities/shape-heart.svg",
     "/images/entities/shape-oblong.svg",
     "/images/entities/shape-diamond.svg",
-    "/images/entities/plan-color-tool.svg",
-    "/images/entities/plan-intro-price.svg",
-    "/images/entities/plan-pack-expiry.svg",
-    "/images/entities/plan-fit.svg"
+    "/images/entities/plan-pro.svg",
+    "/images/entities/plan-pro-yearly.svg",
+    "/images/entities/plan-studio.svg",
+    "/images/entities/plan-studio-yearly.svg",
+    "/images/entities/plan-pack-50.svg",
+    "/images/entities/cookie-necessary.svg",
+    "/images/entities/cookie-statistics.svg",
+    "/images/entities/cookie-marketing.svg"
   ],
   "missing": []
 }

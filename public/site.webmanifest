@@ -1,11 +1,11 @@
 {
   "name": "Face Shape Test",
   "short_name": "Face Shape Test",
-  "description": "Free face shape test with no photo upload. Answer a few quick questions, get your face shape, and see the makeup, hairstyle and eyebrow tips that fit it.",
+  "description": "Upload one front-facing photo and get one of six face shapes in your browser. Your photo stays on your device. Read the brow shape for your result.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#f9efea",
-  "theme_color": "#f9efea",
+  "background_color": "#12201c",
+  "theme_color": "#12201c",
   "icons": [
     {
       "src": "/favicon.svg",
