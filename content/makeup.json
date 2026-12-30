@@ -14,108 +14,125 @@
     {
       "id": "answer",
       "title": "Start with the name",
-      "body": "A placement map is useless until the face shape is named. The free test on the home page returns that name from one front-facing photo.",
+      "body": "Blush, contour and highlight only help after you know the shape. Face Shape Test returns one of six names from a front-facing photo. This page maps placement for that name. It does not sell product, and it does not claim a placement changes bone.",
       "items": [
         {
-          "title": "Why the name comes first",
-          "body": "Oval, round, square and heart do not share one contour path. Using another shape's row puts shadow where this page did not intend it."
+          "title": "One name first",
+          "body": "Run the photo test, then come back to the row that matches. Guessing a shape and painting for a different one wastes the product."
         },
         {
-          "title": "What this page is",
-          "body": "It is a placement guide for the six names the test can return. It is not a product shop or a lesson in skin care."
-        },
-        {
-          "title": "Where the name comes from",
-          "body": "Get it from the [face shape test](/) before you pick a row."
+          "title": "Placement, not a kit",
+          "body": "Each row says where blush, contour and highlight sit. It does not name a brand, a shade or a brush."
         }
       ]
     },
     {
       "id": "by-shape",
-      "title": "Placement by shape",
-      "body": "Shade is meant to recede, and highlight is meant to come forward. Only the round row follows a complete published note. The other five shapes are left blank rather than filled in.",
-      "items": [
-        {
-          "title": "Oval",
-          "body": "No oval placement is given here. A complete note for that shape was not in the sources used for this page."
-        },
-        {
-          "title": "Round",
-          "body": "Draw the cheeks in to find the hollow, place color about a quarter inch above it, and blend upward toward the cheekbones."
-        },
-        {
-          "title": "Square",
-          "body": "No square placement is given here. The published note for that shape stopped before the steps, so nothing is filled in."
-        },
-        {
-          "title": "Heart",
-          "body": "No heart placement is given here. A complete note for that shape was not in the sources used for this page."
-        },
-        {
-          "title": "Oblong",
-          "body": "No oblong placement is given here. A complete note for that shape was not in the sources used for this page."
-        },
-        {
-          "title": "Diamond",
-          "body": "No diamond placement is given here. A complete note for that shape was not in the sources used for this page."
-        }
-      ]
+      "title": "Where colour sits",
+      "body": "Contour sits where you want less width. Highlight sits where you want the eye to land. Blush follows the cheek, not a chart copied from another shape.",
+      "table": {
+        "caption": "Makeup placement by face shape",
+        "columns": [
+          "Shape",
+          "Blush",
+          "Contour",
+          "Highlight"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Oval",
+              "On the apples, blended toward the hairline",
+              "A light shadow under the cheekbone, not a hard line",
+              "Centre of the forehead, bridge of the nose, chin"
+            ]
+          },
+          {
+            "cells": [
+              "Round",
+              "Slightly higher than the apples, blended up",
+              "Along the sides of the forehead and under the cheekbone, toward the ear",
+              "Centre forehead and chin, so length reads first"
+            ]
+          },
+          {
+            "cells": [
+              "Square",
+              "On the apples, kept soft at the jaw",
+              "At the jaw corners, blended, not a stripe",
+              "Centre forehead and the middle of the chin"
+            ]
+          },
+          {
+            "cells": [
+              "Heart",
+              "Lower on the cheek, toward the apples",
+              "At the temples and the sides of the forehead",
+              "Chin and the centre of the face, below the nose"
+            ]
+          },
+          {
+            "cells": [
+              "Oblong",
+              "On the apples, blended outward rather than up",
+              "Under the cheekbone, kept short so it does not add length",
+              "Across the forehead and the cheekbones, not a long nose stripe"
+            ]
+          },
+          {
+            "cells": [
+              "Diamond",
+              "On the apples, kept off the widest cheek point",
+              "Just under the cheekbone, short",
+              "Forehead centre and chin, so the ends read wider"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "what-to-bring",
-      "title": "What to have ready",
-      "body": "Formula is a skin choice, not a shape choice. The placement rows stay the same whether the color is powder, cream or liquid.",
+      "title": "What to take to the mirror",
+      "body": "Bring the name and the three placements, not a full routine. A photo of your own result is enough to compare while you blend.",
       "items": [
         {
-          "title": "Powder",
-          "body": "A lighter powder is the easier first formula, and it leaves a matte finish, which suits oily skin."
+          "title": "The name",
+          "body": "Say the shape out loud before you pick up a brush. The placements above are written for that name."
         },
         {
-          "title": "Cream or liquid",
-          "body": "Cream suits dry skin and a dewy finish. A liquid a shade or two darker than foundation can do the same shadow job."
+          "title": "One product at a time",
+          "body": "Contour first, then blush, then highlight. Adding all three at once makes it hard to see which one moved the outline."
         },
         {
-          "title": "Base first",
-          "body": "Clean skin, then primer and foundation, gives the shadow something to grip. Product steps are in the [Maybelline contour guide](https://www.maybelline.com/makeup-tips/face/face-artistry-makeup-tutorials/how-to-contour)."
+          "title": "Stop when the outline reads",
+          "body": "If the jaw, forehead or cheeks already match the note, more product will not make the shape clearer."
         }
       ]
     },
     {
       "id": "close",
       "title": "Get the name first",
-      "body": "Run the test, then come back to the row that matches.",
+      "body": "Placement on this page follows the name the photo test returns. Run that test, then match the row.",
       "steps": [
         {
-          "title": "Open the test",
-          "body": "The [face shape test](/) returns the name this page is organized around."
+          "title": "Open the photo test",
+          "body": "The test is on the home page. The free name is made on your device."
         }
       ]
     }
   ],
   "faq": [
     {
-      "question": "Do I need the face shape before using this page?",
-      "answer": "Yes. Each row is written for one name. Without that name, there is no way to choose the row that matches the photo."
+      "question": "Do I need the photo test before using this page?",
+      "answer": "Yes, if you do not already have a name. Each row is written for one of the six shapes the test returns."
     },
     {
-      "question": "Why do five shapes have no placement?",
-      "answer": "Only the round row had a complete artist note in the sources used here. The other five are left blank rather than invented."
+      "question": "Will this page tell me which foundation to buy?",
+      "answer": "No. It maps blush, contour and highlight placement. It does not name a product, a shade or a brand."
     },
     {
-      "question": "Does contour change my face shape?",
-      "answer": "No. It changes where light and shadow sit in a photo or a mirror. The test name stays the name the photo scored."
-    },
-    {
-      "question": "Is this page tied to one makeup brand?",
-      "answer": "No. Face Shape Test is independent and not affiliated with the brands named as sources. The notes are placement, not a shopping list."
-    },
-    {
-      "question": "Where do I learn what each shape name means?",
-      "answer": "The outline of each name is on the face shapes page. This page only says where color goes once that name is known."
-    },
-    {
-      "question": "Can I contour without knowing the hollow of my cheek?",
-      "answer": "For the round row, the hollow is the starting mark. Draw the cheeks in, place color about a quarter inch above it, and blend upward."
+      "question": "What if my result says proportion reading?",
+      "answer": "The card still names one of the six shapes. Use that name's row, and treat the placement as a starting point rather than a landmark map."
     }
   ],
   "schema": {

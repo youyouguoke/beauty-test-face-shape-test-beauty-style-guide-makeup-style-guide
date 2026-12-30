@@ -7,8 +7,10 @@ import type { PageContent } from "../../lib/content";
 import HomePage from "./HomePage";
 import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
+import ShapesPage from "./ShapesPage";
+import DeterminePage from "./DeterminePage";
+import MakeupPage from "./MakeupPage";
 import PricingPage from "./PricingPage";
-import GuidePage from "./GuidePage";
 import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
 import TermsPage from "./TermsPage";
@@ -27,10 +29,10 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
+  "/face-shapes-explained/": ShapesPage,
+  "/how-to-determine-your-face-shape/": DeterminePage,
+  "/makeup-for-your-face-shape/": MakeupPage,
   "/pricing/": PricingPage,
-  "/makeup-for-your-face-shape/": GuidePage,
-  "/face-shapes-explained/": GuidePage,
-  "/how-to-determine-your-face-shape/": GuidePage,
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,
   "/terms/": TermsPage,

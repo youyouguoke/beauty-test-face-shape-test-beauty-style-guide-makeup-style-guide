@@ -208,42 +208,46 @@
         },
         {
           "title": "Ask for a style report",
-          "body": "A written style report is sold only, on the [Face Shape Test pricing](/pricing/) page. The free photo result does not include one."
+          "body": "A written style report is sold only, on the [Face Shape Test pricing](/pricing/) page. The free photo result does not include one, and public sales are paused."
         }
       ]
     },
     {
       "id": "close",
       "title": "Run it on your photo",
-      "body": "One front-facing photo is enough.",
+      "body": "One front-facing photo is enough. The test scores it on your device and returns one of the six names.",
       "steps": [
         {
-          "title": "Open the test",
-          "body": "[Find your face shape from one photo](/)."
+          "title": "Find my face shape",
+          "body": "Open the home page, choose one front-facing photo, and read the name on the card."
         }
       ]
     }
   ],
   "faq": [
     {
-      "question": "Is oblong the same as a rectangle face?",
-      "answer": "Rectangle is not a name this test returns. The long name, and the comparison that earns it, is in the table above."
+      "question": "What does the test need from the photo?",
+      "answer": "One front-facing face, hair off the forehead and jaw, even light, a relaxed mouth. A side view, a smile or a second face in the frame changes the widths."
     },
     {
-      "question": "Why is there no triangle face shape?",
-      "answer": "The fixed rule returns only oval, round, square, heart, oblong or diamond. A jaw wider than the forehead is scored against those six, and triangle is not a seventh result."
+      "question": "Which widths does it compare?",
+      "answer": "Forehead, cheekbones, jaw and the length from hairline to chin. The widest of those, set against the length, picks one of the six names."
     },
     {
-      "question": "Does weight change the name?",
-      "answer": "The rule reads the photo in front of it, not a face from last year. Fuller cheeks can move the widest span, so a later photo can earn a different name."
+      "question": "Does a beard change the name?",
+      "answer": "It can. Hair along the jaw adds to the span between the corners and can square off a chin that is bare underneath."
     },
     {
-      "question": "Will the same photo always get the same name?",
-      "answer": "The comparison is fixed, so the same clear photo is scored the same way. A crop, a filter or a different file of the same sitting can move a landmark."
+      "question": "Is the tape-measure example the rule the photo uses?",
+      "answer": "No. The centimetre walkthrough shows how a person with a tape decides. The photo test applies its own fixed comparison to landmarks it finds on the image."
     },
     {
-      "question": "Can I test someone else's photo?",
-      "answer": "The free test scores any single front-facing photo you can open on your device. Use a photo you have the right to use, and see the [terms of use](/terms/) for what you may submit."
+      "question": "What if the photo has no readable face?",
+      "answer": "The card still returns one of the six names from the photo's height-to-width proportion and labels it a proportion reading, not a landmark reading."
+    },
+    {
+      "question": "Does the free result include a style report?",
+      "answer": "No. The free result is the name and the four ratios. A written style report is sold only, and public sales are paused."
     }
   ],
   "schema": {

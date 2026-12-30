@@ -55,7 +55,7 @@ const EN: UiStrings = {
   trySample: "Try the sample photo",
   sampleLabel: "Sample",
   undoSample: "Undo sample",
-  resultEyebrow: "Face shape",
+  resultEyebrow: "Your result",
   noFace: "No face shape could be read from this photo. Use a straight-on photo of one face, with the forehead and jaw visible.",
   modelMissing: "The face reader could not load. Check your connection and try again.",
   runtimeError: "The photo could not be read. Try another photo.",

@@ -11,15 +11,15 @@ export default function GuidePage({ content, config, route }: NativeRouteProps) 
   const sibling = isShapeGuide
     ? { label: "Makeup for Your Face Shape", href: "/makeup-for-your-face-shape/", blurb: "What to wear once you know your shape — product-by-product looks." }
     : { label: "Face Shapes Explained", href: "/face-shapes-explained/", blurb: "The full guide to every face shape, its proportions and mix-ups." };
-  // The measuring guide: the manual counterpart to the quiz, linked from both
-  // sibling guides' Related pages list.
+  // The measuring guide: the tape method beside the photo test, linked from both
+// sibling guides.
   const measureGuide =
     route?.path === "/how-to-determine-your-face-shape/"
       ? null
       : { label: "How to Determine Your Face Shape", href: "/how-to-determine-your-face-shape/", blurb: "Measure your forehead, cheekbones, jawline and face length at home, then read the numbers." };
   return (
     <>
-      <SiteHeader config={config} />
+      <SiteHeader config={config} currentPath={route?.path ?? "/"} />
       <main id="main" className="fst-page">
         <div className="fst-narrow">
           <header className="fst-section">

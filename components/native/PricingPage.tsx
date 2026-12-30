@@ -18,14 +18,16 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
   const updated = config.routes.find((route) => route.path === "/pricing/")?.lastModified;
   return (
     <>
-      <SiteHeader config={config} />
+      <SiteHeader config={config} currentPath="/pricing/" />
       <main id="main" className="fst-page">
         <div className="fst-narrow">
           <header className="fst-section">
             <h1 className="fst-h1">{content.h1}</h1>
-            <p className="fst-page-lead">
-              The photo test is free. The plans are for personalized style reports.
-            </p>
+            {content.heroText ? (
+              <p className="fst-page-lead">
+                <Inline text={content.heroText} />
+              </p>
+            ) : null}
             {updated ? (
               <p className="fst-updated">
                 <time dateTime={updated}>Last updated {formatUpdated(updated)}</time>
@@ -55,13 +57,6 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
               content.sections.filter((s) => s.id !== "plans") as unknown as Section[]
             }
           />
-          <section className="fst-section fst-closing">
-            <h2>Start free</h2>
-            <p>Score a front-facing photo now. No account needed.</p>
-            <a className="fst-btn" href="/">
-              Use the free photo test
-            </a>
-          </section>
           <Faq faq={content.faq as never} />
         </div>
       </main>

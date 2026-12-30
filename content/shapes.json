@@ -30,17 +30,17 @@
         },
         {
           "title": "Chin and length",
-          "body": "A narrow or pointed chin does not shorten the lower third. Narrowness is width, and a pointed chin usually lengthens that third. Length is hairline to chin, compared with width at the cheekbones."
+          "body": "A narrow chin is a width, not a shorter lower third. Length is hairline to chin, compared with width at the cheekbones."
         }
       ],
       "steps": [
         {
           "title": "Trace the outline",
-          "body": "Pull the hair back and look straight on, in a mirror or a front-facing photo. Ignore hair volume. The outline is skin and bone, not the hair around it."
+          "body": "Pull the hair back and look straight on. Ignore hair volume. The outline is skin and bone, not the hair around it."
         },
         {
           "title": "Mark the four widths",
-          "body": "Note forehead, cheekbones, jaw and chin, then ask which of the first three is widest. That single comparison eliminates half the names."
+          "body": "Note forehead, cheekbones, jaw and chin, then ask which of the first three is widest. That comparison eliminates half the names."
         },
         {
           "title": "Compare length to width",
@@ -48,38 +48,38 @@
         },
         {
           "title": "Commit to one name",
-          "body": "Most faces sit between two names. Pick the closer one and use it for placement. A second name is a note, not a second result."
+          "body": "Most faces sit between two names. Pick the closer one. A second name is a note, not a second result."
         }
       ]
     },
     {
       "id": "shapes",
       "title": "The six outlines, one by one",
-      "body": "Each name below is one outline, the placement that usually follows from it, and the neighbour it is most often confused with. Placement is a convention, not a rule of bone.",
+      "body": "Each name is one outline, the placement that usually follows, and the neighbour it is most often confused with. Placement is a convention, not a rule of bone.",
       "items": [
         {
           "title": "Oval",
-          "body": "Longer than wide, with no sharp corners, and a jaw a little narrower than the cheekbones. The outline is already balanced, so blush sits on the apples and fades out, and contour stays light."
+          "body": "Longer than wide, no sharp corners, jaw a little narrower than the cheekbones. Blush sits on the apples and contour stays light."
         },
         {
           "title": "Round",
-          "body": "Length and width are close, the jaw is soft, and the fullest point is the cheeks. Vertical blush, swept up toward the temples, lengthens the outline more than a round patch on the apples."
+          "body": "Length and width are close, the jaw is soft, and the cheeks are fullest. Blush swept up toward the temples lengthens the outline more than a round patch."
         },
         {
           "title": "Square",
-          "body": "Forehead, cheekbones and jaw sit near the same width, and the jaw corners are hard. Soft shading at those corners, not along the whole jaw, is the usual move."
+          "body": "Forehead, cheekbones and jaw sit near the same width, and the jaw corners are hard. Soft shading at those corners is the usual move."
         },
         {
           "title": "Heart",
-          "body": "Forehead and cheekbones are wider than a pointed chin. Blush stays low, toward the apples, so the lower half reads wider than the forehead already is."
+          "body": "Forehead and cheekbones are wider than a pointed chin. Blush stays low, toward the apples, so the lower half reads wider."
         },
         {
           "title": "Oblong",
-          "body": "Noticeably longer than wide, often with a higher forehead and few angles. Horizontal blush across the cheekbones adds width the length does not have."
+          "body": "Noticeably longer than wide, often with a higher forehead. Horizontal blush across the cheekbones adds width the length does not have."
         },
         {
           "title": "Diamond",
-          "body": "Cheekbones are the widest point, with a narrower forehead and a narrower chin. Blush stays on the cheekbones themselves rather than being swept outward."
+          "body": "Cheekbones are the widest point, with a narrower forehead and a narrower chin. Blush stays on the cheekbones rather than being swept outward."
         }
       ],
       "table": {
@@ -167,7 +167,7 @@
         },
         {
           "title": "Tissue over the bone",
-          "body": "The [Wikipedia entry on the face](https://en.wikipedia.org/wiki/Face) notes that fat, hair and skin also change the outline, and that children's fuller cheek pads often shrink as the bones grow. A name from a teenage photo may not hold."
+          "body": "The [Wikipedia entry on the face](https://en.wikipedia.org/wiki/Face) notes that fat, hair and skin also change the outline. A name from a teenage photo may not hold."
         },
         {
           "title": "Colour is a separate fact",
@@ -175,7 +175,7 @@
         },
         {
           "title": "Angle and hair",
-          "body": "A chin-down photo widens the jaw. Hair worn forward hides the temples. Either one can flip a heart reading into an oval reading, or the reverse."
+          "body": "A chin-down photo widens the jaw. Hair worn forward hides the temples. Either one can flip a heart reading into an oval reading."
         }
       ]
     },
@@ -186,7 +186,7 @@
       "steps": [
         {
           "title": "Blush and contour",
-          "body": "Blush direction is the fastest use. Up and out lengthens a round outline. Across the cheekbones widens an oblong one. Low on the apples steadies a heart. The [makeup guide](/makeup-for-your-face-shape/) works each of the six through."
+          "body": "Up and out lengthens a round outline. Across the cheekbones widens an oblong one. Low on the apples steadies a heart. The [makeup guide](/makeup-for-your-face-shape/) works each of the six through."
         },
         {
           "title": "Hair length and parting",
@@ -194,18 +194,18 @@
         },
         {
           "title": "Brows and frames",
-          "body": "Brow length can echo or cut against the widest point. Glasses do the same: a frame wider than the cheekbones changes a diamond outline before any lens tint does."
+          "body": "A frame wider than the cheekbones changes a diamond outline before any lens tint does."
         },
         {
           "title": "What the name does not settle",
-          "body": "Foundation shade, undertone and skin concerns sit outside the six names. So does any claim about health. The name is a map for placement, nothing more."
+          "body": "Foundation shade, undertone and skin concerns sit outside the six names. So does any claim about health."
         }
       ]
     },
     {
       "id": "try-it",
       "title": "Name yours from one photo",
-      "body": "Reading the four widths by eye is enough for a first guess. A front-facing photo scored on your own device removes the mirror's angle, and the file stays on that device.",
+      "body": "Reading the four widths by eye is a first guess. A front-facing photo scored on your own device removes the mirror's angle, and the file stays on that device.",
       "steps": [
         {
           "title": "One front-facing photo",
@@ -217,7 +217,7 @@
         },
         {
           "title": "If two names still feel close",
-          "body": "The [step-by-step method](/how-to-determine-your-face-shape/) walks the same four widths with a tape or a ruler, so you can check the photo result against your own marks."
+          "body": "The [step-by-step method](/how-to-determine-your-face-shape/) walks the same four widths, so you can check the photo result against your own marks."
         }
       ]
     },
@@ -228,35 +228,35 @@
       "steps": [
         {
           "title": "Use the photo test",
-          "body": "Start the [face shape test](/) when you want one of the six names from a front-facing photo."
+          "body": "Open the home page, choose one front-facing photo, and read the name on the card."
         }
       ]
     }
   ],
   "faq": [
     {
-      "question": "Is oval the default, or a real outline?",
-      "answer": "Oval is a real outline: longer than wide, cheekbones slightly widest, jaw a little narrower, no hard corners. It is also the name people reach for when they cannot decide, which is why it is worth checking against oblong before you keep it."
+      "question": "How many face shapes does this site use?",
+      "answer": "Six: oval, round, square, heart, oblong and diamond. The photo test returns exactly one of those names."
     },
     {
-      "question": "Can cheekbones be the widest point and the face still be round?",
-      "answer": "No. Round means length and width are close and the fullness is soft cheek, not a bony widest point. If the cheekbones clearly lead the forehead and the jaw, diamond fits better than round."
+      "question": "Is a face shape a measurement of bone?",
+      "answer": "No. It is a styling shorthand for the outline you see when forehead, cheekbones, jaw and chin are compared. Tissue, hair and camera angle can change that outline."
     },
     {
-      "question": "Does oblong just mean a long oval?",
-      "answer": "Not quite. Oblong is clearly longer than it is wide, often with a higher forehead and a jaw that does not narrow much. Oval is only somewhat longer, and its jaw narrows. The blush direction differs: across for oblong, on the apples for oval."
+      "question": "Why can two people name the same face differently?",
+      "answer": "The cheekbone is covered by tissue that changes, and a tilt or bangs can hide a width. Two careful looks can disagree without either being careless."
     },
     {
-      "question": "Where should blush go if I sit between two names?",
-      "answer": "Place blush for the name whose widest point you actually have. A face that is long and also wide at the cheekbones follows the oblong rule, horizontal across the cheekbones, even if the jaw looks a little oval."
+      "question": "Does skin colour change the name?",
+      "answer": "No. Melanin colours skin, hair and the iris. It does not move forehead, cheekbones, jaw or chin."
     },
     {
-      "question": "Do these names come from medicine?",
-      "answer": "No. The six names are a styling convention built on comparing widths. They are not a diagnosis, and a result that worries you belongs with a clinician, not with a makeup guide."
+      "question": "Where do I use the name?",
+      "answer": "Blush direction, hair volume and frame width. Foundation shade and health claims sit outside the six names."
     },
     {
-      "question": "Will the name change if I gain or lose weight?",
-      "answer": "Soft tissue can. Fat over the cheeks and jaw changes which width looks widest, so a round reading can become an oval one, or the reverse. The bones underneath do not move with a few pounds."
+      "question": "How do I get a name from a photo?",
+      "answer": "The free photo test on the home page scores one front-facing photo on your device and returns one of the six names."
     }
   ],
   "schema": {

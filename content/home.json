@@ -19,26 +19,26 @@
     {
       "id": "quiz",
       "title": "A photo test, not a quiz",
-      "body": "This face shape test scores the photo in front of you. It is not a six-question quiz, and it does not rate how attractive a face is.",
+      "body": "Choose a front-facing photo and press See my face shape. The page marks forehead, cheek and jaw widths, then returns one of six names. It does not ask six questions, and it does not score how attractive a face is.",
       "items": [
         {
           "title": "One photo",
-          "body": "Bring a front-facing photo of one face. The free result stays on the device that opened this page."
+          "body": "JPEG, PNG or WebP, up to 12 MB. Drop it on the card, paste it, or use Choose a photo. The photo stays in this browser."
         },
         {
           "title": "One name",
-          "body": "You get the closest of six names, which you can repeat back to a stylist before a haircut."
+          "body": "The closest of oval, round, square, heart, oblong or diamond, with the four ratios the rule used."
         },
         {
           "title": "Not a beauty score",
-          "body": "There is no ranking, clinic reading or claim that one shape looks better than another."
+          "body": "No ranking, clinic reading or claim that one outline looks better than another."
         }
       ]
     },
     {
       "id": "how-it-works",
       "title": "How the free result is made",
-      "body": "The browser marks face landmarks, then a fixed ratio rule picks one of the six names. A turned, cropped or group photo can miss those points, so the result may not appear.",
+      "body": "The browser loads a face-landmark model after you choose a photo, marks the outline, and applies a fixed ratio rule. A turned, cropped or group photo can miss those points. The card then still shows a face shape from the photo's height-to-width proportion and says it is a proportion reading, not a landmark reading.",
       "items": [
         {
           "title": "No beauty score",
@@ -52,22 +52,22 @@
         },
         {
           "title": "Use a straight-on photo",
-          "body": "Hair should not cover the forehead, jaw or ears. Glasses and heavy shadow can hide the points the rule needs."
+          "body": "Hair should not cover the forehead, jaw or ears. You can zoom and drag the preview so the face fills the frame before you press See my face shape."
         },
         {
           "title": "Read the name",
-          "body": "The name is the closest match under that rule, not a promise that a person would label the photo the same way."
+          "body": "The card shows the name, a short note, and forehead-to-cheek, jaw-to-cheek, length-to-width and chin-to-jaw. Download result saves that text. The name is the closest match under the rule, not a promise that a person would label the photo the same way."
         }
       ]
     },
     {
       "id": "after-the-name",
       "title": "A style report is separate",
-      "body": "A style report is sold only. Pro is $4.99 a month for 100 style reports a month, with an intro offer of $0.99 for your first month, new customers only, then $4.99 a month. Cancel anytime.",
+      "body": "The free result is the name and the four ratios. A written style report is a separate paid product. Pro is $4.99 a month for 100 style reports a month, with an intro offer of $0.99 for your first month, new customers only, then $4.99 a month. Cancel anytime. Public sales are paused, so this page does not show a buy button.",
       "items": [
         {
           "title": "What leaves the device",
-          "body": "Each cloud style report sends your input to the site's server. The free face shape result does not."
+          "body": "Each cloud style report would send your input to the site's server. The free face shape result does not."
         },
         {
           "title": "Other prices",
@@ -75,7 +75,7 @@
         },
         {
           "title": "When the month is used",
-          "body": "The page says that month's style report allowance is used and points you to a larger plan or the free device path."
+          "body": "When sales resume, the page says that month's style report allowance is used and points you to a larger plan or the free device path."
         }
       ]
     },
@@ -194,7 +194,7 @@
     {
       "id": "limits",
       "title": "What this page does not do",
-      "body": "The free test returns a name only. It does not diagnose skin, recommend surgery or say a result will change how other people see you.",
+      "body": "The free test returns a name and four ratios. It does not diagnose skin, recommend surgery or say a result will change how other people see you. A photo of several people, a pet or a drawing is outside what the landmark step can score.",
       "items": [
         {
           "title": "Who runs it",
@@ -202,7 +202,7 @@
         },
         {
           "title": "One face",
-          "body": "A photo of several people, a pet or a drawing is outside what the landmark step can score."
+          "body": "Bring one face, forehead and jaw visible, looking at the camera. Glasses and heavy shadow can hide the points the rule needs."
         },
         {
           "title": "Names of the shapes",
@@ -233,11 +233,11 @@
     },
     {
       "question": "Does a bad photo still get a name?",
-      "answer": "Not always. If the landmarks cannot be marked, the page says so instead of guessing a shape."
+      "answer": "If landmarks cannot be marked, the card still returns a face shape from the photo's height-to-width proportion and labels it a proportion reading, not a landmark reading."
     },
     {
       "question": "Can I get a style report without paying?",
-      "answer": "No. There is no free trial, taste or credit for a style report. Buying Pro is what starts that allowance."
+      "answer": "No. There is no free trial, taste or credit for a style report. Buying Pro is what starts that allowance, and public sales are paused."
     },
     {
       "question": "Will the same photo always get the same name?",
