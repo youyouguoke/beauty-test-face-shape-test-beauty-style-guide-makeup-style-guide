@@ -3,7 +3,6 @@
 import { usePathname } from "next/navigation";
 import { uiStringsFor } from "@/lib/ui-strings";
 import MobileNav from "./MobileNav";
-import { AccountArea } from "@/components/AccountArea";
 import { SiteEvents } from "@/components/SiteEvents";
 
 type NavLink = { label: string; href: string };
@@ -52,12 +51,7 @@ export function SiteHeader({
               </a>
             ))}
           </nav>
-          <div className="fst-header__account">
-            <AccountArea />
-          </div>
-          <MobileNav links={links} menuOpen={t.menuOpen} menuClose={t.menuClose}>
-            <AccountArea layout="list" />
-          </MobileNav>
+          <MobileNav links={links} menuOpen={t.menuOpen} menuClose={t.menuClose} />
         </div>
       </header>
       <SiteEvents />
