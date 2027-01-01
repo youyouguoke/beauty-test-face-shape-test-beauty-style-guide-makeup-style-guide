@@ -1,0 +1,89 @@
+{
+  "title": "Eyebrows for Face Shape: Best Brow by Shape",
+  "description": "Find the right eyebrows for face shape: a soft arch for round, a low arch for oval, a curved brow for square and more, with beginner mistakes to avoid.",
+  "h1": "Eyebrows for Face Shape: The Right Brow for Every Face",
+  "heroText": "The best eyebrows for face shape follow one rule: match the brow's curve to the face's strongest line, then add the opposite. A soft angled arch lengthens a round face, a low diffuse arch keeps an oval balanced, a curved brow softens a square jaw, and a flatter brow tames length. Take the free face shape test first — no photo upload, about 2 minutes — then read the section for your result. Still sorting the shapes? [Face Shapes Explained](/face-shapes-explained/) covers the seven shapes and the mix-ups.",
+  "ctas": [
+    {
+      "label": "Take the free face shape test",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See all face shapes explained",
+      "href": "/face-shapes-explained/"
+    },
+    {
+      "label": "Measure your face with a tape",
+      "href": "/how-to-determine-your-face-shape/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "Which eyebrow shape suits your face",
+      "body": "The right eyebrows for face shape work as counterbalance. A brow adds a line, and the most flattering line is usually the one your face lacks: vertical lift where a face reads wide, gentle curves where a face reads angular, horizontal weight where a face reads long. That is why the same high arch that flatters a diamond face adds unwanted length to an oblong one, and why a flat brow that shortens a long face makes a round face read wider.\n\n**The short answer, shape by shape:**\n\n- **Round:** a soft angled arch with a visible peak, placed slightly above the outer iris — vertical structure that visibly lengthens the face.\n- **Oval:** a natural, gently arched brow with a low, diffuse arch — the balance is already there; don't rebuild it.\n- **Square:** a rounded or softly curved brow with a gradual arch — curves against a strong jaw and angular forehead.\n- **Heart:** a soft medium arch with a shorter tail — balances a wider forehead against a narrow chin.\n- **Diamond:** keep your natural high arch, the strongest of all the shapes, and extend the tail slightly outward to smooth the widest cheekbone point.\n- **Oblong:** a flatter, straighter, slightly extended brow — horizontal lines cut the long vertical read.\n\n**Confirm your shape first.** Every tip below assumes you know your starting point, and guessing is where brow advice falls apart. The free quiz on the homepage asks about your proportions — widest point, jaw width, face length — and returns one shape in about 2 minutes, entirely in your browser with no photo upload. It runs locally, so nothing is sent anywhere, and the result, like everything on the site, is free. Prefer a tape measure? [How to determine your face shape](/how-to-determine-your-face-shape/) walks through the same proportions by hand.\n\nOne honest limit: most faces lean toward a shape rather than matching it exactly. Read your quiz result's section first, then borrow from the neighboring shape for the one feature that differs. And these are styling choices, not corrections — skip any tip that fights a feature you love."
+    },
+    {
+      "id": "round",
+      "title": "Round face: a soft angled arch with a visible peak",
+      "body": "A round face is close to equal in width and length, with soft, full cheeks. The brow's job here is vertical structure: a line that travels up and back down adds the height the face's own curves don't supply, which visibly lengthens the face. Flat, straight brows do the opposite — they run horizontally and echo the roundness — so they are the main shape to avoid among eyebrows for face shape mistakes. A rounded arch is a subtler trap: it lifts, but the curve itself repeats the face's circular geometry, so the effect cancels out.\n\n**Placement:** put the peak slightly above the outer iris — the outer edge of the colored part of your eye, not the center. That position gives lift at the outer third of the face and keeps the brow from crowding toward the nose.\n\n**Worked example.** Quiz input: width and length nearly equal, cheeks widest, jaw softly curved. Result: **round**. The result page's brow note says a soft angled arch with the peak above the outer iris. Before: a flat, almost straight brow drawn low — the face reads wider, not narrower. After: the same brow with a gentle angled peak at the outer third — the added vertical line reads as length. One change of curve, two visibly different faces.\n\n**Common beginner mistake:** drawing the peak too high and too pointed, turning a soft angled arch into a dramatic spike. That reads harsh rather than lifted. Keep the rise gradual.\n\nWant your own result first? Take the free [face shape test](/) on the homepage — no photo upload, about 2 minutes."
+    },
+    {
+      "id": "oval",
+      "title": "Oval face: a natural, gently arched brow",
+      "body": "Oval is the proportional baseline — forehead slightly wider than the chin, cheekbones the widest point, gentle length. The balance is already there, so the right eyebrows for face shape logic here is mostly \"don't break it\": a natural, gently arched brow that follows your own brow line suits you. Keep the arch low and diffuse rather than pointed — a sharp peak adds nothing the face doesn't need and can read severe.\n\nIf your oval leans long, the advice shifts slightly: a flatter, straighter brow shortens the vertical read, the same lever the oblong section uses in stronger form.\n\n**Worked example.** Quiz input: cheekbones widest, forehead a touch wider than the chin, face modestly longer than wide. Result: **oval**. Before: a thin, sharply pointed high arch drawn in — the face reads longer and the expression harder. After: the natural brow with a low, diffuse arch, just cleaned up below — balanced, and the pointed look gone.\n\n**Common beginner mistake:** over-archiving — plucking or drawing the arch higher to \"add definition\" an oval doesn't need. Definition comes from grooming the brow you have, not rebuilding it.\n\nNot sure you're oval and not long oval? The free [face shape test](/) settles it in about 2 minutes."
+    },
+    {
+      "id": "square",
+      "title": "Square face: a rounded or softly curved brow",
+      "body": "A square face has a strong, squared jaw roughly as wide as the forehead, with angular corners at both jaw and forehead. The best eyebrows for a square face shape work against those straight lines: a rounded or softly curved brow with a gradual arch adds a curve the lower face doesn't have, softening the jaw corners and forehead angles by contrast.\n\nWhat to avoid is geometry that repeats your own: sharp, high peaks mirror the angularity instead of countering it, and hard straight brows double the boxiness. The curve should be built gradually — a slow rise through the arch, not a corner.\n\n**Worked example.** Quiz input: forehead and jaw close to equal width, jaw distinctly squared, face about as long as wide. Result: **square**. Before: a straight, high-angled brow with a defined corner at the peak — the whole face reads angular. After: the same brow softened into a slow curve with a gradual arch — the jaw corners read gentler without any contouring.\n\n**Common beginner mistake:** matching the brow's \"strength\" to the jaw's — drawing a thick, sharply angled brow because it feels proportionate. Strong jaw, soft brow is the pairing that works; a strong brow on a strong jaw competes instead of balancing.\n\nTake the free [face shape test](/) if a square-versus-heart call is close — the tail advice differs."
+    },
+    {
+      "id": "heart",
+      "title": "Heart face: a soft medium arch with a shorter tail",
+      "body": "A heart face is widest at the forehead or cheekbones and tapers to a pointed chin. Choosing eyebrows for this face shape is about balancing the top against the bottom: a soft medium arch with a shorter tail keeps the brow's visual weight over the middle of the face, so the wider forehead reads less dominant and the narrow chin less extreme.\n\nThe shape to avoid is a very high peak — height at the brow widens the upper face further, the area you are balancing down. A long, extended tail pulls the eye outward and upward too, which has the same widening effect.\n\n**Worked example.** Quiz input: forehead widest, cheekbones close behind, chin clearly pointed. Result: **heart**. Before: a high dramatic arch with a long tail sweeping toward the temple — the upper third dominates the face. After: a gentle medium arch with the tail stopping at the eye's outer corner — forehead and chin read balanced.\n\n**Common beginner mistake:** copying a dramatic-arch brow tutorial aimed at a different shape. The high peak that adds lift on a round face adds width at the top on a heart — same line, opposite outcome.\n\nThe free [face shape test](/) distinguishes heart from diamond by where the widest point sits — worth confirming before choosing the tail length."
+    },
+    {
+      "id": "diamond",
+      "title": "Diamond face: keep the natural high arch, extend the tail",
+      "body": "A diamond face has prominent cheekbones as its widest point, with both forehead and chin narrower. Here the guidance inverts: your natural brow often sits high with the strongest arch of all the face shapes — keep it. The natural eyebrows for face shape logic say to work with the arch you were given, not flatten it.\n\nThe one adjustment worth making: extend the tail slightly outward. The widest point of a diamond face is the cheekbone, and a tail that reaches a little further out smooths that widest point by carrying the brow past it. A curved brow also works if your natural arch is less pronounced.\n\n**Worked example.** Quiz input: cheekbones clearly widest, forehead and chin both narrower, face longer than wide. Result: **diamond**. Before: a naturally high-arched brow with a short tail that stops above the iris — the cheekbone reads as the face's outer edge. After: the same arch with the tail extended a few millimeters outward — the widest point reads softened, and the forehead gains a touch of width.\n\n**Common beginner mistake:** thinning the brow to \"tame\" the arch. On a diamond face, an over-thinned brow exaggerates the narrow forehead and makes the cheekbones read wider still.\n\nConfirm diamond versus heart with the free [face shape test](/) — the widest point decides, and the tail advice follows it."
+    },
+    {
+      "id": "oblong",
+      "title": "Oblong face: a flatter, straighter brow",
+      "body": "An oblong (long or rectangular) face is noticeably longer than it is wide, with a fairly even forehead and jaw. The goal when choosing eyebrows for this face shape is horizontal emphasis: a flatter, straighter, slightly extended brow cuts the long vertical line the face already has in abundance. Among all the adjustments on this page, this is the single most effective one — horizontal brows shorten the vertical read more than any makeup step.\n\nKeep any arch minimal and wide rather than peaked: a low, long, gentle rise preserves the horizontal line, while a concentrated peak re-adds the height you are removing. Extending the brow slightly at the tail also widens the upper face's read.\n\n**Worked example.** Quiz input: face clearly longer than wide, forehead and jaw similar width, jaw softly squared. Result: **oblong**. Before: a rounded, moderately high arch — the face reads longer. After: a straighter brow kept low, extended slightly at the outer end — the vertical read visibly shortens.\n\n**Common beginner mistake:** following a general \"arched brows flatter everyone\" rule. High arches are the one shape that adds length, which is exactly what an oblong face doesn't need.\n\nThe free [face shape test](/) separates oblong from oval by how much longer than wide the face is — the brow advice differs meaningfully between them."
+    },
+    {
+      "id": "after-your-shape",
+      "title": "After you know your shape",
+      "body": "Once the quiz gives you your result, work through it in order: read your shape's section above, check your current brow against that shape's placement note, and change one variable at a time — peak position first, then tail length, then overall thickness. One change per week is enough to see what each adjustment does.\n\nThe brow is one part of a larger plan. [Makeup for Your Face Shape](/makeup-for-your-face-shape/) pairs blush and contour placement with the same brow logic, and [Face Shapes Explained](/face-shapes-explained/) gives you the definitions behind every result the quiz returns. If you'd rather measure than answer questions, [How to Determine Your Face Shape](/how-to-determine-your-face-shape/) walks through the tape-measure method step by step.\n\nReady for the result that all of this hangs on? Take the free [face shape test](/) on the homepage — in your browser, no photo upload, about 2 minutes, and the result poster is yours to share."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to know my face shape before choosing a brow style?",
+      "answer": "Yes — every recommendation on this page is a response to a proportion, and placement only makes sense against your own. The free quiz on the homepage returns your shape in about 2 minutes, with no photo upload."
+    },
+    {
+      "question": "My face is between two shapes. Which brow section do I follow?",
+      "answer": "Read your quiz result's section first, then borrow from the neighboring shape for the one feature that differs — for example, an oval leaning long can take the flatter-brow note from the oblong section while keeping a low, diffuse arch."
+    },
+    {
+      "question": "How high should the arch be on a round face?",
+      "answer": "Slightly above the outer iris — the outer edge of the colored part of your eye. The rise should be gradual rather than a sharp point, so the line reads lifted, not spiked."
+    },
+    {
+      "question": "Should a diamond face thin out its naturally high arch?",
+      "answer": "No — keep it. The high arch is an asset on a diamond face, and the useful adjustment is extending the tail slightly outward to smooth the widest cheekbone point."
+    },
+    {
+      "question": "Why does the quiz return six shapes when some lists name seven?",
+      "answer": "Some beauty lists add a seventh \"triangle\" shape (jaw wider than the forehead). Those proportions sit inside the quiz's square and diamond results, so the brow advice on this page follows the six shapes the tool actually returns."
+    },
+    {
+      "question": "Does brow thickness matter as much as brow shape?",
+      "answer": "Shape and placement matter more. Thickness is a style choice — the peak position, arch height and tail length in each section above are what change how wide, long or angular your face reads."
+    }
+  ]
+}

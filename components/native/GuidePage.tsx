@@ -6,6 +6,13 @@ import type { NativeRouteProps } from "./registry";
 // fst-narrow container, Section/Faq components, no new look.
 export default function GuidePage({ content, config, route }: NativeRouteProps) {
   const primaryCta = content.ctas.find((c) => c.primary) ?? content.ctas[0];
+  // The hero text of this guide lives in the body prose, not the page header.
+  const heroInBody = route?.path === "/eyebrows-for-your-face-shape/";
+  const heroParagraph = (
+    <p className="fst-page-lead">
+      <Inline text={content.heroText ?? content.description ?? ""} />
+    </p>
+  );
   // The sibling guide: each guide links back to the other where the reader needs it.
   const isShapeGuide = route?.path === "/face-shapes-explained/";
   const sibling = isShapeGuide
@@ -24,9 +31,7 @@ export default function GuidePage({ content, config, route }: NativeRouteProps) 
         <div className="fst-narrow">
           <header className="fst-section">
             <h1 className="fst-h1">{content.h1}</h1>
-            <p className="fst-page-lead">
-              <Inline text={content.heroText ?? content.description ?? ""} />
-            </p>
+            {heroInBody ? null : heroParagraph}
             {primaryCta ? (
               <p>
                 <a className="fst-btn" href={primaryCta.href}>
@@ -35,6 +40,7 @@ export default function GuidePage({ content, config, route }: NativeRouteProps) 
               </p>
             ) : null}
           </header>
+          {heroInBody ? heroParagraph : null}
           <Sections sections={content.sections as unknown as Section[]} />
           <section className="fst-section fst-closing">
             <h2>Related pages</h2>

@@ -242,6 +242,17 @@
       "navLabel": "How to Determine Your Face Shape",
       "lastModified": "2026-12-25",
       "canonical": "/how-to-determine-your-face-shape/"
+    },
+    {
+      "path": "/eyebrows-for-your-face-shape/",
+      "contentKey": "eyebrows-for-your-face-shape",
+      "role": "guide",
+      "title": "Eyebrows for Face Shape: Best Brow by Shape",
+      "description": "Find the right eyebrows for face shape: a soft arch for round, a low arch for oval, a curved brow for square and more, with beginner mistakes to avoid.",
+      "index": true,
+      "navLabel": "Eyebrows by Face Shape",
+      "lastModified": "2027-01-01",
+      "canonical": "/eyebrows-for-your-face-shape/"
     }
   ],
   "nav": [
@@ -264,6 +275,10 @@
     {
       "label": "How to Determine Your Face Shape",
       "href": "/how-to-determine-your-face-shape/"
+    },
+    {
+      "label": "Eyebrows by Face Shape",
+      "href": "/eyebrows-for-your-face-shape/"
     }
   ],
   "navGroups": [],
